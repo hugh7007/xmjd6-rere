@@ -720,7 +720,8 @@ sort: original
 别开	bdkh
 别揩	bdkhoi
 遍地开花	bdkho
-傍大款	bdki
+傍大款	bdkiv
+背带裤	bdki
 别哭	bdkj
 别卡	bdks
 别咔	bdkso
@@ -1394,6 +1395,7 @@ sort: original
 班费	bffw
 半飞	bffwoa
 不负众望	bffwv
+百分之一万	bffwvu
 板状	bffxvo
 班中	bffy
 捕风捉影	bffyi
@@ -3420,10 +3422,10 @@ sort: original
 不至	bjfkvv
 捕捉	bjfl
 必经之路	bjflo
-补妆	bjfm
-不装	bjfmv
+补妆	bjfmo
+不装	bjfm
 不壮	bjfmvo
-不撞	bjfmvi
+不撞	bjfmv
 部分	bjfn
 不分	bjfnv
 被嘲讽	bjfo
@@ -3453,9 +3455,12 @@ sort: original
 百家饭	bjfv
 不费	bjfw
 不菲	bjfwv
-补妆	bjfx
-不惊反喜	bjfxv
-不装	bjfxvo
+补妆	bjfxo
+补装	bjfxoo
+补撞	bjfxoi
+不惊反喜	bjfxvo
+不撞	bjfxv
+不装	bjfx
 不重	bjfy
 补中	bjfyo
 不忠	bjfyv
@@ -3678,12 +3683,13 @@ sort: original
 不讲究	bjjvoo
 不纯	bjjw
 不均	bjjwv
-不将	bjjxv
+不将	bjjxvo
 不讲	bjjx
-不降	bjjxva
+不降	bjjxv
 不犟	bjjxva
-部将	bjjxo
-别具匠心	bjjxoi
+部将	bjjxoo
+别具匠心	bjjxo
+八九成新	bjjxu
 不觉技痒	bjjy
 不超	bjjzv
 补抄	bjjzo
@@ -3931,8 +3937,8 @@ sort: original
 不赔	bjpwv
 不陪	bjpwva
 不跑	bjpz
-不抛	bjpzvi
-不泡	bjpzv
+不抛	bjpzv
+不泡	bjpzva
 编辑器	bjq
 不亲	bjqb
 不侵	bjqbvi
@@ -4198,8 +4204,8 @@ sort: original
 布鞋	bjxdvv
 不写	bjxdv
 不饿	bjxe
-不安	bjxf
-不按	bjxfv
+不安	bjxfv
+不按	bjxf
 不谙	bjxfvo
 不行	bjxg
 步行	bjxgi
@@ -4485,8 +4491,8 @@ sort: original
 避税	bkeb
 碧水	bkebv
 匕首	bked
-必瘦	bkedoo
-必受	bkedo
+必瘦	bkedo
+必受	bkedou
 必收	bkedoa
 比瘦	bkedv
 逼收	bkedva
@@ -6088,11 +6094,12 @@ PIAGET	bljh
 表面文章	bmwq
 捕梦网	bmwi
 变差	bmws
-变味	bmwwo
-变为	bmww
+变味	bmww
+变为	bmwwo
 便为	bmwwi
-编委	bmwwa
+编委	bmwwau
 编为	bmwwao
+贬为	bmwwa
 辩位	bmwwoi
 变位	bmwwoi
 边充	bmwy
@@ -6221,8 +6228,9 @@ PIAGET	bljh
 便租	bmzji
 便组	bmzjia
 闭门造车	bmzjo
-鞭子	bmzk
-辫子	bmzko
+鞭子	bmzkv
+辫子	bmzk
+变子	bmzko
 变作	bmzl
 变脏	bmzp
 编纂	bmzt
@@ -7561,10 +7569,10 @@ HarryWinston	brwda
 八套	bstz
 波斯湾	bsw
 扒车	bswe
-把玩	bswfi
+把玩	bswfiv
+拔完	bswfi
 扒完	bswfio
 把完	bswfio
-把碗	bswfiv
 报私仇	bswi
 八五	bswj
 吧务	bswjo
@@ -7793,7 +7801,6 @@ HarryWinston	brwda
 不愁吃	bwwv
 不愁穿	bwwvu
 保温层	bwci
-悲摧	bwcbii
 被催	bwcb
 悲催	bwcbi
 被啐	bwcbo
@@ -8422,7 +8429,10 @@ HarryWinston	brwda
 被车	bwwe
 被撤	bwweo
 背车	bwwei
-北湾	bwwf
+北湾	bwwfia
+被玩	bwwf
+背完	bwwfi
+悲惋	bwwfio
 北外	bwwh
 北屋	bwwjia
 被吃	bwwk
@@ -9667,13 +9677,13 @@ HarryWinston	brwda
 曝我	bzwlou
 爆我	bzwlo
 刨床	bzwm
-豹纹	bzwn
-保温	bzwni
-保稳	bzwniu
+豹纹	bzwnu
+保温	bzwn
+保稳	bzwni
 报文	bzwnio
 宝文	bzwnoo
 爆文	bzwno
-包稳	bzwnu
+包稳	bzwnuu
 不足为凭	bzwp
 不足为奇	bzwq
 宝刹	bzws
@@ -10317,7 +10327,7 @@ HarryWinston	brwda
 侧压	ceys
 测孕	ceyw
 侧泳	ceyy
-侧载	cezhi
+侧载	cezh
 厕足	cezj
 册子	cezk
 侧坐	cezl
@@ -10382,7 +10392,7 @@ HarryWinston	brwda
 参上	cfep
 惨胜	cfer
 残生	cferv
-残杀	cfes
+残杀	cfesv
 才发生	cfev
 餐饭	cfff
 残值	cffk
@@ -12629,8 +12639,9 @@ HarryWinston	brwda
 蹭吃	crwk
 曾为	crww
 脆弱性	crx
-层析	crxk
-蹭席	crxko
+层析	crxka
+蹭席	crxk
+曾戏	crxko
 曾想	crxx
 曾向	crxxo
 曾因	cryb
@@ -13514,7 +13525,8 @@ HarryWinston	brwda
 对等	dbdr
 对答	dbds
 对打	dbdsa
-镦短	dbdt
+镦短	dbdti
+队短	dbdt
 得不到	dbdu
 都不对	dbduo
 等不到	dbduv
@@ -13732,11 +13744,11 @@ HarryWinston	brwda
 对路	dblj
 对立	dblk
 队里	dblka
-对练	dblma
+对练	dblmaa
 对联	dblm
 对恋	dblmao
 对脸	dblmau
-怼脸	dblmau
+怼脸	dblma
 对流	dblq
 对啦	dbls
 等比例	dblu
@@ -14111,9 +14123,9 @@ HarryWinston	brwda
 吊放	dcfpo
 碉房	dcfpv
 调房	dcfpoo
-屌炸	dcfs
+屌炸	dcfsa
 掉发	dcfsi
-掉渣	dcfsia
+掉渣	dcfs
 吊发	dcfso
 吊炸	dcfsoo
 掉转	dcft
@@ -17497,7 +17509,8 @@ TIFFANY	dfni
 歹徒	dhtj
 代替	dhtk
 带托	dhtl
-戴天	dhtm
+戴天	dhtmuv
+代填	dhtm
 代糖	dhtp
 带他	dhts
 代他	dhtsi
@@ -18095,8 +18108,8 @@ TIFFANY	dfni
 堵住	djqj
 赌注	djqja
 独住	djqju
-毒住	djqjv
-毒株	djqjvv
+毒住	djqjvi
+毒株	djqjv
 赌气	djqk
 肚脐	djqku
 毒气	djqkv
@@ -19046,8 +19059,8 @@ DJ音效	djyx
 大老粗	dlc
 多册	dlce
 多餐	dlcf
-多惨	dlcfu
-多参	dlcfua
+多惨	dlcfuo
+多参	dlcfu
 多彩	dlch
 多才	dlchu
 多粗	dlcj
@@ -19331,8 +19344,8 @@ DJ音效	djyx
 躲开	dlkhu
 夺开	dlkhv
 迪卢克	dlkii
-多狂	dlkm
-多框	dlkmu
+多狂	dlkmu
+多框	dlkm
 夺眶	dlkmv
 多抗	dlkp
 多夸	dlkq
@@ -19342,7 +19355,7 @@ DJ音效	djyx
 多宽	dlkt
 多款	dlktu
 德鲁克	dlku
-夺眶	dlkx
+夺眶	dlkxv
 多空	dlky
 多孔	dlkyu
 叮铃铃	dll
@@ -20336,6 +20349,8 @@ DJ音效	djyx
 冬暖夏凉	dnxl
 达尼尔	dnxv
 东南亚	dny
+懂你意思	dnys
+懂您意思	dnyso
 大年夜	dnyv
 动脑子	dnz
 多拿滋	dnzu
@@ -21335,7 +21350,7 @@ DJ音效	djyx
 打掉	dsdc
 搭调	dsdci
 大调	dsdcv
-大都	dsdd
+大都	dsddv
 打斗	dsddi
 打叠	dsddia
 打碟	dsddiv
@@ -21344,7 +21359,7 @@ DJ音效	djyx
 大灯	dsdr
 大嶝	dsdrvi
 大等	dsdrv
-大豆	dsddv
+大豆	dsdd
 大跌	dsddvo
 大兜	dsddvu
 大碟	dsddvv
@@ -21707,8 +21722,8 @@ big胆	dsdf
 打局	dsjli
 打狙	dsjliu
 打句	dsjliu
-大橘	dsjlvv
-大举	dsjlv
+大橘	dsjlv
+大举	dsjlvo
 大狙	dsjlvu
 搭建	dsjm
 打键	dsjmi
@@ -23052,6 +23067,7 @@ big胆	dsdf
 电位器	dwq
 得敲	dwqc
 得抢	dwqx
+囤枪	dwqxi
 盾枪	dwqxuv
 盾墙	dwqxu
 得瞧	dwqcu
@@ -23225,10 +23241,12 @@ big胆	dsdf
 大峡谷	dxgv
 档案馆	dxgvo
 大喜过望	dxgw
-都喜欢	dxh
+都喜欢	dxhu
+灯下黑	dxh
 大而化之	dxhf
 低消耗	dxhi
-冬奥会	dxhu
+冬奥会	dxhuu
+独行虎	dxhuui
 带小孩	dxhv
 戴耳机	dxj
 大学城	dxjvo
@@ -23993,6 +24011,7 @@ big胆	dsdf
 盗尸	dzekoa
 刀身	dzen
 刀伤	dzepa
+刀上	dzepai
 道上	dzep
 岛上	dzepu
 倒上	dzepi
@@ -24755,6 +24774,7 @@ big胆	dsdf
 水晶	ebjg
 水井	ebjga
 水经	ebjgaa
+水镜	ebjgai
 水景	ebjgao
 水决	ebjha
 谁拆	ebjh
@@ -25000,10 +25020,11 @@ big胆	dsdf
 水乳	ebrj
 上不如老	ebrli
 闪爆日	ebro
-衰人	ebrno
-谁人	ebrn
+衰人	ebrn
+谁人	ebrno
 水忍	ebrnaa
-水人	ebrna
+水人	ebrnai
+水刃	ebrna
 睡人	ebrni
 税人	ebrnu
 数百人	ebrov
@@ -26184,6 +26205,7 @@ big胆	dsdf
 射电	eedmu
 射灯	eedr
 舌端	eedt
+折断	eedtio
 舒适度	eedu
 摄动	eedy
 设到	eedz
@@ -26222,6 +26244,7 @@ big胆	dsdf
 是是非非	eeffo
 杀身之祸	eefh
 设伏	eefj
+蛇腹	eefjiu
 慑服	eefjo
 视使之触	eefjoi
 射服	eefju
@@ -26374,7 +26397,8 @@ big胆	dsdf
 蛇麻	eems
 社媒	eemw
 蛇莓	eemwi
-蛇矛	eemz
+蛇矛	eemzi
+少数民族	eemz
 数十年	een
 蛇年	eenm
 涉农	eeny
@@ -26688,7 +26712,8 @@ big胆	dsdf
 扇废	effwo
 膳费	effwu
 山庄	effx
-山中	effy
+山中	effyi
+十分之一	effy
 善终	effyo
 扇中	effyoi
 慎终追远	effyoa
@@ -26980,6 +27005,7 @@ big胆	dsdf
 扇完	efwfo
 闪完	efwfov
 山外	efwh
+蛇腹网	efwiui
 扇舞	efwj
 搧翅	efwki
 山窝	efwli
@@ -28923,8 +28949,8 @@ big胆	dsdf
 时辰	ekjn
 使臣	ekjni
 市场	ekjp
-时常	ekjpo
-时长	ekjpou
+时常	ekjpoi
+时长	ekjpo
 试唱	ekjpoo
 是场	ekjpov
 失常	ekjpu
@@ -29756,6 +29782,7 @@ big胆	dsdf
 说啥	eles
 说谁	elew
 烧卤饭	elf
+双立方	elfa
 神来之笔	elfb
 朔州	elfdo
 说着	elfe
@@ -30725,6 +30752,7 @@ Chaumet	emblio
 神汉	enhf
 身怀	enhg
 深海	enhh
+沈海	enhha
 傻女孩	enhi
 深痕	enhna
 深恨	enhn
@@ -30994,7 +31022,9 @@ Chaumet	emblio
 神团	entt
 少女套	enti
 深土	entja
-申屠	entji
+申屠	entjia
+肾图	entji
+审图	entjo
 身体	entk
 审题	entko
 深天	entm
@@ -31468,7 +31498,8 @@ Chaumet	emblio
 商量	eplx
 水平面	epm
 商民	epmb
-上命	epmg
+上命	epmgi
+伤命	epmg
 上麦	epmh
 商谜	epmk
 上摸	epml
@@ -31619,8 +31650,9 @@ Chaumet	emblio
 伤我	epwl
 上吹	epwb
 上车	epwe
-上撤	epwei
+上撤	epweii
 赏车	epweiv
+伤车	epwei
 上完	epwf
 上万	epwfi
 上弯	epwfio
@@ -33333,7 +33365,8 @@ Chaumet	emblio
 顺婚	ewhwu
 谁和	ewhe
 谁喝	ewheo
-顺和	ewheu
+顺和	ewheuu
+身外化身	ewheu
 谁坏	ewhg
 瞬坏	ewhgi
 谁怀	ewhgo
@@ -33479,8 +33512,10 @@ Chaumet	emblio
 顺平	ewpg
 谁怕	ewps
 上无片瓦	ewpw
-赏味期	ewq
-首尾帧	ewqo
+赏味期	ewqi
+首尾帧	ewq
+守卫战	ewqo
+守卫者	ewqoa
 事务长	ewqv
 示威者	ewqvv
 谁耐	ewnho
@@ -34229,18 +34264,18 @@ Chaumet	emblio
 双引号	eyh
 湿愈合	eyha
 商业化	eyho
-商业街	eyj
+商业街	eyjo
 收音机	eyja
 深一脚	eyjav
 杀一儆百	eyjb
 煞有介事	eyje
 树欲静而风不止	eyjf
-睡一觉	eyji
-摄影机	eyjio
+睡一觉	eyjiv
+摄影机	eyji
 摄影家	eyjioo
-上页键	eyjiv
+上页键	eyjivi
 上一节课	eyjk
-是一件	eyjo
+是一件	eyjov
 鼠牙尖	eyjuv
 善语结善缘,恶言伤人心	eyjx
 实验课	eyk
@@ -34328,6 +34363,8 @@ Chaumet	emblio
 受影响	eyxuo
 适用性	eyxuu
 事业心	eyxv
+双语新闻	eyxwa
+商业行为	eyxw
 上眼药	eyy
 适用于	eyyuu
 收银员	eyya
@@ -35100,7 +35137,9 @@ Chaumet	emblio
 知错不纠	fcbj
 方寸不乱	fcbl
 分层次	fcc
-这次的	fcd
+这次的	fcdo
+服从度	fcd
+中餐店	fcdi
 这才是	fce
 仲裁书	fcei
 翡翠石	fceia
@@ -35669,8 +35708,8 @@ Chaumet	emblio
 折中	fefyii
 众说纷纭	fefyio
 折衷	fefyio
-这招	fefz
-遮罩	fefzo
+这招	fefzo
+遮罩	fefz
 只是个	feg
 发生过	fega
 折桂	fegb
@@ -35950,8 +35989,8 @@ Chaumet	emblio
 追上去	fequi
 副省长	feqv
 这群	feqw
-这招	feqz
-遮罩	feqzo
+这招	feqzo
+遮罩	feqz
 肇事人	fer
 折肉	ferdi
 折辱	ferj
@@ -36085,6 +36124,7 @@ Chaumet	emblio
 着向	fexxou
 着向	qexxou
 这厢	fexxov
+着相	fexxov
 这厢	qexxov
 这胸	fexy
 直抒胸臆	fexyu
@@ -37407,11 +37447,12 @@ Chaumet	emblio
 伏暑	fjeji
 富庶	fjejo
 腐熟	fjejoo
-辅食	fjek
+辅食	fjekv
 服饰	fjekuu
 赋诗	fjeka
 浮世	fjekav
-俯视	fjeki
+俯视	fjek
+伏尸	fjeki
 拂拭	fjekii
 腐蚀	fjeko
 富士	fjekov
@@ -37419,7 +37460,7 @@ Chaumet	emblio
 服侍	fjekui
 复试	fjekuo
 腹式	fjekuv
-副食	fjekv
+副食	fjekvi
 夫说	fjelv
 附身	fjen
 附审	fjena
@@ -37443,6 +37484,7 @@ Chaumet	emblio
 浮生	fjera
 伏杀	fjes
 重金属	fjeu
+分镜师	fjeui
 副教授	fjev
 副驾驶	fjeva
 抚顺	fjew
@@ -37528,7 +37570,8 @@ Chaumet	emblio
 辅光	fjgm
 扶光	fjgmi
 浮光	fjgma
-福光	fjgmo
+福光	fjgmoi
+富光	fjgmo
 付光	fjgmii
 复国	fjglui
 服过	fjglu
@@ -37549,7 +37592,7 @@ Chaumet	emblio
 辅光	fjgxv
 扶光	fjgxi
 浮光	fjgx
-福光	fjgxo
+福光	fjgxoi
 付光	fjgxii
 辐光	fjgxvi
 复工	fjgy
@@ -37849,8 +37892,8 @@ Chaumet	emblio
 佛牌	flph
 桌牌	flphi
 复牌	fjphu
-副牌	fjphv
-副拍	fjphvi
+副牌	fjphvu
+副拍	fjphv
 中长跑	fjpi
 匐匍	fjpj
 复辟	fjpk
@@ -41138,7 +41181,8 @@ VanCleef&Arpels	fkybv
 放太	fptho
 放图	fptj
 防脱	fptl
-方糖	fptp
+方糖	fptpo
+放糖	fptp
 放他	fptso
 防它	fptsao
 防她	fptsa
@@ -42176,8 +42220,8 @@ VanCleef&Arpels	fkybv
 栅格	fsgev
 发干	fsgf
 榨干	fsgfv
-发股	fsgj
-发箍	fsgja
+发股	fsgja
+发箍	fsgj
 扎古	fsgji
 发过	fsgl
 法国	fsgla
@@ -42342,6 +42386,7 @@ VanCleef&Arpels	fkybv
 罚了	fslei
 炸了	fsleo
 扎了	fsleia
+眨了	fsleia
 渣了	fslea
 炸烂	fslfo
 法兰	fslfa
@@ -43091,9 +43136,9 @@ VanCleef&Arpels	fkybv
 转销	ftxc
 撰写	ftxdi
 赚些	ftxd
-专写	ftxdv
+专写	ftxdvo
 转些	ftxdvi
-转写	ftxdvo
+转写	ftxdv
 专案	ftxf
 转型	ftxg
 转醒	ftxgv
@@ -43378,9 +43423,9 @@ VanCleef&Arpels	fkybv
 废柴	fwjh
 肥差	fwjhu
 蜂王浆	fwji
-废除	fwjj
-飞出	fwjja
-非处	fwjji
+废除	fwjjo
+飞出	fwjj
+非处	fwjjiu
 飞机	fwjk
 斐济	fwjki
 非据	fwjli
@@ -43659,9 +43704,10 @@ VanCleef&Arpels	fkybv
 支持下	fwxui
 植物学	fwxv
 非训	fwxw
-飞翔	fwxx
-飞向	fwxxa
+飞翔	fwxxa
+飞向	fwxx
 费翔	fwxxao
+非向	fwxxiu
 服务员	fwy
 非因	fwyb
 费油	fwyd
@@ -43701,7 +43747,7 @@ VanCleef&Arpels	fkybv
 飞云	fwyw
 费用	fwyy
 非要	fwyz
-中微子	fwz
+中微子	fwzi
 非最	fwzb
 废嘴	fwzbo
 飞走	fwzd
@@ -44207,6 +44253,8 @@ VanCleef&Arpels	fkybv
 招议标	fybiov
 中部	fybj
 终部	fybjao
+中不	fybji
+中埠	fybjiv
 虫部	wybji
 充不	wybj
 冲不	wybjo
@@ -44502,7 +44550,11 @@ VanCleef&Arpels	fkybv
 终劫	fyjdav
 中阶	fyjdi
 重车	fyje
+咒语集市	fyjeo
 中产	fyjf
+中径	fyjg
+终竟	fyjga
+法院机关	fyjgaa
 中觉	fyjhi
 风云际会	fyjhuv
 眨眼间	fyji
@@ -44511,6 +44563,7 @@ VanCleef&Arpels	fkybv
 中央局	fyjiia
 眨眼睛	fyjii
 中元节	fyjiv
+中远景	fyjivo
 折页机	fyjivv
 中出	fyjj
 风雨交加	fyjju
@@ -44602,7 +44655,7 @@ VanCleef&Arpels	fkybv
 中空	fykyi
 中考	fykz
 反映了	fyluo
-遮阳帘	fyl
+遮阳帘	fylo
 防御力	fyla
 发芽率	fylaio
 治愈率	fylai
@@ -44630,8 +44683,8 @@ VanCleef&Arpels	fkybv
 中落	fylli
 中旅	fyll
 中联	fylm
-这一来	fylov
-状元郎	fylo
+这一来	fylovv
+状元郎	fylov
 方圆脸	fyloi
 放音乐	fyloo
 这一类	fylovo
@@ -44645,7 +44698,7 @@ VanCleef&Arpels	fkybv
 中拉	fylsii
 重辣	fylsu
 反应炉	fylu
-反应力	fyluoa
+反应力	fyl
 风牙龙	fyluv
 种类	fylw
 重量	fylx
@@ -44924,6 +44977,7 @@ VanCleef&Arpels	fkybv
 知易行难	fyxn
 这也信	fyxo
 这样啊	fyxovo
+装一下	fyxovv
 这游戏	fyxoa
 中休	fyxq
 种下	fyxs
@@ -44982,8 +45036,10 @@ VanCleef&Arpels	fkybv
 种牙	fyys
 中亚	fyysiv
 重压	fyysu
-中原	fyyt
-中院	fyyti
+中原	fyyti
+中远	fyyt
+中院	fyytia
+中元	fyytiv
 直痒痒	fyyu
 中云	fyyw
 重用	fyyy
@@ -46779,8 +46835,7 @@ VanCleef&Arpels	fkybv
 个例	gelki
 蛤蜊	gelkii
 割礼	gelko
-格里	gelkv
-格力	gelkva
+格力	gelkv
 格律	gell
 各联	gelm
 该睡了	gelo
@@ -47589,14 +47644,15 @@ VanCleef&Arpels	fkybv
 干他	gftsvi
 杆塔	gftsvv
 敢逃	gftz
-胳肢窝	gfwu
-功夫茶	gfw
+胳肢窝	gfw
+功夫茶	gfwv
 改装车	gfwa
 购房潮	gfwao
 赶车	gfwe
 干完	gfwf
 赶完	gfwfv
 感悟	gfwj
+敢吴	gfwjao
 敢吃	gfwk
 赶我	gfwl
 淦我	gfwla
@@ -47605,11 +47661,11 @@ VanCleef&Arpels	fkybv
 敢问	gfwn
 赶往	gfwp
 古风文	gfwuu
-公众网	gfwui
-古帆船	gfwuiu
+公众网	gfwu
+古帆船	gfwui
 辜负我	gfwuuu
 工夫茶	gfwvv
-共沸物	gfwv
+共沸物	gfwva
 棍状物	gfwvo
 敢为	gfww
 敢闯	gfwx
@@ -47712,8 +47768,8 @@ VanCleef&Arpels	fkybv
 干咱	gfzf
 敢再	gfzh
 敢在	gfzha
-干在	gfzhv
-赶在	gfzhvv
+干在	gfzhvv
+赶在	gfzhv
 干租	gfzj
 杆子	gfzk
 干子	gfzkv
@@ -47731,6 +47787,8 @@ VanCleef&Arpels	fkybv
 格格不入	ggbr
 乖宝	ggbz
 广告词	ggc
+怪惨	ggcf
+乖惨	ggcfuo
 怪才	ggch
 怪词	ggck
 怪怪的	ggd
@@ -48461,7 +48519,9 @@ VanCleef&Arpels	fkybv
 关键点	gjdoi
 高尖端	gjdoio
 高精度	gjdoo
-鼓荡	gjdp
+鼓荡	gjdpv
+高价低配	gjdpo
+古荡	gjdp
 孤灯	gjdr
 咕嗒	gjds
 感觉到	gjdv
@@ -48808,7 +48868,7 @@ VanCleef&Arpels	fkybv
 古人	gjrn
 雇人	gjrno
 故人	gjrnu
-高加索	gjs
+高加索	gjso
 港交所	gjsa
 骨髓	gjsb
 拱肩缩背	gjsbi
@@ -48820,7 +48880,8 @@ VanCleef&Arpels	fkybv
 古寺	gjsk
 孤寺	gjska
 各尽所能	gjsn
-冠军赛	gjso
+冠军赛	gjsoo
+高洁丝	gjs
 估算	gjst
 估损	gjsw
 古松	gjsy
@@ -49399,7 +49460,7 @@ VanCleef&Arpels	fkybv
 过去	glql
 国区	glqli
 果蛆	glqlii
-过千	glqm
+过千	glqmvu
 果真	glqn
 过账	glqp
 过球	glqq
@@ -49496,7 +49557,7 @@ VanCleef&Arpels	fkybv
 过宠	glwyvo
 孤立无援	glwya
 国潮	glwz
-跟一下	glx
+跟一下	glxov
 过心	glxb
 过小	glxc
 过些	glxd
@@ -49610,8 +49671,8 @@ VanCleef&Arpels	fkybv
 光度	gmdji
 广度	gmdjo
 光地	gmdk
-光电	gmdm
-光点	gmdmi
+光电	gmdmi
+光点	gmdm
 广电	gmdmo
 高密度	gmdo
 咣噹	gmdpo
@@ -50422,9 +50483,10 @@ VanCleef&Arpels	fkybv
 逛散	gmsfu
 广塑	gmsjo
 犷俗	gmsju
-逛死	gmsk
+逛死	gmsku
 光四	gmski
 光司	gmskia
+光丝	gmsk
 光私	gmskiu
 广嗣	gmsko
 光锁	gmsl
@@ -50577,7 +50639,8 @@ VanCleef&Arpels	fkybv
 广艺	gmykoi
 广益	gmykoo
 广医	gmykov
-光浴	gmyli
+光浴	gmylia
+光羽	gmyli
 光遇	gmylii
 光宇	gmylio
 光与	gmyliv
@@ -52090,6 +52153,7 @@ VanCleef&Arpels	fkybv
 尬掉	gsdcv
 尬的	gsde
 嘎的	gsdeo
+嘎蛋	gsdf
 该死的	gsdo
 嘎登	gsdr
 尬跑	gspz
@@ -52335,13 +52399,14 @@ VanCleef&Arpels	fkybv
 管护	gthju
 关火	gthl
 改头换面	gthm
+管簧	gthmu
 官话	gthq
 管桁	gthr
 光天化日	gthri
 官换	gtht
 官宦	gthto
 过头话	gthv
-管好	gthz
+管好	gthzu
 固体胶	gtj
 关紧	gtjb
 关进	gtjbo
@@ -52516,6 +52581,7 @@ VanCleef&Arpels	fkybv
 管死	gtsku
 关锁	gtsl
 管所	gtslu
+固体碎片	gtsp
 掼碎	gtsb
 管隧	gtsbu
 灌碎	gtsba
@@ -53042,8 +53108,8 @@ VanCleef&Arpels	fkybv
 勾心斗角	gxdju
 光地	gxdk
 光电	gxdmi
-光点	gxdmii
-广电	gxdm
+光点	gxdm
+广电	gxdmo
 官二代	gxdo
 咣噹	gxdp
 咣当	gxdpoi
@@ -53571,7 +53637,8 @@ VanCleef&Arpels	fkybv
 攻防	gyfp
 供房	gyfpi
 公房	gyfpu
-功放	gyfpv
+功放	gyfpvo
+攻方	gyfpv
 工坊	gyfpvv
 供奉	gyfr
 躬逢	gyfru
@@ -54164,7 +54231,7 @@ VanCleef&Arpels	fkybv
 高返	gzffou
 高翻	gzffou
 高斋	gzfh
-高夫	gzfj
+高夫	gzfjov
 告负	gzfju
 告知	gzfk
 高质	gzfko
@@ -54318,7 +54385,7 @@ VanCleef&Arpels	fkybv
 高旷	gzkx
 高空	gzky
 高考	gzkz
-工作量	gzl
+工作量	gzlv
 高楼	gzld
 搞了	gzle
 高了	gzleo
@@ -54340,7 +54407,7 @@ VanCleef&Arpels	fkybv
 高冷	gzlr
 搞乱	gzlt
 瓜子脸	gzlu
-工作流	gzlv
+工作流	gzl
 高论	gzlw
 高亮	gzlx
 高粱	gzlxo
@@ -55048,7 +55115,7 @@ VanCleef&Arpels	fkybv
 会降	hbjxi
 会讲	hbjxio
 毫不介意	hbjy
-回潮	hbjz
+回潮	hbjzia
 后半块	hbk
 回馈	hbkb
 回扣	hbkd
@@ -55381,7 +55448,7 @@ VanCleef&Arpels	fkybv
 会充	hbwyi
 会冲	hbwyio
 回冲	hbwyio
-回潮	hbwz
+回潮	hbwzia
 后备箱	hbx
 会心	hbxbi
 会信	hbxb
@@ -55393,7 +55460,8 @@ VanCleef&Arpels	fkybv
 回谢	hbxdi
 会写	hbxdio
 诙谐	hbxdo
-灰暗	hbxf
+灰暗	hbxfv
+会按	hbxf
 晦暗	hbxfo
 会行	hbxg
 会醒	hbxgi
@@ -59081,7 +59149,7 @@ VanCleef&Arpels	fkybv
 护肝	hjgf
 互感	hjgfv
 湖怪	hjgg
-壶盖	hjgh
+壶盖	hjghv
 虎骨	hjgj
 胡过	hjgl
 护国	hjgli
@@ -59289,9 +59357,9 @@ VanCleef&Arpels	fkybv
 糊牌	hjph
 互派	hjphv
 虎扑	hjpj
-狐皮	hjpk
-虎皮	hjpki
-护辟	hjpkia
+狐皮	hjpku
+虎皮	hjpk
+护辟	hjpki
 湖泊	hjpl
 护坡	hjpli
 琥珀	hjplv
@@ -59442,6 +59510,7 @@ VanCleef&Arpels	fkybv
 户型	hjxg
 弧形	hjxga
 虎形	hjxgi
+虎型	hjxgiv
 虎穴	hjxh
 互爱	hjxhv
 黑出翔	hjxia
@@ -59604,7 +59673,7 @@ VanCleef&Arpels	fkybv
 虹龙洞	hldiv
 火毒	hldj
 画龙点睛	hldjv
-霍地	hldk
+霍地	hldkv
 或多	hldl
 火电	hldm
 豁荡	hldp
@@ -59748,6 +59817,7 @@ VanCleef&Arpels	fkybv
 祸教	hljcou
 活结	hljd
 伙结	hljdia
+货结	hljdi
 火车	hlje
 货车	hljei
 后来居上	hljeu
@@ -59779,6 +59849,7 @@ VanCleef&Arpels	fkybv
 活口	hlkd
 豁口	hlkdo
 或可	hlke
+获客	hlkei
 或刻	hlkev
 霍克	hlkevu
 火炕	hlkp
@@ -60067,6 +60138,7 @@ VanCleef&Arpels	fkybv
 昏迷不醒	hmbx
 黄包	hmbzv
 谎报	hmbz
+皇堡	hmbzu
 黄暴	hmbzvo
 花名册	hmc
 黄册	hmce
@@ -60245,7 +60317,9 @@ VanCleef&Arpels	fkybv
 花木兰	hml
 红美铃	hmlao
 黄了	hmle
+荒了	hmlei
 慌了	hmleo
+晃了	hmleoa
 黄陵	hmlg
 荒路	hmlj
 黄鹂	hmlk
@@ -60416,6 +60490,9 @@ VanCleef&Arpels	fkybv
 晃摇	hxyzo
 谎言	hmyf
 晃眼	hmyfo
+簧眼	hmyfu
+黄烟	hmyfv
+黄眼	hmyfvi
 黄莺	hmyg
 荒月	hmyh
 黄衣	hmyk
@@ -61134,6 +61211,7 @@ VanCleef&Arpels	fkybv
 花多	hqdliu
 花点	hqdm
 花店	hqdmi
+华点	hqdmii
 滑档	hqdp
 花当	hqdpi
 花灯	hqdr
@@ -61830,7 +61908,8 @@ VanCleef&Arpels	fkybv
 横观	hrgtva
 豁然贯通	hrgto
 横宫	hrgyv
-核融合	hrh
+核融合	hrhv
+活人号	hrh
 恒河	hrhe
 横祸	hrhl
 横话	hrhq
@@ -64963,7 +65042,8 @@ VanCleef&Arpels	fkybv
 好糗	hzqqa
 好求	hzqqav
 好逑	hzqqav
-好整	hzqr
+好整	hzqra
+好正	hzqr
 好准	hzqw
 好群	hzqwa
 号群	hzqwo
@@ -66552,8 +66632,8 @@ VanCleef&Arpels	fkybv
 教派	jcph
 脚蹼	jcpj
 胶皮	jcpku
-脚皮	jcpk
-角皮	jcpkua
+脚皮	jcpkua
+角皮	jcpk
 焦皮	jcpki
 较皮	jcpkv
 叫破	jcpl
@@ -67277,8 +67357,8 @@ VanCleef&Arpels	fkybv
 讲道理	jdlo
 惊呆了	jdloo
 节流	jdlq
-截留	jdlqu
-截流	jdlqua
+截留	jdlquu
+截流	jdlqu
 几点了	jdlu
 久等了	jdluu
 结论	jdlw
@@ -67446,7 +67526,7 @@ VanCleef&Arpels	fkybv
 戒毒所	jdsv
 接榫	jdsw
 接送	jdsy
-超导体	jdt
+超导体	jdtv
 剪刀石头布	jdtbo
 借条	jdtc
 借条有20年主张权利,申述流程简单	jdtc
@@ -67500,15 +67580,16 @@ VanCleef&Arpels	fkybv
 接糖	jdtpi
 接团	jdtt
 简答题	jdtu
-基督徒	jdtv
-进度条	jdtvo
+基督徒	jdtvi
+进度条	jdt
 唱对台戏	jdtx
 接通	jdty
 解套	jdtz
 超低温	jdw
 结仇	jdwd
-接车	jdwe
-节车	jdwei
+接车	jdwei
+借车	jdwe
+界车	jdweiv
 劫车	jdwev
 接歪	jdwh
 节外	jdwhi
@@ -68653,6 +68734,7 @@ VanCleef&Arpels	fkybv
 警策	jgce
 精彩	jgch
 竞猜	jgcho
+净菜	jgchoi
 精采	jgchou
 径粗	jgcju
 晶簇	jgcj
@@ -68700,9 +68782,9 @@ VanCleef&Arpels	fkybv
 唱高调	jgdo
 竟当	jgdp
 静等	jgdr
-竟达	jgds
+竟达	jgdso
 经打	jgdsa
-劲大	jgdsav
+劲大	jgds
 京东	jgdy
 惊动	jgdyo
 精到	jgdz
@@ -69196,10 +69278,11 @@ VanCleef&Arpels	fkybv
 经传	jgwtai
 惊传	jgwto
 敬畏	jgww
-经纬	jgwwa
+经纬	jgwwaa
+泾渭	jgwwa
 经委	jgwwau
 警卫	jgwwi
-精微	jgwwo
+精微	jgwwou
 精味	jgwwoo
 经幢	jgwx
 精虫	jgwy
@@ -69630,6 +69713,7 @@ VanCleef&Arpels	fkybv
 柴犬	jhqt
 均衡器	jhqv
 拆墙	jhqx
+绝枪	jhqxa
 春花秋月	jhqyv
 绝招	jhqz
 拆招	jhqzi
@@ -70093,9 +70177,10 @@ VanCleef&Arpels	fkybv
 出差	jjjh
 处决	jjjhu
 触觉	jjjhuo
-金鸡奖	jjji
-囧架架	jjjia
-金铲铲	jjjii
+金鸡奖	jjjia
+囧架架	jjjiaa
+金铲铲	jjji
+常接触	jjjii
 处处	jjjj
 出处	jjjja
 加减乘除	jjjjao
@@ -70459,7 +70544,10 @@ VanCleef&Arpels	fkybv
 艰巨性	jjxav
 初心	jjxb
 出新	jjxba
-初小	jjxc
+初小	jjxco
+出小	jjxc
+出校	jjxca
+出孝	jjxcau
 出些	jjxd
 出血	jjxda
 除恶	jjxe
@@ -70994,7 +71082,8 @@ VanCleef&Arpels	fkybv
 几何	jkheu
 几盒	jkheui
 稽核	jkheuv
-机核	jkhev
+机核	jkhevv
+极核	jkhev
 饥寒	jkhf
 激寒	jkhfa
 极坏	jkhg
@@ -71325,6 +71414,7 @@ VanCleef&Arpels	fkybv
 寄没	jkmwo
 极美	jkmwv
 鸡毛	jkmz
+亼皃	jkmz
 集贸	jkmzi
 亼戼	jkmziv
 几毛	jkmzu
@@ -71603,12 +71693,12 @@ VanCleef&Arpels	fkybv
 几瓦	jkwsuv
 极差	jkwsv
 极为	jkwwv
-纪委	jkww
-即为	jkwwa
-挤位	jkwwi
+纪委	jkwwa
+即为	jkwwao
+挤位	jkwwii
 计委	jkwwo
 记为	jkwwoo
-机位	jkwwvi
+机位	jkww
 机床	jkwx
 几重	jkwy
 即充	jkwya
@@ -71742,7 +71832,8 @@ VanCleef&Arpels	fkybv
 给与	jkylav
 觊觎	jkyli
 金科玉律	jkyliu
-寄予	jkylo
+寄予	jkyloa
+就可以了	jkylo
 寄语	jkyloo
 急于	jkylu
 鲫鱼	jkyluu
@@ -71984,8 +72075,10 @@ VanCleef&Arpels	fkybv
 见了鬼	jlgi
 金雷公	jlgiv
 巨贾	jlgj
-举国	jlgl
-举过	jlglo
+举国	jlglo
+锯过	jlgli
+莒国	jlglii
+举过	jlgl
 聚光	jlgm
 鸡零狗碎	jlgs
 居官	jlgt
@@ -72642,9 +72735,9 @@ VanCleef&Arpels	fkybv
 简繁	jmff
 简摘	jmfh
 近墨者黑	jmfhu
-肩负	jmfj
+肩负	jmfjo
 奸夫	jmfja
-减负	jmfjo
+减负	jmfj
 煎服	jmfjou
 见覆	jmfji
 简直	jmfk
@@ -72810,6 +72903,7 @@ VanCleef&Arpels	fkybv
 见见	jmjm
 渐渐	jmjma
 浅浅	jmjmaa
+贱贱	jmjmaa
 尖尖	jmjmi
 捡捡	jmjmii
 拣拣	jmjmii
@@ -73029,8 +73123,8 @@ VanCleef&Arpels	fkybv
 捡起	jmqk
 建起	jmqka
 溅起	jmqkav
-见其	jmqki
-剑气	jmqkiu
+见其	jmqkiv
+剑气	jmqki
 拣起	jmqkiv
 捡取	jmql
 减去	jmqlo
@@ -73108,11 +73202,12 @@ VanCleef&Arpels	fkybv
 减退	jmtb
 间跳	jmtc
 肩挑	jmtco
-剪贴	jmtd
+剪贴	jmtdoa
 尖头	jmtdi
-肩头	jmtdo
-剪头	jmtdoo
-箭头	jmtdu
+肩头	jmtdoo
+剪头	jmtdo
+箭头	jmtd
+简帖	jmtdu
 见特	jmte
 健谈	jmtf
 监听	jmtg
@@ -73213,7 +73308,8 @@ VanCleef&Arpels	fkybv
 减刑	jmxg
 建形	jmxgav
 见性	jmxgio
-剑星	jmxgi
+剑型	jmxgi
+剑星	jmxgio
 践行	jmxgo
 饯行	jmxguu
 碱性	jmxgv
@@ -73521,6 +73617,7 @@ VanCleef&Arpels	fkybv
 臣民	jnmb
 尘民	jnmbi
 陈某	jnmd
+技能锚点	jnmdi
 尘螨	jnmf
 晨明	jnmg
 沉埋	jnmh
@@ -73916,7 +74013,7 @@ VanCleef&Arpels	fkybv
 长街	jpjd
 常扯	jpje
 敞车	jpjei
-场景	jpjg
+场景	jpjgv
 猖獗	jpjh
 常拆	jpjhi
 常觉	jpjhio
@@ -74261,8 +74358,9 @@ VanCleef&Arpels	fkybv
 倡议	jpyk
 常以	jpyki
 长椅	jpyku
-长于	jpyl
-场雨	jpylv
+长于	jpyluv
+常与	jpyl
+场雨	jpylvv
 徜徉	jpyp
 常压	jpys
 长牙	jpysu
@@ -74641,11 +74739,11 @@ VanCleef&Arpels	fkybv
 就烘	jqhyoo
 救洪	jqhyv
 酒红	jqhya
-就好	jqhzo
+就好	jqhz
 酒好	jqhza
-就薅	jqhzoi
+就薅	jqhzo
 旧好	jqhzia
-旧号	jqhzi
+旧号	jqhzio
 假正经	jqj
 就进	jqjb
 酒劲	jqjba
@@ -74723,6 +74821,7 @@ VanCleef&Arpels	fkybv
 就酱	jqjxoo
 九江	jqjxu
 急诊科	jqk
+加强款	jqkaa
 疚愧	jqkb
 就扣	jqkd
 就抠	jqkdo
@@ -76624,6 +76723,8 @@ VanCleef&Arpels	fkybv
 绢素	jtsj
 卷死	jtsk
 绢丝	jtska
+卷丝	jtsko
+卷四	jtskoi
 狡兔三窟	jtsku
 朝天寺	jtsu
 隽所	jtsli
@@ -76656,6 +76757,7 @@ VanCleef&Arpels	fkybv
 长筒袜	jtwuu
 彻头彻尾	jtwwu
 畅通无阻	jtwz
+镜头创作	jtwzi
 阶梯性	jtx
 卷挟	jtxdo
 眷爱	jtxho
@@ -77272,7 +77374,9 @@ VanCleef&Arpels	fkybv
 唇语	jwylv
 均与	jwylvv
 春玉	jwylvv
-春阳	jwyp
+春阳	jwypv
+纯氧	jwyp
+纯阳	jwypa
 春芽	jwys
 俊雅	jwysi
 春元	jwyt
@@ -78052,7 +78156,7 @@ VanCleef&Arpels	fkybv
 疾言呵斥	jyhw
 窘惶	jyhx
 家喻户晓	jyhxo
-教育局	jyj
+教育局	jyju
 加压井	jyjav
 窘境	jyjg
 柴油机	jyji
@@ -78061,17 +78165,18 @@ VanCleef&Arpels	fkybv
 就已经	jyjo
 讲一讲	jyjov
 集腋成裘	jyjq
-程咬金	jyju
-教育界	jyjuo
+程咬金	jyjuo
+教育界	jyjuoi
 教育家	jyjuoo
 胶印机	jyjuu
 静音键	jyjv
+超远景	jyj
 炯炯	jyjy
-就一口	jyk
+就一口	jyko
 陈寅恪	jykao
 窘匮	jykb
 窘苦	jykj
-交易卡	jyko
+交易卡	jykoo
 窘困	jykw
 扯远了	jyl
 降雨量	jyla
@@ -78877,7 +78982,7 @@ VanCleef&Arpels	fkybv
 卡巴拉	kblia
 苦逼脸	kbliv
 馈路	kblj
-暌离	kblk
+暌离	kblko
 康宝蓝	kblo
 溃乱	kblt
 酷毙了	kblvva
@@ -79820,10 +79925,9 @@ Cartier	kdyiv
 可研	keyfvv
 客曰	keyho
 看傻眼	keyi
-刻意	keyk
-可疑	keykvu
-可依	keykv
-可以	keykva
+刻意	keyko
+可疑	keykv
+可以	keyk
 可依	keykvi
 可赢	keyg
 可硬	keygv
@@ -80474,7 +80578,8 @@ Cartier	kdyiv
 刻骨铭心	kgmx
 看过呢	kgn
 快女	kgnl
-快牛	kgnq
+快牛	kgnqo
+快扭	kgnq
 快撵	kgnmo
 快念	kgnm
 快拍	kgph
@@ -80704,8 +80809,8 @@ Cartier	kdyiv
 开粉	khfnv
 开分	khfn
 忾愤	khfno
-开放	khfp
-开房	khfpv
+开放	khfpv
+开房	khfp
 开方	khfpvo
 开封	khfr
 开锋	khfrv
@@ -80834,6 +80939,8 @@ Cartier	kdyiv
 开考	khkz
 看好了	khl
 开聊	khlc
+开撩	khlcv
+开料	khlcvo
 开裂	khld
 铠裂	khldi
 开了	khle
@@ -84695,8 +84802,9 @@ k线	kxm
 漏收	ldeda
 漏射	ldee
 娄山	ldef
-楼书	ldej
-列数	ldejv
+楼书	ldejva
+列数	ldej
+烈属	ldejv
 劣势	ldek
 陋室	ldekao
 漏屎	ldeka
@@ -86578,7 +86686,8 @@ k线	kxm
 略无	lhwji
 莱芜	lhwjii
 赖屋	lhwjva
-来五	lhwjv
+来吴	lhwjvo
+来五	lhwjvv
 路冷	ljlr
 来吃	lhwk
 来迟	lhwkv
@@ -86977,7 +87086,8 @@ k线	kxm
 陆坡	ljpla
 路旁	ljpp
 陆棚	ljpr
-撸炮	ljpz
+撸跑	ljpzi
+路跑	ljpz
 立交桥	ljq
 陆桥	ljqc
 路桥	ljqco
@@ -87722,10 +87832,10 @@ k线	kxm
 礼赞	lkzf
 立在	lkzh
 立足	lkzj
-例子	lkzk
-里子	lkzki
+例子	lkzki
+里子	lkzkia
 离子	lkzko
-粒子	lkzkoa
+粒子	lkzk
 梨子	lkzku
 狸子	lkzkua
 利兹	lkzkuo
@@ -88405,7 +88515,8 @@ k线	kxm
 联动	lmdy
 连动	lmdyv
 练到	lmdz
-练道	lmdza
+练道	lmdzao
+练刀	lmdza
 镰刀	lmdzi
 两码事	lme
 绿毛兽	lmeau
@@ -88587,8 +88698,9 @@ k线	kxm
 连拒	lmjl
 链锯	lmjli
 连狙	lmjlv
-练剑	lmjm
-练贱	lmjma
+练剑	lmjma
+练肩	lmjm
+练贱	lmjmaa
 练键	lmjmai
 朗姆酒	lmjo
 连场	lmjp
@@ -88858,11 +88970,11 @@ k线	kxm
 炼心	lmxbo
 脸小	lmxc
 连笑	lmxcv
-连些	lmxd
+连些	lmxdv
 练写	lmxdao
 练些	lmxda
 莲藕	lmxdi
-连携	lmxdv
+连携	lmxd
 连写	lmxdvo
 联俄	lmxe
 连按	lmxf
@@ -88892,7 +89004,6 @@ k线	kxm
 老妹儿	lmxu
 两面性	lmxv
 联想	lmxx
-连兄	lmxy
 了没有	lmy
 联姻	lmyb
 连有	lmyd
@@ -89003,7 +89114,8 @@ k线	kxm
 狼顾	lpgj
 郎官	lpgt
 脸皮厚	lph
-浪河	lphe
+浪河	lphea
+力劈华山	lphe
 狼孩	lphh
 龙盘虎踞	lphj
 浪货	lphl
@@ -89280,7 +89392,8 @@ k线	kxm
 六谷	lqgj
 流过	lqgl
 六国	lqglo
-溜光	lqgm
+溜光	lqgma
+流光	lqgm
 另请高明	lqgmo
 六根	lqgn
 柳钢	lqgp
@@ -89289,7 +89402,8 @@ k线	kxm
 六关	lqgto
 连这个	lqgv
 留给	lqgw
-溜光	lqgx
+溜光	lqgxa
+流光	lqgx
 六宫	lqgy
 力气活	lqh
 留后	lqhd
@@ -89787,7 +89901,7 @@ k线	kxm
 冷眼	lryf
 冷艳	lryfo
 冷硬	lryg
-冷月	lryh
+冷月	lryho
 冷意	lryk
 冷遇	lryl
 冷雨	lrylo
@@ -90181,6 +90295,8 @@ k线	kxm
 路透社	lte
 乱睡	lteb
 乱收	lted
+乱射	ltee
+乱设	lteeu
 乱闪	ltef
 乱删	ltefu
 乱甩	lteg
@@ -91023,10 +91139,11 @@ k线	kxm
 两债	lxfh
 蓝芯纸	lxfi
 两幅	lxfj
-两只	lxfkv
+两只	lxfkvo
 良知	lxfk
+量值	lxfko
 两支	lxfkvu
-两指	lxfkvi
+两指	lxfkv
 两值	lxfkvi
 两桌	lxfl
 两幢	lxfm
@@ -92355,7 +92472,8 @@ k线	kxm
 老外	lzwh
 落子无悔	lzwhi
 老歪	lzwhu
-老屋	lzwj
+老屋	lzwjua
+老吴	lzwj
 劳务	lzwji
 老物	lzwju
 老五	lzwjuv
@@ -93690,8 +93808,9 @@ k线	kxm
 满载	mfzh
 满足	mfzj
 满族	mfzja
-满字	mfzk
-蛮子	mfzko
+满字	mfzka
+满资	mfzkao
+蛮子	mfzk
 满座	mfzl
 满赠	mfzr
 蛮早	mfzz
@@ -97045,10 +97164,10 @@ mua~	mjms
 马队	msdb
 马吊	msdc
 麻豆	msdd
-骂的	msdeou
+骂的	msde
 骂得	msde
 妈的	msdea
-麻的	msdeou
+麻的	msdeo
 麻得	msdeo
 吗的	msdeou
 玛德	msdev
@@ -98111,7 +98230,7 @@ mua~	mjms
 没外人	mwr
 没问人	mwra
 没肉	mwrd
-美髯	mwrf
+美髯	mwrfo
 没入	mwrj
 没如	mwrja
 美如	mwrjo
@@ -98579,8 +98698,8 @@ mua~	mjms
 毛泽东	mzd
 马自达	mzda
 毛豆	mzdd
-毛都	mzddu
-耄耋	mzdduu
+毛都	mzdduu
+耄耋	mzddu
 冒得	mzde
 茂德	mzdei
 毛蛋	mzdf
@@ -100441,7 +100560,8 @@ mua~	mjms
 逆党	nkdpo
 你等	nkdr
 你蹬	nkdrio
-你大	nkds
+你大	nkdsi
+你打	nkds
 你得	nkdw
 你到	nkdz
 你倒	nkdzi
@@ -103127,7 +103247,7 @@ mua~	mjms
 哪团	nstto
 那团	nstt
 拿团	nstti
-那台	nsth
+那台	nstha
 哪天	nstmo
 那天	nstm
 那疼	nstr
@@ -103202,12 +103322,12 @@ mua~	mjms
 那小	nsxca
 那笑	nsxcau
 哪校	nsxco
-哪些	nsxdo
-那些	nsxd
-那写	nsxda
+哪些	nsxd
+那些	nsxda
+那写	nsxdao
 拿些	nsxdi
 拿鞋	nsxdiv
-哪写	nsxdoo
+哪写	nsxdo
 那饿	nsxe
 哪饿	nsxeo
 哪安	nsxfo
@@ -104800,6 +104920,7 @@ mua~	mjms
 𝐏数	pej
 泼水节	pej
 拍手称快	pejk
+平视镜头	pejt
 喷水孔	pek
 排水量	pel
 凭实力	peli
@@ -105161,8 +105282,8 @@ mua~	mjms
 平墅	pgejv
 平舒	pgejvi
 平时	pgek
-平实	pgekv
-平视	pgekvo
+平实	pgekvo
+平视	pgekv
 评说	pgel
 平爽	pgem
 评审	pgen
@@ -105324,8 +105445,9 @@ mua~	mjms
 屏障	pgqp
 评球	pgqq
 旁观者清	pgqqo
-凭证	pgqr
-平整	pgqrv
+凭证	pgqri
+平整	pgqr
+平正	pgqrv
 凭券	pgqti
 爬过去	pgqu
 平准	pgqw
@@ -105526,8 +105648,10 @@ mua~	mjms
 拍画	phhqiv
 排患	phht
 排洪	phhy
-排号	phhz
-牌号	phhzu
+排号	phhzi
+拍好	phhz
+牌号	phhzuo
+牌好	phhzu
 平衡车	phj
 排解	phjd
 派车	phje
@@ -106028,7 +106152,8 @@ LosslessScaling	phqia
 破口大骂	pkdmv
 屁大	pkds
 疲顿	pkdw
-劈刀	pkdz
+劈刀	pkdza
+劈到	pkdz
 贫困生	pke
 批售	pked
 劈山	pkef
@@ -106956,7 +107081,9 @@ LosslessScaling	phqia
 喷死	pnsk
 喷洒	pnss
 喷头	pntd
-喷涂	pntj
+喷涂	pntjo
+喷吐	pntj
+喷图	pntjoi
 喷嚏	pntk
 盆汤	pntp
 喷桶	pnty
@@ -107085,6 +107212,7 @@ LosslessScaling	phqia
 庞统	ppty
 旁通	pptyo
 碰碰车	ppw
+胖锤	ppwb
 滂臭	ppwd
 膖臭	ppwdu
 旁午	ppwj
@@ -108079,8 +108207,9 @@ LosslessScaling	phqia
 刨坟	pzfnuv
 跑风	pzfr
 抛砖	pzft
-跑肥	pzfw
-抛飞	pzfwi
+跑肥	pzfwo
+抛飞	pzfw
+抛肥	pzfwi
 跑庄	pzfx
 抛钩	pzgd
 跑个	pzge
@@ -108257,6 +108386,7 @@ LosslessScaling	phqia
 跑啊	pzxsoo
 跑饿	pzxe
 泡漩	pzxt
+彭泽县	pzxv
 跑向	pzxx
 抛向	pzxxi
 批作业	pzy
@@ -108706,6 +108836,7 @@ LosslessScaling	phqia
 巧说	qcel
 真材实料	qcelu
 桥身	qcen
+瞧甚	qceni
 桥上	qcep
 瞧上	qcepi
 悄声	qcer
@@ -108937,6 +109068,8 @@ LosslessScaling	phqia
 窃电	qddmo
 切电	qddmv
 且当	qddp
+强大敌人	qddra
+切灯	qddr
 切断	qddt
 切短	qddtv
 真的都	qdduu
@@ -109033,6 +109166,7 @@ LosslessScaling	phqia
 切角	qdjc
 张灯结彩	qdjca
 切结	qdjdv
+切姐	qdjdva
 屈打成招	qdjf
 且经	qdjg
 战斗机	qdji
@@ -109047,7 +109181,7 @@ LosslessScaling	phqia
 切尖	qdjm
 切肩	qdjmv
 切谏	qdjmvo
-祝大家	qdjo
+祝大家	qdjovo
 怯场	qdjp
 且长	qdjpi
 屈打成招	qdjq
@@ -109060,6 +109194,9 @@ LosslessScaling	phqia
 且看	qdkf
 切块	qdkg
 切开	qdkh
+主动靠近	qdkjo
+启动快捷	qdkjov
+七度空间	qdkj
 真的快	qdku
 战斗力	qdl
 强多了	qdla
@@ -109814,8 +109951,8 @@ LosslessScaling	phqia
 斩断	qfdt
 情非得已	qfdy
 占到	qfdzi
-占道	qfdz
-站到	qfdzov
+占道	qfdzio
+站到	qfdz
 粘到	qfdzo
 栈道	qfdzvo
 沾到	qfdza
@@ -111219,6 +111356,7 @@ LosslessScaling	phqia
 窄距	qhjl
 却见	qhjm
 券后价	qhjo
+粘合剂	qhjoio
 前后脚	qhjou
 斋肠	qhjpo
 却成	qhjr
@@ -111349,6 +111487,7 @@ LosslessScaling	phqia
 浅黑色	qhsai
 浅褐色	qhsao
 浅灰色	qhsav
+缺色	qhse
 斋宿	qhsj
 青黑色	qhsv
 赭黄色	qhsvv
@@ -114122,6 +114261,7 @@ LosslessScaling	phqia
 潜能	qmnr
 倩侬	qmny
 群名片	qmpa
+正面平视	qmpev
 前坪	qmpg
 前排	qmph
 全面屏	qmpi
@@ -114453,7 +114593,8 @@ LosslessScaling	phqia
 真采	qnchu
 真才	qnchuv
 真彩	qnchuu
-针刺	qncki
+针刺	qnckiv
+全能参考	qncki
 珍藏	qncp
 珍存	qncw
 贞操	qncz
@@ -114717,9 +114858,9 @@ LosslessScaling	phqia
 贞洁	qnjd
 贞节	qnjdi
 镇街	qnjdiu
-真馋	qnjf
-真缠	qnjfu
-震颤	qnjfv
+真馋	qnjfu
+真缠	qnjfua
+震颤	qnjf
 震惊	qnjg
 镇静	qnjgi
 真经	qnjgu
@@ -114881,7 +115022,7 @@ LosslessScaling	phqia
 针盘	qnpf
 阵盘	qnpfa
 真盘	qnpfu
-真评	qnpg
+真评	qnpguo
 真皮	qnpk
 侦破	qnpl
 真怕	qnps
@@ -115321,7 +115462,7 @@ LosslessScaling	phqia
 掌教	qpjc
 章节	qpjd
 张杰	qpjda
-掌镜	qpjg
+掌镜	qpjgi
 涨径	qpjga
 长出	qpjj
 掌击	qpjki
@@ -115413,6 +115554,10 @@ LosslessScaling	phqia
 账期	qpqka
 长气	qpqkuu
 涨钱	qpqm
+掌前	qpqmi
+张前	qpqma
+长签	qpqmu
+长钱	qpqmui
 张震	qpqn
 张张	qpqp
 章丘	qpqq
@@ -116907,6 +117052,7 @@ LosslessScaling	phqia
 前提是	qteo
 前同事	qteoi
 券商	qtep
+拳上	qtepo
 全胜	qter
 全省	qteri
 全盛	qteriv
@@ -117209,8 +117355,8 @@ LosslessScaling	phqia
 全抛	qtpzi
 全泡	qtpzia
 全篇	qtpm
-全骗	qtpmi
-全片	qtpmiu
+全骗	qtpmia
+全片	qtpmi
 全喷	qtpn
 犬旁	qtpp
 猪头皮	qtpu
@@ -117232,6 +117378,7 @@ LosslessScaling	phqia
 蜷曲	qtqlii
 圈钱	qtqm
 券前	qtqmo
+拳前	qtqmoo
 权钱	qtqmv
 圈震	qtqn
 全镇	qtqni
@@ -117459,7 +117606,8 @@ LosslessScaling	phqia
 前车之鉴	qwfj
 裙装	qwfm
 请吃饭	qwfo
-群芳	qwfp
+群芳	qwfpa
+群防	qwfpaa
 群峰	qwfr
 群发	qwfs
 群匪	qwfw
@@ -120048,6 +120196,8 @@ LosslessScaling	phqia
 若这	rlfei
 若夫	rlfj
 弱智	rlfk
+弱质	rlfka
+弱植	rlfkav
 弱方	rlfp
 弱风	rlfr
 若非	rlfw
@@ -120172,6 +120322,7 @@ LosslessScaling	phqia
 热门货	rmh
 人民军	rmj
 如梦初醒	rmjx
+入门款	rmk
 人麻了	rml
 如梦令	rmla
 人满了	rmli
@@ -120526,8 +120677,8 @@ LosslessScaling	phqia
 壬烷	rnwf
 人外	rnwh
 肉碾虫	rnwi
-任务	rnwj
-人物	rnwji
+任务	rnwji
+人物	rnwj
 忍耻	rnwk
 人我	rnwl
 认床	rnwm
@@ -121315,7 +121466,7 @@ LosslessScaling	phqia
 饶恕	rzej
 饶是	rzek
 软组织	rzf
-饶州	rzfd
+饶州	rzfdu
 绕着	rzfe
 饶着	rzfeu
 饶富	rzfj
@@ -122092,7 +122243,9 @@ LosslessScaling	phqia
 三飞	sffwv
 三废	sffwvo
 散装	sffx
-三种	sffy
+三种	sffyv
+三分之一	sffy
+三终	sffyva
 三招	sffz
 三归	sfgb
 四值功曹	sfgc
@@ -122968,6 +123121,9 @@ LosslessScaling	phqia
 速溶	sjry
 速熔	sjryv
 耸肩缩背	sjsb
+素色	sjse
+粟色	sjsev
+速色	sjsevu
 苏三	sjsf
 速速	sjsj
 簌簌	sjsju
@@ -124083,11 +124239,12 @@ LosslessScaling	phqia
 锁人	slrni
 索人	slrnu
 所认	slrnuo
-索罗斯	sls
+索罗斯	slsu
 琐碎	slsb
 缩色	slse
 所散	slsf
 锁螺丝	slsi
+扫了扫	sls
 所诉	slsj
 锁死	slsk
 所思	slsku
@@ -125176,13 +125333,13 @@ LosslessScaling	phqia
 私以为	sywu
 肆意妄为	syww
 宋朝	sywz
-随意性	syx
+随意性	syxa
 送信	syxb
 松懈	syxd
 讼案	syxf
 送行	syxg
 宋学	syxh
-扫一下	syxi
+扫一下	syx
 送洗	syxk
 送喜	syxko
 送戏	syxkoa
@@ -125331,8 +125488,8 @@ LosslessScaling	phqia
 骚死	szsk
 缫丝	szska
 所作所为	szsw
-嫂嫂	szsz
-骚骚	szsza
+嫂嫂	szsza
+骚骚	szszaa
 嗓子疼	szt
 搔头	sztd
 扫摊	sztf
@@ -125816,6 +125973,8 @@ LosslessScaling	phqia
 退赃	tbzp
 推尊	tbzw
 陶瓷杯	tcb
+陶瓷板	tcba
+她从不	tcbai
 跳板	tcbf
 调班	tcbfo
 跳班	tcbfov
@@ -126376,6 +126535,7 @@ LosslessScaling	phqia
 偷改	tdgh
 偷盖	tdghi
 头盖	tdgho
+铁腚哥	tdgi
 头骨	tdgj
 铁骨	tdgji
 头箍	tdgjo
@@ -126454,6 +126614,7 @@ LosslessScaling	phqia
 透镜	tdjg
 头颈	tdjgo
 挑大筋	tdji
+铁腚姐	tdjiua
 透出	tdjj
 贴出	tdjja
 投出	tdjji
@@ -126798,7 +126959,10 @@ LosslessScaling	phqia
 投医	tdyk
 投以	tdyki
 透雨	tdyl
-头羊	tdyp
+头羊	tdypoo
+贴地仰拍	tdyp
+偷羊	tdypi
+投央	tdypii
 投缘	tdyt
 头晕	tdyw
 贴用	tdyy
@@ -126816,7 +126980,7 @@ LosslessScaling	phqia
 投资	tdzk
 骰子	tdzki
 帖子	tdzkia
-铁子	tdzkia
+铁子	tdzk
 头子	tdzko
 偷做	tdzl
 偷作	tdzli
@@ -127345,6 +127509,7 @@ LosslessScaling	phqia
 碳基	tfjkv
 炭疽	tfjl
 探监	tfjm
+弹剑	tfjmaa
 弹唱	tfjp
 探究	tfjq
 头重脚轻	tfjqo
@@ -128934,7 +129099,7 @@ LosslessScaling	phqia
 图中	tjfyi
 途中	tjfy
 图种	tjfyiu
-推荐给	tjg
+推荐给	tjgi
 土狗	tjgd
 土沟	tjgdv
 图个	tjge
@@ -129046,11 +129211,10 @@ LosslessScaling	phqia
 吐露	tjlj
 屠戮	tjlja
 土路	tjljv
-图例	tjlkii
-屠丽	tjlka
-图里	tjlki
-土里	tjlk
-土粒	tjlkv
+图例	tjlki
+图里	tjlk
+土里	tjlkv
+土粒	tjlkvo
 秃驴	tjll
 突脸	tjlm
 土链	tjlmv
@@ -129106,10 +129270,10 @@ LosslessScaling	phqia
 拖出去	tjqi
 土著	tjqj
 屠猪	tjqja
-突起	tjqk
+突起	tjqko
 图起	tjqkiv
 凸起	tjqki
-吐气	tjqko
+吐气	tjqk
 土气	tjqkv
 涂桥	tjqca
 土桥	tjqc
@@ -129224,7 +129388,10 @@ LosslessScaling	phqia
 土星	tjxgv
 吐血	tjxh
 他出现	tjxi
-徒儿	tjxj
+徒儿	tjxju
+兔耳	tjxj
+图二	tjxji
+凸耳	tjxjiv
 突袭	tjxk
 土系	tjxkv
 吐息	tjxko
@@ -129317,6 +129484,8 @@ LosslessScaling	phqia
 提督	tkdji
 提点	tkdm
 提档	tkdp
+提挡	tkdpii
+提裆	tkdpi
 踢打	tkds
 踢断	tkdt
 提到	tkdz
@@ -129998,7 +130167,8 @@ LosslessScaling	phqia
 唾液	tlye
 拖曳	tlyei
 拖延	tlyf
-脱颖	tlyg
+脱颖	tlygu
+拖影	tlyg
 佟丽娅	tlyi
 脱衣	tlyk
 脱羽	tlyl
@@ -131605,6 +131775,14 @@ LosslessScaling	phqia
 她禁	tsjbav
 他掏	tstz
 她掏	tstza
+她淘	tstzaa
+她逃	tstzau
+她讨	tstzao
+她套	tstzav
+他逃	tstziu
+他套	tstzi
+他讨	tstzio
+他淘	tstzia
 他叫	tsjc
 她叫	tsjca
 她教	tsjcau
@@ -132595,8 +132773,9 @@ LosslessScaling	phqia
 她在	tszha
 她再	tszhav
 他再	tszhi
-它在	tszho
+它在	tszhov
 它再	tszhov
+踏在	tszho
 塔在	tszhv
 塌在	tszhvv
 他揍	tszd
@@ -132865,6 +133044,7 @@ LosslessScaling	phqia
 吞留	twlq
 太冲了	twlvo
 屯粮	twlx
+囤粮	twlxi
 天王老子	twlz
 贪吃懒做	twlzi
 太完美	twm
@@ -132989,6 +133169,7 @@ T恤	txl
 太下了	txlvva
 塔希里亚	txly
 条形码	txm
+特效锚点	txmd
 同学们	txmi
 天安门	txmv
 提线木偶	txmx
@@ -133027,9 +133208,10 @@ T恤	txl
 童心未泯	txwm
 挑衅性	txxiu
 同心协力	txxl
-太谢谢	txxv
+太谢谢	txxvo
+天蝎星	txx
 太小心	txxvi
-太恶心	txxvv
+太恶心	txxv
 特效药	txy
 通讯员	txya
 他乡遇故知	txyf
@@ -133113,7 +133295,8 @@ T恤	txl
 捅到	tydziv
 体育生	tye
 掏一手	tyeiv
-她也是	tyea
+她也是	tyeaa
+她妍社	tyea
 通水	tyeb
 同受	tyed
 同寿	tyedi
@@ -133246,8 +133429,10 @@ T恤	txl
 同化	tyhqi
 童话	tyhqo
 桐花	tyhqv
-通婚	tyhw
+通婚	tyhwa
+通用货车	tyhwau
 同婚	tyhwia
+铜婚	tyhwi
 通红	tyhy
 同好	tyhz
 茼蒿	tyhzi
@@ -134175,6 +134360,7 @@ T恤	txl
 垂泪	wblw
 椎轮	wblwv
 垂老	wblz
+锤佬	wblzi
 吃不了兜着走	wblzo
 未标明	wbm
 吹灭	wbmd
@@ -135395,9 +135581,10 @@ T恤	txl
 完妆	wffxo
 玩妆	wffxv
 碗装	wffxvo
-万众	wffy
+五分之一	wffy
 叱咤风云	wffyo
-万种	wffyv
+万种	wffyvu
+万分之一	wffyv
 晚照	wffz
 万兆	wffzv
 无缝钢	wfgv
@@ -135830,12 +136017,15 @@ T恤	txl
 无功受禄	wgel
 五光十色	wges
 我给谁	wgeu
-吃个饭	wgf
+吃个饭	wgfoi
+晚高峰	wgf
 五谷丰登	wgfdv
 踹中	wgfy
 揣着	wgfe
 揣琢	wgfl
 吃干饭	wgfo
+亡国者	wgfoiu
+为官者	wgfoo
 踹飞	wgfw
 温故知新	wgfx
 外骨骼	wgg
@@ -135850,9 +136040,11 @@ T恤	txl
 揣进	wgjb
 万贯家财	wgjc
 万古长存	wgjcv
-齿甘乘肥	wgjf
+齿甘乘肥	wgjfi
+无骨鸡爪	wgjf
 为国捐躯	wgjq
 万古长青	wgjqv
+无骨鸡爪	wgjqvi
 我感觉	wgju
 外国籍	wgjui
 我估计	wgjuio
@@ -136694,6 +136886,7 @@ T恤	txl
 文件夹	wjj
 无尽	wjjb
 五金	wjjbv
+超级聚能泵	wjjbva
 五斤	wjjbvu
 勿近	wjjbu
 物尽	wjjbua
@@ -136945,7 +137138,7 @@ T恤	txl
 误碰	wjpro
 无朋	wjprv
 午炮	wjpz
-叉出去	wjq
+叉出去	wjqa
 五禽	wjqbv
 无亲	wjqb
 无巧	wjqc
@@ -136982,6 +137175,7 @@ T恤	txl
 冲出去	wjqo
 吹尘枪	wjqoi
 冲进去	wjqov
+冲击帧	wjq
 五张	wjqp
 五章	wjqpv
 无账	wjqpva
@@ -137049,6 +137243,7 @@ T恤	txl
 五卅	wjss
 无算	wjst
 无损	wjsw
+冲击碎屑	wjsx
 雾凇	wjsyv
 吴淞	wjsyo
 武松	wjsy
@@ -137181,6 +137376,7 @@ T恤	txl
 吾儿	wjxjv
 无锡	wjxk
 无息	wjxkv
+武戏	wjxkva
 误吸	wjxko
 五息	wjxkvu
 无需	wjxl
@@ -137413,7 +137609,8 @@ T恤	txl
 吃少	wkez
 悟空传	wkf
 池州	wkfda
-吃粥	wkfdo
+吃粥	wkfd
+吃否	wkfdo
 吃着	wkfe
 吃饭	wkff
 无可奉告	wkfg
@@ -137819,7 +138016,8 @@ T恤	txl
 池座	wkzl
 迟早	wkzz
 吃老本	wlb
-握别	wlbd
+握别	wlbdi
+网络不稳定	wlbdia
 吃粮不管事	wlbe
 握柄	wlbgi
 卧病	wlbgv
@@ -138481,7 +138679,7 @@ T恤	txl
 抽离透穿	wltw
 我同	wlty
 万里挑一	wltyv
-窝逃	wltz
+窝逃	wltzo
 闻了闻	wlw
 卧车	wlwe
 我玩	wlwf
@@ -138622,6 +138820,7 @@ T恤	txl
 外来语	wlyu
 五粮液	wlyv
 我晕	wlyw
+网络延迟	wlywi
 我用	wlyy
 我要	wlyz
 我摇	wlyzu
@@ -138923,13 +139122,13 @@ T恤	txl
 我们又	wmyuia
 万美元	wmyv
 臭名远扬	wmyy
-我们在	wmz
+我们在	wmzu
 床箦	wmze
 床租	wxzj
 床租	wmzj
 窗子	wmzk
 创作	wmzl
-我名字	wmzu
+我名字	wmzuu
 创造	wmzz
 万能表	wnb
 温标	wnbc
@@ -139321,8 +139520,9 @@ T恤	txl
 文学	wnxh
 温蔼	wnxha
 文爱	wnxho
-温习	wnxk
+温习	wnxka
 吻戏	wnxko
+文戏	wnxk
 温煦	wnxl
 文献	wnxm
 纹绣	wnxq
@@ -139954,6 +140154,9 @@ T恤	txl
 耻辱感	wrg
 翁姑	wrgj
 我如果	wrgu
+无人管	wrgvi
+万人岗	wrgv
+超人狗	wrgviu
 无人化	wrh
 超融合	wrhv
 插入键	wrj
@@ -140695,7 +140898,8 @@ T恤	txl
 串了	wtlei
 穿了	wtle
 喘了	wtleo
-川流	wtlq
+川流	wtlqu
+串流	wtlq
 我吐了	wtlu
 瓦特了	wtlvu
 维他命	wtm
@@ -141190,8 +141394,11 @@ T恤	txl
 胃火	wwhli
 为祸	wwhlo
 未获	wwhlv
-未晃	wwhm
+未晃	wwhmv
 萎黄	wwhmi
+微黄	wwhm
+微晃	wwhmu
+微慌	wwhmuo
 威化	wwhq
 未还	wwht
 为换	wwhtoi
@@ -141201,7 +141408,7 @@ T恤	txl
 筹委会	wwhu
 未婚	wwhw
 为黑	wwhwo
-未晃	wwhx
+未晃	wwhxv
 萎黄	wwhxi
 微红	wwhy
 尾号	wwhz
@@ -141337,14 +141544,14 @@ T恤	txl
 为零	wwlgo
 未来	wwlh
 围炉	wwlj
-胃里	wwlk
-威力	wwlkv
-伟力	wwlki
+胃里	wwlki
+威力	wwlk
+伟力	wwlkia
 为例	wwlko
 为利	wwlkou
 微粒	wwlkuo
 微利	wwlku
-未离	wwlkvo
+未离	wwlkv
 未落	wwll
 围帘	wwlm
 威廉	wwlmv
@@ -141415,8 +141622,8 @@ T恤	txl
 喂您	wwnbo
 为难	wwnf
 渭南	wwnfa
-畏难	wwnfi
-插翅难飞	wwnfiu
+畏难	wwnfia
+插翅难飞	wwnfi
 危难	wwnfu
 威宁	wwng
 喂奶	wwnh
@@ -142023,11 +142230,14 @@ T恤	txl
 床位	wxww
 闯闯	wxwx
 痴心妄想	wxwxo
-我相信	wxx
+我相信	wxxu
 创新	wxxb
 创效	wxxc
 创安	wxxf
-持续性	wxxi
+持续性	wxx
+创新性	wxxi
+创新型	wxxio
+创新学	wxxioo
 床席	wxxk
 窗线	wxxm
 创线	wxxmi
@@ -142039,9 +142249,10 @@ T恤	txl
 创下	wxxs
 床下	wxxso
 窗下	wxxsov
-我想想	wxxu
+我想想	wxxuv
 危险性	wxxua
 外向型	wxxuu
+外形像	wxxuvi
 无下限	wxxv
 超新星	wxxvoo
 威胁性	wxxvu
@@ -142071,7 +142282,7 @@ T恤	txl
 我选择	wxzuu
 朝鲜族	wxzuuo
 创造	wxzz
-我也不	wyb
+我也不	wybua
 崇彪	wybc
 重拌	wybf
 重办	wybfu
@@ -142087,6 +142298,7 @@ T恤	txl
 冲波	wyblo
 重拨	wyblu
 文艺报	wyboi
+差一步	wyb
 冲榜	wybp
 我有病	wybu
 万用表	wybv
@@ -142311,6 +142523,7 @@ T恤	txl
 违约金	wyjv
 无意间	wyjvo
 万叶集	wyjvoi
+超远景	wyjvvo
 充军	wyjw
 虫潮	wyjz
 冲超	wyjzo
@@ -143913,8 +144126,8 @@ Chopard	xcbpi
 校队	xcdbv
 小调	xcdc
 笑掉	xcdcu
-小碟	xcdd
-小豆	xcddi
+小碟	xcddi
+小豆	xcdd
 小逗	xcddiv
 晓得	xcdeo
 小的	xcde
@@ -144279,7 +144492,8 @@ Chopard	xcbpi
 小聪明	xcm
 消泯	xcmb
 小民	xcmbi
-小苗	xcmc
+小苗	xcmcii
+小喵	xcmc
 消灭	xcmd
 小蛮	xcmf
 小满	xcmfi
@@ -146005,10 +146219,10 @@ Chopard	xcbpi
 安乐	xfleou
 暗蓝	xflf
 按铃	xflg
-安利	xflk
+安利	xflko
 按理	xflki
 暗里	xflkoi
-案例	xflko
+案例	xflk
 享福了	xfl
 血债累累	xfllu
 暗恋	xflm
@@ -147132,8 +147346,10 @@ Chopard	xcbpi
 雪景	xhjg
 艾敬	xhjgi
 小黄车	xhj
-小孩姐	xhji
-小火箭	xhjio
+小孩姐	xhjia
+小孩叫	xhjiao
+小火箭	xhji
+小火鸡	xhjio
 穴处	xhjj
 削除	xhjji
 学籍	xhjk
@@ -147159,6 +147375,7 @@ Chopard	xcbpi
 爱就	xhjq
 艾灸	xhjqi
 学究	xhjqo
+学就	xhjqoo
 爱酒	xhjqu
 学成	xhjr
 爱称	xhjru
@@ -147546,8 +147763,9 @@ Chopard	xcbpi
 雪团	xhtt
 爱吹	xhwb
 学吹	xhwbo
-血统	xhty
+血统	xhtyu
 哀痛	xhtyo
+学童	xhty
 雪桃	xhtzv
 小黑屋	xhw
 爱抽	xhwd
@@ -148836,9 +149054,10 @@ Chopard	xcbpi
 喜鹊	xkqhv
 西斋	xkqhvo
 吸住	xkqj
-稀奇	xkqk
+稀奇	xkqku
 习气	xkqka
-吸气	xkqko
+吸气	xkqk
+吸起	xkqko
 喜气	xkqkv
 西岐	xkqkvi
 吸取	xkql
@@ -149498,6 +149717,8 @@ Chopard	xcbpi
 续写	xlxd
 须按	xlxf
 狭路相逢	xlxfu
+续姓	xlxga
+续性	xlxgao
 续续	xlxj
 絮絮	xlxja
 嘘唏	xlxk
@@ -151424,6 +151645,7 @@ Chopard	xcbpi
 阿果	xsgla
 吓过	xsglo
 下锅	xsglv
+下果	xsglvi
 瞎逛	xsgm
 霞光	xsgmv
 下光	xsgmvi
@@ -151532,10 +151754,10 @@ Chopard	xcbpi
 夏锄	xsjjvi
 下初	xsjjvo
 下处	xsjjvu
-下级	xsjk
+下级	xsjkv
 细思极恐	xsjka
-夏季	xsjkv
-下集	xsjkvi
+夏季	xsjkvu
+下集	xsjk
 下机	xsjkvv
 下局	xsjl
 下句	xsjlv
@@ -152375,7 +152597,8 @@ Chopard	xcbpi
 选任	xtrnu
 宣软	xtrt
 喧嚷	xtrp
-喧扰	xtrz
+喧扰	xtrzo
+旋绕	xtrz
 玄色	xtse
 旋塞	xtsh
 按图索骥	xtsj
@@ -153368,8 +153591,11 @@ Chopard	xcbpi
 乡邻	xxlba
 想聊	xxlc
 香料	xxlcu
-详列	xxld
-心安理得	xxldo
+详列	xxldo
+心安理得	xxldoo
+想搂	xxldv
+想漏	xxld
+想喽	xxldvo
 想了	xxle
 享乐	xxleou
 响了	xxleo
@@ -155160,6 +155386,8 @@ Chopard	xcbpi
 隐隐	ybyb
 阴阴	ybyba
 引诱	ybyd
+也不一定	ybyda
+淫游	ybydaa
 隐忧	ybydao
 音游	ybydo
 印有	ybydu
@@ -155234,6 +155462,7 @@ Chopard	xcbpi
 一次把	ycb
 一次次	ycc
 阴恻恻	ycca
+右侧侧拍	yccp
 一层层	yccv
 药材店	ycd
 阴曹地府	ycdf
@@ -155262,6 +155491,8 @@ Chopard	xcbpi
 洋葱头	yct
 依次为	ycw
 以次充好	ycwh
+一采抽卡	ycwk
+一采抽卡	ycwq
 有错误	ycwv
 一次性	ycx
 一蹴而就	ycxj
@@ -155978,7 +156209,7 @@ Chopard	xcbpi
 有孔	ydkyva
 又考	ydkz
 意大利	ydl
-有道理	ydlv
+有道理	ydlvo
 异地恋	ydla
 也到了	ydlav
 又到了	ydlava
@@ -156048,8 +156279,8 @@ Chopard	xcbpi
 有辣	ydlsvo
 又乱	ydlt
 用多了	ydlu
-运动量	ydlvvo
-一定量	ydlvo
+运动量	ydlv
+一定量	ydlvoo
 一大摞	ydlvv
 游轮	ydlw
 油轮	ydlwa
@@ -156387,10 +156618,10 @@ U盘	ydpf
 有甜	ydtmv
 冤大头	ydto
 阅读题	ydtoo
-又烫	ydtp
+又烫	ydtpa
 油汤	ydtpaa
 油糖	ydtpao
-有糖	ydtpv
+有糖	ydtp
 右躺	ydtpvu
 由他	ydtsi
 由她	ydtsia
@@ -156472,7 +156703,8 @@ U盘	ydpf
 有虫	ydwyv
 有充	ydwyvo
 油炒	ydwz
-有点像	ydx
+有点像	ydxv
+引导性	ydx
 有心	ydxb
 忧心	ydxbo
 有效	ydxc
@@ -156538,14 +156770,16 @@ U盘	ydpf
 优选	ydxti
 右选	ydxtv
 右旋	ydxtvo
-印第安	ydxu
-运动鞋	ydxv
+印第安	ydxuu
+移动性	ydxu
+腰带线	ydxuv
+运动鞋	ydxvv
 有对象	ydxva
 压倒性	ydxvi
 有点儿	ydxviu
 一点儿	ydxviu
 有点二	ydxviv
-有东西	ydxvv
+有东西	ydxvvv
 运动性	ydxvvo
 运动学	ydxvvo
 又讯	ydxw
@@ -157133,7 +157367,8 @@ U盘	ydpf
 也猛	yemr
 也懵	yemra
 也蒙	yemrai
-野马	yems
+野马	yemsi
+也骂	yems
 页码	yemsv
 用什么	yemu
 要什么	yemv
@@ -157579,7 +157814,7 @@ U盘	ydpf
 烟蒂	yfdko
 炎帝	yfdkoo
 烟多	yfdl
-唁电	yfdm
+唁电	yfdmoi
 烟档	yfdp
 延宕	yfdpu
 一夫多妻	yfdq
@@ -157599,6 +157834,7 @@ U盘	ydpf
 延寿	yfedu
 严守	yfedv
 颜射	yfee
+妍社	yfeea
 衍射	yfeeu
 檐蛇	yfeev
 岩蛇	yfeei
@@ -157686,11 +157922,13 @@ U盘	ydpf
 炎妃	yffwo
 眼妆	yffx
 盐庄	yffxv
-严重	yffy
-眼中	yffyi
+严重	yffyv
+眼中	yffy
+岩中	yffyi
 由衷之言	yffyio
-言中	yffyo
-言重	yffyou
+言中	yffyoi
+言重	yffyo
+盐中	yffyvi
 眼罩	yffz
 艳照	yffzv
 用这个	yfg
@@ -158095,6 +158333,8 @@ U盘	ydpf
 演武	yfwja
 烟雾	yfwjo
 延误	yfwju
+盐务	yfwjv
+盐雾	yfwjvv
 延迟	yfwk
 厌吃	yfwkv
 盐池	yfwkva
@@ -159716,11 +159956,12 @@ U盘	ydpf
 越瞧	yhqcvi
 月桥	yhqcu
 越侨	yhqcvi
-越占	yhqfv
-约战	yhqfa
-约占	yhqfai
+越占	yhqfvi
+约战	yhqfai
+约占	yhqfa
+月斩	yhqfu
 越战	yhqf
-越粘	yhqfvo
+越粘	yhqfv
 迂回曲折	yhqfvi
 越轻	yhqg
 约请	yhqga
@@ -160320,8 +160561,8 @@ U盘	ydpf
 一测	ykcev
 一册	ykcevu
 一餐	ykcf
-异彩	ykch
-溢彩	ykcha
+异彩	ykcha
+溢彩	ykchau
 已踩	ykchao
 一簇	ykcj
 一次	ykck
@@ -162190,8 +162431,9 @@ U盘	ydpf
 雨披	ylpk
 鱼皮	ylpku
 渔婆	ylpl
-余篇	ylpm
-鱼片	ylpmu
+余篇	ylpmi
+预篇	ylpmau
+鱼片	ylpm
 浴盆	ylpn
 鱼扒	ylps
 饮料瓶	ylpu
@@ -162447,6 +162689,8 @@ U盘	ydpf
 狱焰	ylyfuo
 预硬	ylygav
 御营	ylygu
+越来越贵	ylygv
+玉英	ylygvi
 预约	ylyh
 逾越	ylyhi
 愉悦	ylyho
@@ -162732,8 +162976,8 @@ U盘	ydpf
 阳山	ypefa
 一曝十寒	ypeh
 一暴十寒	ypehv
-央视	ypek
-仰视	ypeki
+央视	ypeki
+仰视	ypek
 样式	ypekv
 杨氏	ypekvu
 阳朔	ypel
@@ -162931,8 +163175,8 @@ U盘	ydpf
 央票	yppc
 洋盘	yppf
 阳平	yppg
-羊排	ypph
-仰拍	ypphi
+羊排	ypphoi
+仰拍	ypph
 洋浦	yppj
 羊皮	yppk
 阳坡	yppl
@@ -163868,6 +164112,7 @@ U盘	ydpf
 亚投行	ythvi
 玉兔毫	ythvu
 冤魂	ythw
+油糖混合物	ythwa
 怨魂	ythwu
 圆浑	ythwi
 元魂	ythwv
@@ -163887,8 +164132,8 @@ U盘	ydpf
 原产	ytjf
 言谈举止	ytjfo
 远景	ytjg
-园景	ytjgi
-圆镜	ytjgii
+园景	ytjgio
+圆镜	ytjgi
 愿景	ytjgv
 远处	ytjj
 原初	ytjjv
@@ -164355,8 +164600,8 @@ U盘	ydpf
 运镜	ywjg
 云景	ywjgvo
 晕厥	ywjh
-运诀	ywjhvo
-云谲	ywjhv
+运诀	ywjhv
+云谲	ywjhvo
 运柴	ywjhvi
 匀出	ywjj
 运出	ywjjv
@@ -164720,7 +164965,7 @@ U盘	ydpf
 一笑倾城	yxqj
 一笑千金	yxqjv
 一泻千里	yxql
-影响着	yxqo
+影响着	yxqoo
 有兴趣	yxqv
 一星期	yxqvo
 一想起	yxqvv
@@ -165500,8 +165745,9 @@ U盘	ydpf
 腰包	yzbz
 药包	yzbzi
 又再次	yzc
-遥测	yzce
-要测	yzcev
+遥测	yzceua
+要测	yzce
+要策	yzcev
 药残	yzcf
 药材	yzch
 要采	yzchvu
@@ -166280,6 +166526,7 @@ U盘	ydpf
 要账	yzqpv
 要求	yzqq
 要球	yzqqv
+幺正	yzqra
 要劝	yzqt
 要券	yzqtv
 要圈	yzqtvi
@@ -166436,7 +166683,10 @@ U盘	ydpf
 要忘	yzwpv
 要挖	yzwsv
 要查	yzws
+药茶	yzwsi
+摇袜	yzwsio
 要娃	yzwsva
+要插	yzwsvi
 要差	yzwsvo
 要哇	yzwsvo
 要穿	yzwt
@@ -166778,7 +167028,8 @@ U盘	ydpf
 最忌	zbjko
 赞不绝口	zbjku
 醉鸡	zbjkv
-最具	zbjl
+最具	zbjlo
+做不出来	zbjl
 最卷	zbjt
 最简	zbjmou
 最贱	zbjmo
@@ -166789,6 +167040,7 @@ U盘	ydpf
 总编辑	zbjo
 嘴巴贱	zbjoa
 最长	zbjp
+罪偿	zbjpi
 最常	zbjpo
 最久	zbjq
 醉酒	zbjqv
@@ -166967,9 +167219,10 @@ U盘	ydpf
 醉鹅	zbxev
 最暗	zbxf
 罪案	zbxfi
-罪行	zbxg
-罪刑	zbxgi
-嘴型	zbxgo
+罪行	zbxgi
+罪刑	zbxgiv
+嘴型	zbxg
+最行	zbxgo
 最爱	zbxh
 最矮	zbxho
 最秀	zbxq
@@ -167032,6 +167285,7 @@ U盘	ydpf
 最早	zbzz
 最糟	zbzzo
 再猜猜	zcc
+左侧侧拍	zccp
 子菜单	zcd
 做错事	zce
 早餐后	zch
@@ -167699,11 +167953,11 @@ U盘	ydpf
 总干事	zge
 遵规守纪	zgej
 走狗屎运	zgey
-最高分	zgf
+最高分	zgfoo
 子供番	zgfa
-早高峰	zgfo
+早高峰	zgf
 曾国藩	zgfoi
-最高峰	zgfoo
+最高峰	zgfo
 自供状	zgfu
 自告奋勇	zgfy
 总供给	zgg
@@ -167816,7 +168070,7 @@ U盘	ydpf
 再从	zhcy
 最坏的	zhd
 在对	zhdb
-再调	zhdc
+再调	zhdcvo
 再跌	zhdd
 再逗	zhddv
 再得	zhde
@@ -168168,6 +168422,8 @@ U盘	ydpf
 在砍	zhkfvv
 再快	zhkg
 再开	zhkh
+在开	zhkhv
+在揩	zhkhvi
 再哭	zhkj
 在哭	zhkjv
 再苦	zhkjvi
@@ -168844,6 +169100,7 @@ U盘	ydpf
 赞成票	zjp
 组排	zjph
 族谱	zjpj
+足癖	zjpk
 租片	zjpm
 资金盘	zjpo
 总集篇	zjpoi
@@ -169551,6 +169808,7 @@ U盘	ydpf
 租赁费	zlf
 作者	zlfe
 做着	zlfei
+坐折	zlfeii
 坐着	zlfeio
 做饭	zlff
 做反	zlffi
@@ -169779,6 +170037,7 @@ U盘	ydpf
 笮桥	zlqc
 作者	zlqe
 做着	zlqei
+坐折	zlqeii
 坐着	zlqeio
 作战	zlqf
 左倾	zlqg
@@ -172109,7 +172368,7 @@ U盘	ydpf
 伴等	bfdri
 从吏	cylki
 狗不	gdbj
-货借	hljdi
+货借	hljdii
 匡亮	kxlxv
 卵母	ltmj
 迫其	plqku
@@ -172435,7 +172694,7 @@ U盘	ydpf
 执壶	fkhjiv
 很聪	hncy
 酒民	jqmba
-挪活	nlhl
+挪活	nlhli
 初登	jjdro
 也散	yesf
 苏铃	sjlg
@@ -173161,6 +173420,7 @@ U盘	ydpf
 杂俩	zslsu
 立衡	lkhr
 准放	qwfpo
+轻微俯拍	qwfp
 长雄	qpxyu
 喷效	pnxc
 南萨	nfss
@@ -173249,7 +173509,8 @@ U盘	ydpf
 楼才	ldch
 公弊	gybku
 周田	fdtmu
-霍人	hlrnv
+霍人	hlrnvi
+或认	hlrnv
 六幺	lqyzo
 狗女	gdnl
 给团	gwtt
@@ -173520,7 +173781,7 @@ U盘	ydpf
 应烁	ygelo
 机也	jkyeva
 段云	dtywu
-妮妲	nkdsa
+妮妲	nkdsaa
 直规	fkgbu
 冲虎	wyhj
 阿民	xsmbaa
@@ -174115,7 +174376,6 @@ U盘	ydpf
 惜寒	xkhfoo
 察探	wstfo
 兵帅	bgegu
-杖洋	qpypv
 红鲔	hywwau
 问筠	wnyw
 林小	lbxc
@@ -174466,7 +174726,6 @@ U盘	ydpf
 韩尚	hfepu
 膀挑	bptcu
 芒斯	mpski
-韦晃	wwhxv
 捷清	jdqgia
 围涂	wwtji
 大久	dsjqvu
@@ -174537,7 +174796,6 @@ U盘	ydpf
 石盔	ekkb
 人早	rnzzi
 够下	gdxsu
-游汤	ydtpa
 雷爵	lwjh
 该嫖	ghpc
 灵耶	lgyeav
@@ -174564,7 +174822,8 @@ U盘	ydpf
 茧里	jmlkii
 难复	nffjau
 韩奇	hfqku
-当购	dpgd
+当购	dpgdia
+当狗	dpgd
 人允	rnywi
 蚀月	ekyhuu
 宛肖	wfxcoi
@@ -175616,7 +175875,6 @@ U盘	ydpf
 培嫦	pwjpv
 淫那	ybns
 身汗	enhfu
-徒隶	tjlku
 令后	lghd
 圭司	gbskv
 湖安	hjxfa
@@ -175853,7 +176111,7 @@ U盘	ydpf
 差次	wscko
 元悦	ytyhvo
 高哈	gzhs
-很城	hnjr
+很城	hnjruv
 群饰	qweka
 而吃	xjwkv
 作赛	zlsh
@@ -176213,7 +176471,8 @@ U盘	ydpf
 孺弱	rjrla
 让和	rphe
 三亨	sfhr
-申徒	entj
+申徒	entjiu
+神图	entj
 戒单	jddfv
 田妈	tmmsi
 细思	xkskai
@@ -176304,7 +176563,8 @@ U盘	ydpf
 室第	ekdkou
 馨花	xbhqv
 给更	gwgr
-弛防	wkfp
+弛防	wkfpa
+迟放	wkfp
 如各	rjgeau
 批抹	pkmli
 总税	zyeb
@@ -176594,6 +176854,7 @@ U盘	ydpf
 沼王	fzwp
 溃疟	kbnha
 拌密	bfmki
+半眯	bfmko
 补查	bjwsov
 咏宜	yyykoo
 是聊	eklco
@@ -177079,6 +177340,8 @@ U盘	ydpf
 荣友	ryydi
 认义	rnyko
 顺等	ewdru
+谁打	ewds
+谁大	ewdso
 刹车灯	ewdu
 刹车碟	ewduv
 刹车点	ewduvi
@@ -177850,7 +178113,6 @@ U盘	ydpf
 孤雪	gjxha
 汉光	hfgxa
 匹柜	pkgb
-贤台	xmth
 免咬	mmyzu
 平垫	pgdmv
 位费	wwfwi
@@ -178046,7 +178308,8 @@ U盘	ydpf
 多循	dlxwu
 这醋	fecj
 这醋	qecj
-绝走	jhzd
+绝走	jhzda
+拆走	jhzd
 画也	hqyeva
 葬下	zpxs
 访学	fpxhoo
@@ -179007,7 +179270,6 @@ U盘	ydpf
 着跨	qekq
 中坑	fykr
 芷君	fkjwi
-僮昏	tyhwi
 套款	tzkt
 必笨	bkbn
 染这	rffea
@@ -179434,7 +179696,8 @@ U盘	ydpf
 方却	fpqhov
 均老	jwlzv
 层所	crsl
-车着	wefev
+车着	wefevo
+无事发生	wefev
 车着	weqevo
 车着	jefevo
 车着	jeqevo
@@ -179777,7 +180040,7 @@ U盘	ydpf
 挨受	xhediu
 姬康	jkkpa
 带死	dhskv
-应且	ygqd
+应且	ygqdo
 吊提	dctk
 洒吗	ssms
 疼谁	treb
@@ -179938,7 +180201,7 @@ U盘	ydpf
 别辣	bdlso
 要国	yzglv
 林则	lbzev
-盖完	ghwfo
+盖完	ghwfoo
 全荣	qtryi
 姬满	jkmfa
 克萍	kepgu
@@ -180154,7 +180417,8 @@ U盘	ydpf
 罪者	zbfei
 罪者	zbqei
 火地	hldko
-夕琦	xkqku
+忽略多框	hldku
+夕琦	xkqkuv
 音列	ybldo
 乱炸	ltfsu
 沙沱	estla
@@ -180192,6 +180456,7 @@ U盘	ydpf
 能互	nrhjav
 夏镇	xsqnvi
 据胡	jlhjiu
+巨虎	jlhj
 机定	jkdgvo
 王厂	wpjpv
 艾绳	xheri
@@ -180566,7 +180831,8 @@ U盘	ydpf
 于锋	ylfrv
 数米	ejmko
 藕益	xdykio
-鸟冠	ncgt
+鸟冠	ncgtu
+尿管	ncgt
 分儿	fnxjuu
 努西	njxk
 中头	fytdio
@@ -180697,7 +180963,8 @@ U盘	ydpf
 票作	pczl
 挛结	ltjdo
 夜紫	yezko
-顺村	ewcw
+顺村	ewcwu
+谁存	ewcw
 罗君	lljwi
 般震	bfqn
 铣切	xkqd
@@ -180733,7 +181000,8 @@ U盘	ydpf
 佳都	jsddiu
 广胜	gxer
 贺铸	heqja
-入我	rjwl
+入我	rjwlu
+如我	rjwl
 超荷	wzhev
 超荷	jzhev
 不皱	bjfdvu
@@ -181551,7 +181819,8 @@ U盘	ydpf
 开人	khrnv
 毛中	mzfyui
 傲森	xzsn
-戏胞	xkbza
+戏胞	xkbzau
+洗包	xkbza
 朗程	lpjr
 之尘	fkjnoi
 挑慢	tcmfi
@@ -181909,13 +182178,13 @@ U盘	ydpf
 喀群	ksqwo
 稀竟	xkjguo
 唯歌	wwgeov
-约掘	yhjh
+越拆	yhjh
 老虽	lzsb
 品似	pbek
 哪桩	nsfxov
 哪桩	nsfmov
 际逢	jkfra
-可牢	kelz
+可牢	kelzv
 狼子	lpzku
 须入	xlrj
 强带	qxdh
@@ -182505,7 +182774,8 @@ U盘	ydpf
 樟村	qpcwv
 索费	slfwua
 蒙波	mrbli
-六证	lqqr
+六证	lqqro
+留证	lqqr
 神样	enypo
 滴爱	dkxha
 川康	wtkpu
@@ -182895,7 +183165,7 @@ U盘	ydpf
 金鳌	jbxz
 胡勃	hjblu
 阿茵	xsyba
-冰任	bgrno
+冰刃	bgrno
 酒东	jqdya
 泛溢	ffyka
 建芹	jmqba
@@ -183377,7 +183647,6 @@ U盘	ydpf
 听佛	tgflo
 很措	hnclui
 君若	jwrl
-绍伟	ezwwa
 万艘	wfsdv
 反黄	ffhxu
 钱啊	qmxsi
@@ -183656,7 +183925,8 @@ U盘	ydpf
 雪岸	xhxfv
 家活	jshlo
 痿病	wwbgo
-素点	sjdm
+素点	sjdmvi
+速点	sjdm
 均礼	jwlkvo
 侧拧	ceng
 天妒	tmdjva
@@ -183790,7 +184060,7 @@ U盘	ydpf
 当著	dpqji
 发始	fsekaa
 局二	jlxj
-或第	hldkv
+或第	hldkvu
 外给	whgw
 当说	dpel
 快狠	kghn
@@ -185410,7 +185680,9 @@ U盘	ydpf
 引啦	yblsao
 淫啦	yblsao
 治爆	fkbzao
-嘴村	zbcw
+嘴村	zbcwov
+最存	zbcwo
+罪村	zbcw
 基丙	jkbgvv
 会督	hbdjii
 出围	jjwwai
@@ -185534,7 +185806,8 @@ U盘	ydpf
 龙孔	lyky
 慕华	mjhqi
 大岁	dssbv
-巨国	jlglv
+巨国	jlglvi
+聚过	jlglv
 每帐	mwqpui
 年么	nmme
 杜萨	djss
@@ -185983,7 +186256,8 @@ U盘	ydpf
 柳曳	lqyev
 曲伟	qlwwii
 灾前	zhqmoo
-对坪	dbpg
+对坪	dbpga
+对屏	dbpg
 久呀	jqysu
 华奥	hqxzi
 燎亨	lchr
@@ -186479,7 +186753,6 @@ U盘	ydpf
 随水	sbeb
 变勒	bmlwo
 海音	hhyba
-章兢	qpjgo
 升庵	erxfu
 量高	lxgzo
 成论	jrlwvo
@@ -186809,6 +187082,8 @@ U盘	ydpf
 怒人	njrn
 此下	ckxsi
 余庄	ylfxi
+御状	ylfxu
+鱼庄	ylfxuo
 余庄	ylfmi
 亿立方米	ylfmio
 蓝坑	lfkr
@@ -186971,7 +187246,7 @@ U盘	ydpf
 八卒	bszju
 萍子	pgzki
 大刺	dsckv
-钟静	fyjgi
+中劲	fyjgi
 掘路	jhlji
 门廓	mnkl
 了饿	lexe
@@ -187685,7 +187960,8 @@ U盘	ydpf
 愚款	ylkti
 梓喏	zknlv
 太滨	thbbv
-多描	dlmc
+多描	dlmcui
+多秒	dlmc
 萎哥	wwgei
 素调	sjtcv
 素调	sjdcvo
@@ -187926,7 +188202,6 @@ U盘	ydpf
 才荣	chryv
 梵志	fffkv
 张陂	qpbwa
-阵平	qnpga
 双心	exxba
 双心	emxba
 菊石	jlekiv
@@ -188004,7 +188279,8 @@ U盘	ydpf
 每编	mwbmu
 较骑	jcqkv
 含饴	hfykiu
-刀锉	dzcla
+刀锉	dzclai
+导错	dzcla
 嘶噪	skzz
 薛兄	xhxyi
 川岭	wtlgu
@@ -188049,7 +188325,8 @@ U盘	ydpf
 台去	thqlav
 前窑	qmyzoo
 法魂	fshwav
-挪旁	nlpp
+挪旁	nlppi
+女旁	nlpp
 群打	qwds
 鲁青	ljqg
 使瘦	ekedi
@@ -188282,7 +188559,7 @@ U盘	ydpf
 尼比	nkbka
 呆耳	dhxjo
 修钎	xqqmii
-长下	qpxsu
+长下	qpxsuv
 蛤奶	hsnh
 到宋	dzsy
 叼呀	dcyso
@@ -188413,7 +188690,8 @@ U盘	ydpf
 尽绢	jbjt
 底吧	dkbso
 宛曼	wfmfo
-甘唔	gfwjv
+甘唔	gfwjvo
+干物	gfwjv
 怎这	znfe
 怎这	znqe
 早摘	zzqh
@@ -188649,7 +188927,7 @@ U盘	ydpf
 方近	fpjbo
 在好	zhhzv
 苏族	sjzji
-随爱	sbxh
+随爱	sbxha
 侯祠	hdcki
 轴毛	fdmz
 磨涅	mlnd
@@ -188724,7 +189002,7 @@ U盘	ydpf
 虚击	xljkiv
 者上	feepu
 者上	qeepu
-哭这	kjfeo
+哭这	kjfe
 哭这	kjqeo
 气音	qkybu
 韩辉	hfhbui
@@ -189264,6 +189542,7 @@ U盘	ydpf
 多搜	dlsd
 版与	bfyluv
 多况	dlkxu
+多框	dlkx
 并准	bgqw
 太孓	thjhv
 枢户	ejhjv
@@ -190501,7 +190780,7 @@ U盘	ydpf
 卡跨	kskq
 卡跨	qskq
 已踢	yktkao
-你哒	nkdsi
+你哒	nkdsio
 白洗	bhxku
 里跟	lkgnio
 曾缴	crjc
@@ -190618,6 +190897,8 @@ U盘	ydpf
 雷超	lwjz
 载垣	zhytu
 敢吹	gfwb
+干抽	gfwd
+敢抽	gfwda
 苂勉	ybmmi
 喷精	pnjgo
 傻丫	esysi
@@ -190990,7 +191271,8 @@ U盘	ydpf
 圩仔	wwzhvi
 卧啦	wllsv
 打档	dsdpi
-坪镇	pgqn
+坪镇	pgqnv
+平针	pgqn
 很蒙	hnmrui
 新白	xbbhou
 楼与	ldylvv
@@ -191044,7 +191326,8 @@ U盘	ydpf
 菲跳	fwtcio
 南鹏	nfpr
 索影	slyguo
-盆金	pnjb
+喷金	pnjb
+盆金	pnjbu
 好凸	hztja
 濑口	lhkda
 弄透	nytd
@@ -191988,7 +192271,7 @@ U盘	ydpf
 竖海	ejhhi
 必勾	bkgd
 福香	fjxxo
-来无	lhwjvv
+来无	lhwjv
 肿疼	fytr
 信社	xbeei
 到跳	dztcv
@@ -192090,7 +192373,7 @@ U盘	ydpf
 误绘	wjhbo
 杜丝	djskva
 家坡	jsplo
-批导	pkdzi
+批导	pkdzia
 紫恋	zklmi
 拖肘	tlfdi
 套黑	tzhwv
@@ -192354,7 +192637,6 @@ U盘	ydpf
 变码	bmmsov
 妒鳞	djlb
 春根	jwgnvv
-邵炜	ezwwao
 倒棱	dzlr
 贿通	hbtyaa
 水步	ebbja
@@ -192675,7 +192957,8 @@ U盘	ydpf
 双堂	emtpa
 弹尾	dfwwa
 次么	ckme
-逆属	nkej
+逆属	nkejo
+你输	nkej
 宽矮	ktxho
 人结	rnjdia
 塌秧	tsypv
@@ -193737,7 +194020,8 @@ U盘	ydpf
 砷剂	enjkv
 构制	gdfkv
 多阪	dlbfua
-很诚	hnjru
+很诚	hnjruo
+很成	hnjru
 明邦	mgbpov
 应隔	yggeo
 杯弓	bwgyv
@@ -194341,7 +194625,11 @@ U盘	ydpf
 珉的	mbdev
 惜萍	xkpgo
 怒吠	njfw
-畅静	jpjgiv
+长颈	jpjgua
+长镜	jpjgu
+肠镜	jpjg
+长景	jpjguo
+长径	jpjguu
 孝礼	xclkuo
 忙图	mptj
 佩罗	pwlli
@@ -194535,7 +194823,7 @@ U盘	ydpf
 嫩错	nncl
 咯啊	gexsoo
 粗手	cjed
-亏理	kblkvv
+亏理	kblk
 臭哄	wdhyu
 下乔	xsqcv
 南少	nfez
@@ -195099,7 +195387,8 @@ U盘	ydpf
 经选	jgxta
 提垂	tkwb
 血虎	xhhjui
-血虎	xdhjui
+血虎	xdhju
+邪虎	xdhjv
 望渠	wpqlo
 软填	rttm
 只脸	fklmou
@@ -195235,7 +195524,7 @@ U盘	ydpf
 超防	jzfpv
 那帧	nsqna
 约跟	yhgn
-涧头	jmtda
+涧头	jmtdao
 剧饮	jlyba
 汾王	fnwpa
 漫溯	mfsjaa
@@ -195253,7 +195542,8 @@ U盘	ydpf
 高馆	gzgtou
 免白	mmbhu
 为东	wwdyo
-补泡	bjpzo
+补泡	bjpzoa
+补抛	bjpzo
 应认	ygrn
 上勾	epgdiu
 曹容	czry
@@ -195589,7 +195879,8 @@ U盘	ydpf
 庭作	tgzl
 特隆	telyu
 速美	sjmwv
-仙态	xmthi
+仙态	xmthiv
+藓苔	xmthi
 麽做	mlzlo
 要紫	yzzkvi
 外吹	whwb
@@ -195821,7 +196112,8 @@ U盘	ydpf
 从转	cyft
 进肠	jbjpvu
 敖龙	xzlyv
-汇啦	hbls
+汇啦	hblsa
+会拉	hbls
 存遍	cwbmv
 谢甸	xddmo
 着种	fefyou
@@ -195892,7 +196184,8 @@ U盘	ydpf
 前驻	qmqjo
 满篮	mflf
 昆士	kwekov
-逆涛	nktz
+逆涛	nktzo
+你掏	nktz
 节棍	jdgwiv
 胶辊	jcgwuv
 江微	jxwwau
@@ -196214,7 +196507,8 @@ U盘	ydpf
 侧膝	cexki
 买没	mhmw
 牟磊	mdlwa
-黄堰	hxyfv
+黄堰	hxyfvv
+黄烟	hxyfv
 引虎	ybhja
 俱获	jlhl
 翁对	wrdb
@@ -196403,7 +196697,6 @@ U盘	ydpf
 惠贞	hbqnvi
 穆德	mjdeuu
 满翠	mfcb
-长阿	qpxsua
 战背	qfbwi
 测微	cewwa
 敢和	gfheau
@@ -196412,7 +196705,7 @@ U盘	ydpf
 装费	fmfwoa
 石悦	ekyhv
 东管	dygtv
-长靖	qpjgu
+长颈	qpjgua
 夜头	yetdo
 量外	lxwhou
 横度	hrdjv
@@ -196455,7 +196748,7 @@ U盘	ydpf
 便约	bmyhi
 筛矿	ehkx
 殁了	mllev
-净打	jgdso
+净打	jgdsoi
 很单	hndfuo
 存啦	cwls
 时互	ekhjov
@@ -196659,7 +196952,6 @@ U盘	ydpf
 英丽	yglkiv
 最豪	zbhzo
 贾赫	jshevv
-国前	glqmi
 净给	jggwoa
 赴哈	fjhs
 呵成	hejrov
@@ -197314,9 +197606,11 @@ U盘	ydpf
 有俾	ydbkv
 超套	wztzv
 超套	jztzv
-洪少	hyeza
+红勺	hyezai
+红苕	hyeza
 沿整	yfqra
-嫖都	pcdd
+嫖都	pcdda
+票都	pcdd
 森之	snfk
 笑图	xctjui
 未制	wwfkvu
@@ -197496,7 +197790,8 @@ U盘	ydpf
 熊杰	xyjda
 盖新	ghxb
 片浪	pmlp
-条切	tcqd
+条切	tcqdu
+跳切	tcqd
 世军	ekjwv
 多奶	dlnhu
 刮痒	gqypu
@@ -199087,7 +199382,10 @@ U盘	ydpf
 米磨	mkmlo
 摘瓜	qhgq
 摘瓜	fhgq
-到课	dzke
+到课	dzkevo
+刀客	dzke
+刀刻	dzkea
+导课	dzkeao
 川峡	wtxsu
 朱环	qjhtuv
 讨底	tzdko
@@ -199185,6 +199483,8 @@ U盘	ydpf
 全改	qtgh
 鍪澜	mdlf
 淌到	tpdza
+唐刀	tpdzo
+蹚道	tpdzoo
 突觉	tjjho
 里砸	lkzs
 亦存	ykcwo
@@ -199687,7 +199987,8 @@ U盘	ydpf
 双悬	emxtai
 架餐	jscfa
 灯槽	drczo
-被授	bwedo
+被授	bwedoi
+被收	bwedo
 寺上	skepv
 次用	ckyyo
 登不	drbjav
@@ -199924,7 +200225,8 @@ U盘	ydpf
 杀佛	esflu
 硫头	lqtdvo
 长英	qpyg
-晏店	yfdmo
+烟店	yfdmoo
+烟点	yfdmo
 来闪	lhefv
 鼠鲨	ejesu
 夜训	yexwoo
@@ -200115,7 +200417,7 @@ U盘	ydpf
 朽人	xqrnv
 高路	gzljo
 七村	qkcwv
-高附	gzfjoa
+高附	gzfjo
 如丧	rjsp
 析它	xktsvo
 零岁	lgsbv
@@ -200493,6 +200795,7 @@ U盘	ydpf
 旋影	xtygo
 妙鹰	mcyg
 毒尾	djwwva
+大局为重	djwwva
 每卖	mwmhu
 姜姓	jxxgo
 家集	jsjko
@@ -201144,7 +201447,7 @@ U盘	ydpf
 用酸	yyst
 极罕	jkhfvo
 极寒	jkhfv
-赤洲	wkfd
+赤洲	wkfdv
 叶晓	yexcoo
 膘实	bceku
 申老	enlzi
@@ -201312,6 +201615,8 @@ U盘	ydpf
 过近	gljbvu
 绷裂	brlda
 述宽	ejktv
+升级款	ejkua
+升级快	ejkuao
 热考	rekz
 乱凑	ltcd
 面页	mmyev
@@ -201385,6 +201690,7 @@ U盘	ydpf
 肉豆	rdddi
 截到	jddzuv
 多川	dlwtuu
+地笼网	dlwvu
 培信	pwxbv
 上泼	eppli
 乳泣	rjqku
@@ -201756,7 +202062,7 @@ U盘	ydpf
 近圆	jbytu
 亦长	ykqpou
 瑶田	yztmvi
-广店	gxdmo
+广店	gxdmoo
 清田	qgtmai
 名部	mgbjuo
 时每	ekmwou
@@ -203701,7 +204007,6 @@ U盘	ydpf
 会染	hbrfia
 剔着	tkfeo
 剔着	tkqeo
-不奖	bjjxvo
 凝绮	ngqko
 哲哲	fefei
 哲哲	feqei
@@ -203787,7 +204092,7 @@ U盘	ydpf
 辆和	lxhevu
 包尾	bzwwu
 另推	lgtb
-上遥	epyzi
+上遥	epyziu
 搅去	jcqli
 病则	bgzeo
 嵌纱	qmesi
@@ -204035,6 +204340,7 @@ U盘	ydpf
 罗韩	llhfi
 治咳	fkkea
 头梅	tdmwov
+特调模型	tdmxuo
 潘坊	pffp
 容发	ryfso
 绣池	xqwka
@@ -204289,7 +204595,8 @@ U盘	ydpf
 喷黑	pnhw
 叫金	jcjboi
 课和	keheo
-派好	phhzaa
+派好	phhza
+拍号	phhzio
 稍冻	ezdy
 哪卧	nswlov
 解巾	jdjbui
@@ -204367,7 +204674,6 @@ U盘	ydpf
 搜我	sdwl
 洛苞	llbzai
 啊拉	xslsoi
-嘉铭	jsmgvi
 捷迅	jdxwi
 哈杰	hsjd
 宁根	nggn
@@ -204711,6 +205017,7 @@ U盘	ydpf
 侮诮	wjqci
 敏郎	mblp
 铁色	tdse
+贴色	tdsea
 团和	tthei
 洗底	xkdkao
 曲樟	qlqpiv
@@ -205662,7 +205969,8 @@ U盘	ydpf
 假赃	jszpia
 抗挣	kpqri
 灰凉	hblx
-范园	ffyt
+范园	ffytii
+反怨	ffyt
 太悖	thbwv
 所吸	slxkuo
 诺波	nlbl
@@ -205973,7 +206281,8 @@ U盘	ydpf
 了锁	leslai
 只卦	fkgqov
 班族	bfzjv
-传留	wtlqi
+传留	wtlqiu
+传流	wtlqi
 常骑	jpqki
 饮具	ybjlu
 潘捷	pfjda
@@ -206041,7 +206350,8 @@ U盘	ydpf
 濡迟	rjwkaa
 阴疽	ybjla
 雪转	xhftv
-朗和	lpheo
+朗和	lpheou
+礼品回收	lpheo
 桩体	fxtk
 桩体	fmtk
 哈将	hsjx
@@ -206125,7 +206435,6 @@ U盘	ydpf
 地选	dkxt
 前啦	qmlsoo
 蟹们	xdmnu
-感在	gfzhvv
 于桥	ylqcv
 航票	hppcu
 粥少	fdeza
@@ -206479,7 +206788,9 @@ U盘	ydpf
 快移	kgyko
 旺沙	wpeso
 勾扯	gdweu
+够扯	gdweui
 勾扯	gdjeu
+够扯	gdjeui
 卫胃	wwwwai
 熏炙	xwfku
 熏制	xwfkuu
@@ -207433,7 +207744,7 @@ U盘	ydpf
 亮少	lxez
 另狠	lghn
 嗣守	skedo
-啦我	lswlo
+啦我	lswlou
 鸟不	ncbju
 每灌	mwgtu
 搬抬	bfthi
@@ -207547,7 +207858,6 @@ U盘	ydpf
 马踩	mschao
 失服	ekfjuu
 庄灶	fxzzoo
-庄灶	fmzzoo
 倒这	dzfeio
 倒这	dzqeio
 类喻	lwyloo
@@ -207650,7 +207960,6 @@ U盘	ydpf
 牛队	nqdb
 与麦	ylmhv
 穗的	sbdeu
-图丽	tjlkiv
 自携	zkxdu
 快片	kgpmo
 盆脏	pnzp
@@ -208426,6 +208735,7 @@ U盘	ydpf
 常枫	jpfri
 沙旁	espp
 乱神	ltenu
+乱审	ltenuo
 散走	sfzdv
 叫累	jclwo
 投准	tdqw
@@ -208654,7 +208964,7 @@ U盘	ydpf
 弄车	nywe
 弄车	nyjev
 搜掉	sddc
-绕轴	rzfda
+绕轴	rzfd
 折走	fezdi
 折走	qezdi
 全乾	qtqmi
@@ -208858,7 +209168,7 @@ U盘	ydpf
 淋多	lbdl
 特丽	telkuv
 听更	tggro
-笑都	xcddu
+笑都	xcdduu
 再捆	zhkwvi
 神亭	entgoo
 谩天	mftmov
@@ -209059,7 +209369,6 @@ U盘	ydpf
 召良	qzlxa
 召良	fzlxa
 潘展	pfqfa
-振祥	qnxxi
 解钾	jdjsu
 静说	jgelv
 后峡	hdxsu
@@ -209681,7 +209990,7 @@ U盘	ydpf
 田垒	tmlwi
 马迪	msdkai
 马痘	msdda
-了财	lech
+了财	lecha
 云柱	ywqjv
 称字	jrzkuo
 泗兴	skxgao
@@ -210430,7 +210739,6 @@ U盘	ydpf
 云强	ywqxv
 岁和	sbhei
 上眠	epmmii
-务希	wjxku
 捆给	kwgw
 瞎念	xsnmi
 贴触	tdjjau
@@ -210735,7 +211043,8 @@ U盘	ydpf
 尘容	jnryi
 附套	fjtza
 梳呢	ejne
-棒错	bpcl
+棒错	bpclvi
+帮错	bpcl
 欠行	qmxgu
 今存	jbcwi
 控抑	kyyki
@@ -210793,6 +211102,7 @@ U盘	ydpf
 哥都	geddv
 价效	jsxcio
 扳球	bfqqi
+半抓	bfqqo
 沟的	gddea
 高你	gznko
 检正	jmqrv
@@ -211022,6 +211332,7 @@ U盘	ydpf
 卡莲	qslmi
 踩呢	chne
 贾昊	jshzvo
+嘉豪	jshzvo
 嘎嘛	gsmso
 多草	dlczu
 折齿	fewki
@@ -212871,7 +213182,7 @@ U盘	ydpf
 猛亲	mrqbu
 吟窗	ybwx
 吟窗	ybwm
-广泗	gxsk
+广泗	gxsko
 空结	kyjdoa
 贝洛	bwlla
 成商	jrepvo
@@ -213261,7 +213572,7 @@ U盘	ydpf
 送厂	syjpo
 蛇目	eemj
 李焕	lkhtv
-靓彩	jgchv
+靓彩	lxchvu
 计看	jkkfo
 文瀚	wnhfo
 蚩鄙	wkbkao
@@ -213842,7 +214153,6 @@ U盘	ydpf
 疯着	frfeo
 疯着	frqeo
 满途	mftja
-胡宏	hjhy
 斗赢	ddygo
 屯佃	twdmvi
 外意	whyku
@@ -213911,7 +214221,7 @@ U盘	ydpf
 白寄	bhjkuo
 很忍	hnrnua
 再慌	zhhxv
-屁过	pkgl
+屁过	pkglav
 栅状	fsfxv
 栅状	fsfm
 抗婊	kpbc
@@ -214084,7 +214394,7 @@ U盘	ydpf
 阴廉	yblma
 邀召	yzqzu
 邀召	yzfzu
-美然	mwrfo
+美然	mwrfou
 最间	zbjmoo
 完把	wfbsoi
 便短	bmdti
@@ -214260,6 +214570,7 @@ U盘	ydpf
 烦笼	fflyou
 面建	mmjmva
 高福	gzfjoo
+高腐	gzfj
 招你	qznki
 招你	fznki
 蓬塞	prsh
@@ -214339,7 +214650,7 @@ U盘	ydpf
 过嘛	glmsv
 亦打	ykdsoi
 柔哪	rdnsa
-我别	wlbdu
+我别	wlbd
 复绕	fjrzu
 胃瘫	wwtfi
 揉给	rdgw
@@ -214352,7 +214663,6 @@ U盘	ydpf
 边卒	bmzjao
 娘科	nxke
 以推	yktbai
-魏丽	wwlkuv
 轩复	xtfjv
 铁撬	tdqcii
 苗泽	mcze
@@ -214442,7 +214752,8 @@ U盘	ydpf
 奏定	zddgv
 走顶	zddg
 喙息	hbxko
-岁且	sbqd
+岁且	sbqdi
+碎切	sbqd
 嚼虱	jhekoa
 如并	rjbga
 书读	ejdja
@@ -214684,7 +214995,8 @@ U盘	ydpf
 扶挺	fjtgi
 并掉	bgdco
 得盖	degh
-克老	kelzu
+克老	kelzuu
+氪佬	kelzu
 万乔	wfqcv
 乔侃	qckf
 日图	rktjo
@@ -214804,7 +215116,9 @@ U盘	ydpf
 冷给	lrgwo
 和垂	hewbu
 鹤吹	hewb
-外去	whql
+外去	whqluv
+歪曲	whqlv
+外区	whql
 本战	bnqfv
 粗勇	cjyyo
 奎池	kbwk
@@ -214861,7 +215175,7 @@ U盘	ydpf
 类及	lwjkou
 此策	ckce
 吴亚	wjyso
-章景	qpjgoo
+章景	qpjgo
 要达	yzdsvv
 但刚	dfgpii
 致荚	fkjsv
@@ -215016,6 +215330,7 @@ U盘	ydpf
 底缘	dkytoa
 云蕾	ywlwv
 代天	dhtmi
+待填	dhtmu
 冥途	mgtjo
 丁车	dgwev
 丁车	dgjev
@@ -215319,7 +215634,7 @@ U盘	ydpf
 解狐	jdhjuu
 逸麟	yklbu
 再呢	zhnev
-晦庵	hbxfoo
+惠安	hbxfvo
 巧不	qcbjv
 受女	ednl
 粗慢	cjmf
@@ -216093,6 +216408,7 @@ U盘	ydpf
 着暗	qexfo
 小廿	xcnmi
 润屋	rwwja
+任务窗口	rwwk
 之款	fkkto
 翔和	xxheou
 廊屋	lpwj
@@ -216709,7 +217025,7 @@ U盘	ydpf
 木棠	mjtpv
 应贴	ygtdo
 忍字	rnzka
-你叔	nkeji
+你叔	nkejii
 岳源	yhytua
 风还	frhhuv
 风还	frhtu
@@ -217041,7 +217357,6 @@ U盘	ydpf
 长诺	qpnlu
 民林	mblb
 肌壁	jkbkua
-张泾	qpjgaa
 片年	pmnm
 钱揣	qmwg
 中掏	fytzi
@@ -217749,6 +218064,7 @@ U盘	ydpf
 范妮	ffnki
 梦星	mrxgvo
 虽爱	sbxho
+碎屑	sbxh
 寝了	qbleo
 太总	thzyv
 所喝	slheu
@@ -217968,7 +218284,7 @@ U盘	ydpf
 啊要	xsyzo
 太缩	thslv
 护桥	hjqci
-女或	nlhla
+女或	nlhlav
 画马	hqmsva
 追快	fbkg
 当镜	dpjgii
@@ -218231,7 +218547,8 @@ U盘	ydpf
 楚茨	jjckvi
 底这	dkfeoo
 底这	dkqeo
-刀器	dzqka
+刀器	dzqkao
+刀气	dzqka
 贼也	zwyea
 应厢	ygxxov
 广怀	gxhg
@@ -218405,8 +218722,12 @@ U盘	ydpf
 寨都	qhddou
 寨都	fhddou
 呛慢	qxmfo
-会超	hbwzi
+会超	hbwziv
+会炒	hbwzi
+会潮	hbwzia
 会超	hbjzi
+会炒	hbjzio
+会潮	hbjzia
 速拼	sjpbv
 则签	zeqm
 珍娘	qnnxv
@@ -218617,6 +218938,7 @@ U盘	ydpf
 难令	nflga
 雪影	xhygvo
 灭莽	mdmp
+毛都没长齐	mdmqu
 灯温	drwno
 篑翷	kblb
 超煮	wzqjvu
@@ -218842,7 +219164,11 @@ U盘	ydpf
 泽下	zexs
 绝小	jhxc
 阶车	jdwea
-阶车	jdje
+阶车	jdjea
+接车	jdjei
+借车	jdje
+绝对精神	jdjeaa
+界车	jdjeiv
 情很	qghn
 辰立	jnlkv
 并追	bgfbo
@@ -219600,6 +219926,8 @@ U盘	ydpf
 车真	weqnvu
 车真	jeqnvu
 税等	ebdru
+谁打	ebds
+谁大	ebdso
 旁都	ppdd
 朗在	lpzho
 后地	hddkuv
@@ -220570,7 +220898,8 @@ U盘	ydpf
 总镇	zyqn
 宗命	zymg
 愤闷	fnmnoo
-对段	dbdta
+对段	dbdtau
+对端	dbdta
 拌都	bfddi
 忍不	rnbja
 阳澜	yplf
@@ -220958,6 +221287,7 @@ U盘	ydpf
 煮蛇	qjeeui
 太夸	thkq
 步炮	bjpzi
+步跑	bjpzio
 尔班	xjbfu
 捆吧	kwbsi
 侨住	qcqji
@@ -221119,6 +221449,7 @@ U盘	ydpf
 八运	bsywu
 漆侠	qkxsa
 团每	ttmw
+特调模型	ttmx
 富口	fjkdo
 久啊	jqxsu
 的储	dejjui
@@ -221683,7 +222014,8 @@ U盘	ydpf
 普能	pjnr
 与龙	yllyvv
 吴宅	wjqho
-吴宅	wjfho
+吴宅	wjfhoo
+误摘	wjfho
 雪烦	xhffv
 相空	xxkyvo
 翠庭	cbtg
@@ -221988,7 +222320,8 @@ U盘	ydpf
 马袅	msnca
 余强	ylqxia
 很训	hnxwuo
-阵词	qnck
+阵词	qncka
+真次	qnck
 丕扬	pkypv
 人测	rnce
 年热	nmre
@@ -223005,7 +223338,8 @@ U盘	ydpf
 吵又	jzydo
 猜坏	chhguv
 碗肉	wfrdv
-你讨	nktzi
+你讨	nktzio
+你套	nktzi
 脚韵	jcywuo
 款萨	ktss
 抵季	dkjkiu
@@ -223175,7 +223509,8 @@ U盘	ydpf
 太租	thzjvu
 得米	demku
 挺兵	tgbgiu
-课役	keyko
+课役	keykou
+课艺	keykoi
 六对	lqdbo
 地度	dkdjv
 屋况	wjkxa
@@ -223605,8 +223940,11 @@ U盘	ydpf
 暖棉	ntmmo
 快采	kgcho
 本狗	bngdv
-截车	jdweu
-截车	jdjeu
+截车	jdweuv
+街车	jdweu
+截车	jdjeuv
+劫车	jdjevv
+街车	jdjeu
 了咋	lezs
 美者	mwfeou
 美者	mwqeou
@@ -223817,7 +224155,7 @@ U盘	ydpf
 来坏	lhhg
 拆将	jhjxio
 庙祀	mcskoo
-漂都	pcdda
+漂都	pcddau
 塘卜	tpblv
 彰冠	qpgto
 拼斥	pbwki
@@ -224416,7 +224754,7 @@ U盘	ydpf
 找支	fzfkiu
 轧材	ysch
 上扯	epweii
-上扯	epjei
+上扯	epjeii
 笏仔	hjzhui
 学段	xhdt
 铁是	tdekio
@@ -226120,7 +226458,9 @@ U盘	ydpf
 焊把	hfbsoi
 御辇	ylnmu
 的便	debm
-渔鹰	ylyg
+渔鹰	ylyga
+越来越高	ylyg
+预盈	ylygaa
 久奎	jqkbu
 哭咯	kjgeoo
 情物	qgwjo
@@ -226408,7 +226748,8 @@ U盘	ydpf
 切丸	qdwfv
 攻球	gyqqv
 拉亚	lsysi
-女祸	nlhlao
+女祸	nlhla
+能量洪流	nlhl
 博傅	blfjui
 墩中	dwfyv
 蔡福	chfjio
@@ -226694,7 +227035,8 @@ U盘	ydpf
 晚练	wflmo
 头三	tdsfo
 当煦	dpxl
-道姓	dzxgo
+道姓	dzxgoa
+道性	dzxgo
 亏全	kbqt
 阽死	dmska
 唐奕	tpykoo
@@ -226775,7 +227117,7 @@ U盘	ydpf
 鸦黑	yshwv
 唯开	wwkho
 四唤	skhtio
-可捞	kelzv
+可捞	kelz
 奇梦	qkmrv
 钢槎	gpwsiv
 雷铎	lwdlv
@@ -226911,7 +227253,6 @@ U盘	ydpf
 景快	jgkg
 六丁	lqdgo
 奸回	jmhbai
-狼和	lpheu
 除躺	jjtpau
 考促	kzcj
 未爬	wwpsv
@@ -227573,7 +227914,10 @@ U盘	ydpf
 块组	kgzjv
 有唐	ydtpvo
 敢抗	gfkpa
-光寺	gxski
+光寺	gxskiv
+光私	gxski
+光丝	gxsk
+逛死	gxsku
 七叔	qkejvi
 应判	ygpfo
 遑多	hxdl
@@ -227825,7 +228169,7 @@ U盘	ydpf
 随走	sbzd
 搂起	ldqki
 育辰	yljnov
-到巴	dzbsv
+到吧	dzbsv
 蚁不	ykbjiv
 傲恕	xzeji
 了周	lefd
@@ -228280,13 +228624,13 @@ U盘	ydpf
 苏闸	sjfs
 豆蔓	ddmfvi
 哦做	xlzlo
-均痒	jwypv
+均痒	jwypvo
 多徕	dllhuu
 派唐	phtpa
 了套	letza
 特改	teghu
 妖俏	yzqca
-长泾	qpjgua
+长泾	qpjgu
 渔洋	ylyp
 蛮阔	mfkl
 上享	epxxio
@@ -228383,7 +228727,8 @@ U盘	ydpf
 昆泰	kwtho
 摔上	egepi
 古溶	gjryua
-扇枕	efqno
+扇枕	efqnov
+闪帧	efqno
 缪尔	mdxj
 尾白	wwbha
 梦似	mrekv
@@ -228473,7 +228818,7 @@ U盘	ydpf
 核下	hexsv
 杏灵	xglgva
 森能	snnr
-勿吸	wjxkuo
+勿吸	wjxku
 上射	epeeiu
 兆明	qzmgu
 兆明	fzmgu
@@ -229366,6 +229711,8 @@ U盘	ydpf
 可郎	kelpv
 囝屋	jmwjia
 或擦	hlcs
+霍乱草	hlcv
+还亮草	hlcvo
 过苦	glkjv
 间曾	jmcroo
 田口	tmkd
@@ -230441,7 +230788,7 @@ U盘	ydpf
 臣位	jnwwv
 面棒	mmbp
 与衰	ylegv
-久好	jqhzu
+久好	jqhzua
 网双	wpexi
 网双	wpemi
 喊少	hfezo
@@ -230954,7 +231301,7 @@ U盘	ydpf
 象猫	xxmzu
 涂灰	tjhb
 面去	mmqlvv
-川柳	wtlqu
+川柳	wtlquv
 阿兵	xsbga
 亭南	tgnfo
 羞答	xqdso
@@ -231030,7 +231377,7 @@ U盘	ydpf
 够进	gdjbuv
 索广	slgx
 塞韦	shwwov
-晾至	lxfko
+晾至	lxfkov
 扒在	bszhi
 就苦	jqkjo
 庆民	qgmb
@@ -231711,7 +232058,8 @@ U盘	ydpf
 刚二	gpxji
 含村	hfcwi
 验墒	yfepav
-舌阀	eefsu
+舌阀	eefsuo
+射炸	eefsu
 如轮	rjlwa
 及应	jkygu
 出特	jjte
@@ -231738,6 +232086,7 @@ U盘	ydpf
 帅马	egmsia
 剑芒	jmmp
 列性	ldxgvo
+列行	ldxgvu
 惑四	hlskv
 彭堡	prbz
 心草	xbczo
@@ -232994,7 +233343,6 @@ U盘	ydpf
 值段	fkdti
 伶雯	lgwni
 和跨	hekq
-伍习	wjxki
 套买	tzmh
 苦尽	kjjbi
 詹宁	qfng
@@ -233936,7 +234284,8 @@ U盘	ydpf
 填加	tmjsva
 天家	tmjsvo
 误闯天家劝余放下手中沙	tmjsvo
-身土	entju
+身土	entjuv
+身图	entju
 追像	fbxxu
 鲁帕	ljpsu
 世福	ekfjvo
@@ -234023,7 +234372,6 @@ U盘	ydpf
 里莫	lkmli
 受子	edzku
 只表	fkbco
-袁婧	ytjgva
 暖喔	ntxl
 着桑	fespo
 着桑	qespo
@@ -234171,7 +234519,6 @@ U盘	ydpf
 省将	erjxi
 偶攻	xdgyi
 刚那	gpnsi
-许英	xlygo
 需法	xlfsv
 来翻	lhffv
 书算	ejsta
@@ -234197,7 +234544,7 @@ U盘	ydpf
 金善	jbefi
 双丘	exqq
 双丘	emqq
-藉慰	jkwwia
+藉慰	jkwwi
 范琦	ffqkiv
 闹拉	nzls
 真绑	qnbpu
@@ -234747,7 +235094,7 @@ U盘	ydpf
 丢都	dqdd
 岂说	qkeli
 迎波	ygblu
-爱痛	xhtyu
+爱痛	xhtyuo
 多残	dlcfuv
 最耐	zbnho
 凤来	frlhu
@@ -234900,7 +235247,6 @@ U盘	ydpf
 啡荬	fwmho
 习和	xkheau
 等幂	drmku
-场与	jpylvv
 从菡	cyhfi
 在鬼	zhgbvu
 白小	bhxcu
@@ -235205,6 +235551,7 @@ U盘	ydpf
 炕毡	kpqfo
 蜜熊	mkxy
 根条	gntc
+茛苕	gntci
 怠说	dhel
 好勇	hzyya
 烟壳	yfkeov
@@ -235317,6 +235664,7 @@ U盘	ydpf
 率虽	llsb
 变僵	bmjxo
 廆山	gbefo
+鬼扇	gbefu
 个摸	gemli
 争暖	qrnt
 每睡	mwebu
@@ -235660,7 +236008,6 @@ U盘	ydpf
 文赋	wnfjoa
 乃伟	nhwwa
 外秀	whxq
-袁菁	ytjgvi
 彭尼	prnkv
 笑案	xcxfu
 佩珊	pwefi
@@ -235764,7 +236111,6 @@ U盘	ydpf
 冒列	mzld
 合逢	hefri
 张晴	qpqgao
-岢苡	keyki
 皆轻	jdqgv
 看和	kfhei
 妇宁	fjnga
@@ -235928,6 +236274,7 @@ U盘	ydpf
 抖腕	ddwfiu
 借从	jdcyi
 冻酸	dyst
+垫音色图	dysti
 标便	bcbm
 蛋丸	dfwfau
 楼窑	ldyzvo
@@ -236021,7 +236368,7 @@ U盘	ydpf
 那村	nscwa
 较照	jcqzv
 较照	jcfzv
-应返	ygffo
+应返	ygff
 守给	edgwo
 三穿	sfwtv
 廉举	lmjlo
@@ -236287,7 +236634,8 @@ U盘	ydpf
 莫谓	mlwwi
 来停	lhtgvi
 梧宅	wjqhv
-梧宅	wjfhv
+梧宅	wjfhvo
+无债	wjfh
 花组	hqzji
 张莎	qpesai
 东抄	dywzvi
@@ -236312,6 +236660,7 @@ U盘	ydpf
 油碘	yddmav
 犹寒	ydhfu
 边刚	bmgpa
+背面跟拍	bmgpi
 晚从	wfcy
 郝桥	hzqcv
 怪难	ggnf
@@ -236615,6 +236964,7 @@ U盘	ydpf
 合祛	heqlio
 喘快	wtkgo
 换片	htpmi
+还片	htpmv
 扦门	qmmni
 采珊	chefuv
 片无	pmwju
@@ -236876,7 +237226,8 @@ U盘	ydpf
 睡饱	ebbz
 商震	epqnov
 让强	rpqx
-村总	cwzy
+村总	cwzyv
+财务自由	cwzy
 经录	jglja
 山清	efqgia
 沥林	lklba
@@ -237254,7 +237605,7 @@ U盘	ydpf
 船将	wtjxuo
 廖爱	lcxhou
 巡进	xwjb
-联柬	lmjmv
+联柬	lmjmvv
 督相	djxxi
 多便	dlbmui
 吴帅	wjego
@@ -238800,7 +239151,7 @@ U盘	ydpf
 胖是	ppek
 抽少	wdezi
 浅夏	qmxsa
-嶂下	qpxsi
+掌下	qpxsi
 据彭	jlpri
 冥熏	mgxw
 贩军	ffjwa
@@ -238867,6 +239218,7 @@ U盘	ydpf
 炔属	gbejo
 拘陨	jlywia
 往该	wpgh
+网盘哥	wpgi
 富卓	fjflo
 敌巢	dkwzua
 敌巢	dkjzua
@@ -238898,7 +239250,7 @@ U盘	ydpf
 云岩	ywyfvi
 太敬	thjgvi
 苏洛	sjllia
-皆溜	jdlqv
+皆留	jdlqv
 办以	bfyka
 才了	chlev
 碰啊	prxsv
@@ -239001,6 +239353,7 @@ U盘	ydpf
 伪术	wwejiv
 茶席	wsxki
 扭抱	nqbzi
+牛堡	nqbzu
 太哀	thxhvo
 某欠	mdqmv
 偏炫	pmxt
@@ -239046,6 +239399,8 @@ U盘	ydpf
 和昆	hekwuo
 噪逐	zzqjo
 辅平	fjpgv
+俯拍	fjph
+浮排	fjpha
 堡则	bzze
 曾仁	crrnoi
 勤似	qbekvi
@@ -239122,7 +239477,7 @@ U盘	ydpf
 赛璐	shlj
 了怒	lenj
 求掉	qqdcv
-很撑	hnjrui
+很撑	hnjr
 盟会	mrhbo
 秋海	qqhh
 岂改	qkghi
@@ -239811,7 +240166,7 @@ U盘	ydpf
 沮解	jljda
 绝别	jhbda
 裱背	bcbwo
-巧莉	qclkv
+鞘里	qclkvi
 跨间	kqjm
 厄苦	xekj
 敏悟	mbwj
@@ -240726,6 +241081,7 @@ U盘	ydpf
 惟在	wwzho
 弄蒸	nyqrvi
 出总	jjzy
+经济自由	jjzya
 普马	pjms
 紫翠	zkcb
 须谈	xltfu
@@ -241783,7 +242139,7 @@ U盘	ydpf
 小冷	xclr
 丫巴	ysbso
 了贵	legba
-头洋	tdypo
+头洋	tdypoa
 惰轮	dllwo
 细陈	xkjnaa
 易骗	ykpmo
@@ -241852,7 +242208,7 @@ U盘	ydpf
 固村	gjcwi
 韩成	hfjru
 相跟	xxgnv
-初晓	jjxco
+初晓	jjxcoo
 紧呀	jbysio
 张增	qpzr
 关震	gtqnov
@@ -242450,7 +242806,8 @@ U盘	ydpf
 项橐	xxtlv
 租租	zjzju
 夸布	kqbjv
-连倒	lmdzv
+连倒	lmdzvi
+连道	lmdzv
 赤井	wkjgv
 下全	xsqtv
 跨所	kqsl
@@ -242590,7 +242947,6 @@ U盘	ydpf
 藤轮	trlwi
 阵码	qnmsa
 很村	hncwu
-妥英	tlygu
 象体	xxtkui
 侧脐	ceqkiu
 白丸	bhwfuu
@@ -242613,7 +242969,7 @@ U盘	ydpf
 俺哥	xfgeiv
 号张	hzqpo
 张劲	qpjba
-张劲	qpjgaa
+涨劲	qpjg
 塔矢	tsekvu
 商豪	ephzoo
 梁枕	lxqnav
@@ -244126,7 +244482,7 @@ U盘	ydpf
 小叙	xcxli
 扩改	klgh
 瑞说	rbel
-应凡	ygffou
+应反	ygffo
 蛮推	mftboi
 档氖	dpnh
 在山	zhefvi
@@ -244423,7 +244779,8 @@ U盘	ydpf
 产他	jftso
 大佩	dspwv
 用恩	yyxn
-作舍	zleei
+作舍	zleeii
+坐折	zleei
 剥坏	blhg
 运草	ywczv
 杜行	djxgvu
@@ -244486,7 +244843,7 @@ U盘	ydpf
 都静	ddjguv
 塔格	tsgev
 天三	tmsf
-层系	crxka
+层系	crxkau
 最利	zblkou
 嗲乓	ddppo
 标程	bcjrv
@@ -244574,7 +244931,8 @@ U盘	ydpf
 好扫	hzsza
 凡对	ffdbu
 梗呛	grqxv
-偕户	xdhji
+偕户	xdhjio
+蝎虎	xdhji
 丰绪	frxlva
 必少	bkezo
 迭塔	ddtsu
@@ -245729,7 +246087,6 @@ U盘	ydpf
 温王	wnwpav
 一姑	ykgjva
 吨加	dwjso
-啥阿	esxsoa
 妄染	wprfoa
 查风	wsfrv
 苏集	sjjkii
@@ -245743,6 +246100,8 @@ U盘	ydpf
 贷完	dhwfio
 以琳	yklba
 阿神	xsenao
+瞎伸	xseni
+瞎审	xsenio
 竖柱	ejqji
 若达	rldsiv
 有萄	ydtzvi
@@ -246188,6 +246547,7 @@ U盘	ydpf
 和苏	hesjui
 非饮	fwybi
 楼很	ldhnv
+漏行	ldhp
 的钙	deghui
 等含	drhf
 伯虔	blqm
@@ -246450,7 +246810,8 @@ U盘	ydpf
 佛者	flfeiu
 佛者	flqeiu
 宗人	zyrno
-哪捉	nsfl
+哪捉	nsflo
+哪桌	nsfl
 才传	chwtv
 齐笑	qkxco
 率用	llyyo
@@ -246632,7 +246993,7 @@ U盘	ydpf
 厦购	esgdv
 年李	nmlkuv
 让高	rpgzo
-倒巴	dzbsi
+倒把	dzbsi
 耳癌	xjxhvo
 胡健	hjjmui
 麻命	msmgo
@@ -247147,7 +247508,8 @@ U盘	ydpf
 守口	edkdo
 必称	bkjrou
 个脑	genz
-俊凡	jwff
+俊凡	jwffi
+唇反	jwff
 沉坠	jnfb
 岸粉	xffni
 闭港	bkgp
@@ -247392,6 +247754,7 @@ U盘	ydpf
 块我	kgwlv
 较淫	jcybv
 千锤	qmwbu
+正面微侧	qmwcvv
 再注	zhqjva
 埃索	xhslv
 形素	xgsjvv
@@ -247455,8 +247818,8 @@ U盘	ydpf
 挺喷	tgpni
 稍香	ezxxuu
 了才	lechav
+辣手摧花	lech
 行代	xgdhu
-井韦	jgwwv
 新万	xbwfov
 贾博	jsblvu
 贵也	gbye
@@ -247479,7 +247842,7 @@ U盘	ydpf
 朱基	qjjkuv
 深流	enlqaa
 诗昆	ekkwo
-批到	pkdziv
+批到	pkdzi
 圭女	gbnlv
 更古	grgjv
 不侨	bjqcv
@@ -247495,7 +247858,7 @@ U盘	ydpf
 色门	semn
 诱进	ydjbo
 乡园	xxyta
-膏雨	gzylo
+高逾	gzylo
 而买	xjmhva
 粒砂	lkeso
 补退	bjtboa
@@ -248502,7 +248865,8 @@ U盘	ydpf
 哒啦	dslso
 当泰	dpth
 正庆	qrqgvo
-该玩	ghwfov
+该玩	ghwfo
+盖碗	ghwfov
 和调	hetc
 和调	hedcu
 召辱	qzrja
@@ -248581,6 +248945,7 @@ U盘	ydpf
 唐努	tpnj
 官着	gtfeoo
 官着	gtqeo
+惯着	gtqeoo
 商们	epmno
 操这	czfei
 操这	czqei
@@ -248730,7 +249095,7 @@ U盘	ydpf
 孔方	kyfpa
 个军	gejwio
 圆铁	yttdi
-或低	hldkvi
+或低	hldk
 或转	hlftv
 须流	xllqu
 等州	drfdu
@@ -248854,7 +249219,7 @@ U盘	ydpf
 茂龙	mzly
 八抗	bskp
 应朵	ygdlo
-平真	pgqnv
+平真	pgqnvu
 汤敬	tpjgai
 射师	eeeku
 汪刚	wpgpa
@@ -249682,6 +250047,8 @@ U盘	ydpf
 留洞	lqdyu
 香旋	xxxtu
 墙残	qxcf
+抢猜	qxchi
+抢菜	qxch
 板六	bflqv
 流浓	lqnya
 规方	gbfpv
@@ -250101,7 +250468,6 @@ U盘	ydpf
 余荡	yldpi
 社港	eegpo
 测孔	cekya
-战凯	qfkhi
 朗图	lptj
 乖坏	gghgu
 场超	jpwzv
@@ -250144,7 +250510,6 @@ U盘	ydpf
 被遣	bwqmoi
 保拉	bzlsii
 穿啦	wtlso
-煌阎	hxyfoo
 搜哪	sdnsio
 的涉	deeeu
 软分	rtfn
@@ -251059,7 +251424,6 @@ U盘	ydpf
 助唱	qjjpio
 那断	nsdtao
 高仍	gzrr
-梁陟	lxfka
 觅人	mkrnu
 各租	gezjuu
 够料	gdlcuo
@@ -251812,6 +252176,8 @@ U盘	ydpf
 相荣	xxryvi
 佩拉	pwlsi
 批壳	pkkei
+劈砍	pkkf
+披砍	pkkfi
 林让	lbrp
 应趸	ygdwov
 杜说	djel
@@ -251987,7 +252353,6 @@ U盘	ydpf
 要扯	yzjevi
 出佐	jjzl
 均嫩	jwnnv
-景伟	jgwwoi
 大陪	dspwva
 都利	ddlkuu
 缝包	frbza
@@ -251995,7 +252360,8 @@ U盘	ydpf
 巴和	bsheau
 未涩	wwseva
 尔鸟	xjncu
-于庄	ylfxv
+于装	ylfxvo
+一览众山小	ylfxv
 于庄	ylfmv
 炉瘤	ljlqo
 米奶	mknh
@@ -252045,6 +252411,7 @@ U盘	ydpf
 鳄目	xemj
 城狐	jrhjvu
 掺沙	cfesi
+掺啥	cfes
 女等	nldra
 被参	bwcfoa
 使着	ekfeio
@@ -252224,7 +252591,7 @@ U盘	ydpf
 大埕	dsjrvv
 王旅	wpllvo
 伯鲁	bllji
-戴逵	dhkb
+带盔	dhkb
 诺兰	nllfo
 球漏	qqldv
 停些	tgxdi
@@ -252249,7 +252616,7 @@ U盘	ydpf
 斯仍	skrr
 且谈	qdtfi
 御骋	yljru
-牛杜	nqdj
+牛肚	nqdj
 从台	cyth
 足力	zjlkoa
 收哪	ednsa
@@ -252272,7 +252639,7 @@ U盘	ydpf
 恨哦	hnxlo
 根各	gngev
 鱼说	yleluo
-长狭	qpxsuu
+长狭	qpxsu
 兆象	qzxxuu
 兆象	fzxxuu
 人咋	rnzs
@@ -252352,7 +252719,6 @@ U盘	ydpf
 左降	zljxv
 蜡腺	lsxmi
 乡委	xxwwa
-许颖	xlygou
 很耕	hngr
 是乖	ekggou
 河站	heqfa
@@ -254353,7 +254719,7 @@ U盘	ydpf
 跨设	kqeeoo
 栓的	etdev
 的澡	dezzua
-杂宝	zsbz
+杂宝	zsbzu
 能黄	nrhx
 慢狎	mfxso
 够租	gdzjuu
@@ -255371,7 +255737,7 @@ U盘	ydpf
 退炮	tbpz
 某晚	mdwfv
 三坑	sfkr
-册在	cezh
+册在	cezhu
 把却	bsqhi
 加缀	jsfb
 被海	bwhhoa
@@ -255582,7 +255948,7 @@ U盘	ydpf
 者日	ferku
 者日	qerku
 她帮	tsbpa
-连雄	lmxyv
+连雄	lmxyvv
 裴宣	pwxti
 攫近	jhjbiu
 名黑	mghwu
@@ -255664,7 +256030,7 @@ U盘	ydpf
 各重	gefyuu
 很摄	hneeui
 么做	mezl
-了贝	lebw
+了呗	lebw
 博洛	blllua
 稀纱	xkesu
 门帷	mnwwoi
@@ -256033,7 +256399,6 @@ U盘	ydpf
 挫力	cllk
 面楼	mmldv
 块肥	kgfwv
-张敬	qpjgai
 尸银	ekyba
 群啊	qwxsa
 恩还	xnhh
@@ -256409,6 +256774,8 @@ U盘	ydpf
 凡双	ffex
 凡双	ffem
 为黄	wwhxov
+微晃	wwhxu
+微慌	wwhxuo
 小断	xcdtio
 严冰	yfbgv
 洗足	xkzja
@@ -257117,7 +257484,7 @@ U盘	ydpf
 从包	cybziu
 裙飘	qwpc
 波与	blyla
-皮刀	pkdza
+皮刀	pkdzaa
 们喝	mnhei
 芜荟	wjhbi
 你系	nkxkiu
@@ -257222,7 +257589,6 @@ U盘	ydpf
 满发	mffsaa
 老就	lzjquo
 贝杉	bwefa
-竟委	jgwwou
 尾关	wwgta
 存额	cwxe
 我第	wldku
@@ -257234,6 +257600,8 @@ U盘	ydpf
 麻词	msckoo
 林耀	lbyzv
 雷明	lwmgvo
+累买	lwmh
+累卖	lwmhi
 半匝	bfzso
 舱都	cpddu
 较赢	jcygv
@@ -257460,7 +257828,6 @@ U盘	ydpf
 赫伦	helwv
 手函	edhfia
 北岔	bwwsiu
-詹铠	qfkhu
 残牛	cfnq
 神臂	enbk
 沃兹	wlzka
@@ -257990,7 +258357,8 @@ U盘	ydpf
 吴闽	wjmbo
 闽发	mbfso
 万刚	wfgpv
-越绝	yhjhv
+越绝	yhjhva
+越觉	yhjhv
 鲁索	ljslu
 菲恩	fwxn
 弄宽	nykt
@@ -258036,6 +258404,8 @@ U盘	ydpf
 泽杉	zeefav
 骋奈	jrnh
 货件	hljmi
+火碱	hljmo
+火剪	hljmoo
 男对	nfdbia
 三苯	sfbnv
 仙吕	xmllio
@@ -259958,7 +260328,6 @@ U盘	ydpf
 人您	rnnbi
 盲火	mphlo
 路新	ljxbo
-伪力	wwlkia
 够色	gdseu
 机画	jkhqvv
 元能	ytnr
@@ -260127,7 +260496,6 @@ U盘	ydpf
 朝拉	wzlsu
 朝拉	jzlsu
 水森	ebsn
-长杨	qpypuv
 刨茬	pzwsui
 多河	dlheua
 年比	nmbku
@@ -260729,7 +261097,7 @@ U盘	ydpf
 夫曼	fjmfv
 暖茶	ntws
 勿租	wjzjuu
-好证	hzqra
+好证	hzqrao
 日衰	rkeg
 蝻蛇	nfeeii
 山之	effkio
@@ -262244,7 +262612,6 @@ U盘	ydpf
 车考	wekzv
 车考	jekzv
 晓民	xcmbo
-张鲸	qpjgau
 着月	feyho
 着月	qeyho
 六宗	lqzy
@@ -262252,7 +262619,9 @@ U盘	ydpf
 痕泪	hnlwo
 谢您	xdnb
 爪抓	qzfq
-爪抓	fzfq
+找抓	qzfqi
+爪抓	fzfqu
+找抓	fzfq
 田雯	tmwni
 二错	xjcl
 执董	fkdyi
@@ -262463,7 +262832,7 @@ U盘	ydpf
 舒茨	ejckii
 书难	ejnfaa
 仿盛	fperiv
-应窃	ygqdo
+应窃	ygqdoo
 带饰	dhekvu
 马井	msjgav
 旋晕	xtywoo
@@ -262900,7 +263269,6 @@ U盘	ydpf
 乃者	nhqea
 拉掣	lswei
 拉掣	lsjeiu
-张阿	qpxsaa
 指海	fkhhi
 便闭	bmbki
 找马	qzmsia
@@ -263088,7 +263456,6 @@ U盘	ydpf
 挺压	tgysiv
 约累	yhlwa
 堪惊	kfjgv
-计巍	jkwwoi
 史菲	ekfwii
 中康	fykpio
 省州	erfdi
@@ -263577,7 +263944,7 @@ U盘	ydpf
 兽苑	edyto
 太残	thcfvv
 少赌	ezdjia
-鸟关	ncgtu
+鸟关	ncgtuo
 璋云	qpywv
 经和	jgheau
 扛错	kpcl
@@ -264392,7 +264759,6 @@ U盘	ydpf
 贬毁	bmhbau
 格妮	genkv
 喜瘦	xkedvo
-霍杰	hljdvv
 甚详	enxxv
 天洗	tmxkva
 阿力	xslkaa
@@ -264506,7 +264872,7 @@ U盘	ydpf
 日强	rkqx
 崇岗	wygpi
 纯快	jwkga
-池坊	wkfpa
+池坊	wkfpav
 连苏	lmsjv
 栓链	etlmv
 太咏	thyyv
@@ -264553,7 +264919,8 @@ U盘	ydpf
 供试	gyeki
 射卡	eeksu
 射卡	eeqsu
-退阵	tbqn
+退阵	tbqnaa
+腿枕	tbqn
 鼾症	hfqru
 个僧	gesr
 区满	qlmfva
@@ -264847,7 +265214,8 @@ U盘	ydpf
 该园	ghyto
 深掉	endcai
 羊坪	yppgo
-就然	jqrfo
+就然	jqrfou
+就燃	jqrfo
 上脏	epzp
 家丢	jsdqo
 了润	lerw
@@ -265328,7 +265696,8 @@ U盘	ydpf
 麇獐	jwqpo
 慧轩	hbxtvv
 让更	rpgr
-军反	jwffo
+军反	jwffou
+军犯	jwffo
 够肥	gdfwuu
 哲斯	feski
 哲斯	qeski
@@ -265550,7 +265919,7 @@ U盘	ydpf
 法增	fszr
 库南	kjnfo
 座脚	zljco
-队平	dbpga
+队平	dbpgav
 以杜	ykdjav
 使嗝	ekgeio
 久置	jqfkui
@@ -265746,6 +266115,7 @@ U盘	ydpf
 裴箬	pwrli
 淮歆	hgxbao
 伞状	sffxi
+三撞	sffxvi
 伞状	sffmi
 与内	ylnwv
 唤涑	htsjo
@@ -266854,7 +267224,8 @@ U盘	ydpf
 虐者	nhfei
 虐者	nhqei
 坚铭	jmmgii
-首放	edfpo
+首放	edfpoo
+守方	edfpo
 皇娥	hxxeua
 第集	dkjkui
 超明	wzmgv
@@ -267273,7 +267644,8 @@ U盘	ydpf
 晓邦	xcbpo
 漏疮	ldwx
 漏疮	ldwm
-挂咯	gqgei
+挂咯	gqgeio
+挂个	gqgei
 见双	jmexi
 见双	jmemi
 偏贼	pmzw
@@ -267346,6 +267718,7 @@ U盘	ydpf
 美缇	mwtkoa
 崔艺	cbykii
 换坏	hthg
+缓坏	hthga
 院特	ytte
 边阳	bmypa
 哭哪	kjnso
@@ -267362,7 +267735,7 @@ U盘	ydpf
 乜用	mdyy
 山重	efwyiu
 蜀风茶饮	efwyi
-山重	effyi
+山重	effyiu
 星昼	xgfdoa
 山铁	eftdi
 至点	fkdmvi
@@ -268162,7 +268535,7 @@ U盘	ydpf
 法首	fseda
 笔在	bkzhu
 子破	zkpla
-潘绥	pfsb
+盘碎	pfsb
 熟纸	ejfkoa
 并完	bgwfo
 第节	dkjdui
@@ -269058,7 +269431,6 @@ U盘	ydpf
 元了	ytlev
 把黑	bshwi
 免袒	mmtfuo
-方塘	fptpo
 荫桐	ybtyiv
 塘堂	tptpvi
 定系	dgxkou
@@ -269725,7 +270097,7 @@ U盘	ydpf
 着命	qemgoi
 所携	slxdui
 蛮累	mflwo
-柴强	jhqxi
+拆枪	jhqxi
 期酒	qkjq
 是乔	ekqcou
 约头	yhtdao
@@ -270482,7 +270854,8 @@ U盘	ydpf
 胪陈	ljjnu
 郝瑞	hzrb
 国伦	gllwi
-群养	qwyp
+群养	qwypa
+群羊	qwypao
 丧天	sptmu
 又容	ydryao
 折股	fegjiu
@@ -271769,7 +272142,6 @@ U盘	ydpf
 飞尽	fwjbaa
 球情	qqqgv
 羊洞	ypdyo
-据吴	jlwji
 枣皮	zzpk
 取呢	qlnev
 烦音	ffybo
@@ -272020,6 +272392,7 @@ U盘	ydpf
 王韶	wpezv
 穿慢	wtmfoo
 比没	bkmwv
+不可名状之物	bkmwvv
 亦冷	yklroo
 伶伫	lgqjii
 以筠	ykywa
@@ -272838,7 +273211,7 @@ U盘	ydpf
 胡丹	hjdfu
 不她	bjtsva
 添取	tmqla
-胥莹	xlyga
+续影	xlyga
 怪林	gglb
 摇蚊	yzwni
 秃脑	tjnzu
@@ -274057,6 +274430,8 @@ U盘	ydpf
 满看	mfkfa
 测考	cekza
 同黑	tyhwii
+糖油混合物	tyhw
+童婚	tyhwo
 追徼	fbjcu
 博松	blsyu
 去蹲	qldw
@@ -274197,7 +274572,6 @@ U盘	ydpf
 很买	hnmhua
 好疑	hzykau
 熏箱	xwxxu
-荒颜	hxyfi
 锍才	lqchi
 隆家	lyjsa
 徽羌	hbqxu
@@ -274698,7 +275072,7 @@ U盘	ydpf
 原规	ytgbvv
 错气	clqkiu
 单冷	dflr
-了菜	lecha
+了菜	lechai
 永柱	yyqjov
 秦湘	qbxxva
 高算	gzst
@@ -275293,7 +275667,6 @@ U盘	ydpf
 交掉	jcdcoi
 愈穷	ylqyi
 权河	qtheva
-高禹	gzylou
 堂的	tpdei
 如绣	rjxqa
 弱这	rlfea
@@ -275315,7 +275688,8 @@ U盘	ydpf
 从同	cyty
 啊可	xskeo
 灶爷	zzyeou
-光裕	gxyli
+光裕	gxylio
+光羽	gxyli
 内会	nwhbii
 须撕	xlskui
 尾岛	wwdzau
@@ -275605,7 +275979,6 @@ U盘	ydpf
 好厂	hzjpav
 蛮急	mfjkou
 盐基	yfjkvv
-吴系	wjxkou
 阻制	zjfkau
 骏勇	jwyyaa
 缩皮	slpk
@@ -276387,7 +276760,6 @@ U盘	ydpf
 亚佐	yszlvi
 吉说	jkelvo
 腰挎	yzkqu
-岢以	keykia
 兵形	bgxguv
 蓝帽	lfmzi
 盘势	pfekui
@@ -276638,7 +277010,8 @@ U盘	ydpf
 漏喝	ldhea
 对肝	dbgfa
 寄吗	jkmsoo
-丁徭	dgyzv
+丁徭	dgyzvu
+顶腰	dgyzv
 彤绫	tylgu
 弄酷	nykjvv
 地扔	dkrr
@@ -277830,7 +278203,8 @@ U盘	ydpf
 冲砸	wyzs
 曜煜	yzyloo
 钥芍	yzezi
-侃价	kfjsi
+侃价	kfjsii
+看价	kfjsi
 净丑	jgwd
 垦北	knbwa
 应痛	ygtyoo
@@ -278675,7 +279049,6 @@ U盘	ydpf
 成间	jrjmvo
 酷易	kjykv
 澳后	xzhd
-叶妈	yemsoa
 上栅	epfsiv
 我品	wlpbu
 属仰	ejypa
@@ -279663,7 +280036,7 @@ U盘	ydpf
 着又	qeydo
 御鹿	ylljuo
 乱甘	ltgf
-笑豆	xcdduv
+笑豆	xcddu
 呢空	neky
 证啊	qrxso
 跌对	dddboa
@@ -279708,7 +280081,6 @@ U盘	ydpf
 连扣	lmkdv
 曾处	crjjo
 咸黑	xmhwv
-高驭	gzyloa
 齿颊	wkjsi
 甘檬	gfmrv
 猛喷	mrpn
@@ -279884,7 +280256,6 @@ U盘	ydpf
 和孔	heky
 得怪	deggu
 泉口	qtkd
-宝雯	bzwnov
 穷屈	qyqlo
 血康	xhkpuo
 血康	xdkpu
@@ -280244,7 +280615,7 @@ U盘	ydpf
 补旺	bjwpoo
 黄萍	hxpgvi
 呀别	ysbd
-君凡	jwffa
+纯返	jwffa
 肯耐	knnh
 料完	lcwfo
 说卫	elww
@@ -280675,6 +281046,7 @@ U盘	ydpf
 逃官	tzgtu
 幻剑	htjmai
 狐红	hjhyu
+互轰	hjhy
 真泡	qnpzu
 郡长	jwqpau
 钜亨	jlhri
@@ -280946,6 +281318,8 @@ U盘	ydpf
 刚赚	gpfti
 得传	dewtu
 哦行	xlxgo
+需行	xlxg
+许姓	xlxgoa
 马皇	mshxau
 熊遂	xysba
 团群	ttqw
@@ -281454,7 +281828,8 @@ U盘	ydpf
 楚锐	jjrbv
 朝青	wzqgu
 朝青	jzqgu
-嫌太	xmtha
+嫌太	xmth
+线太	xmtha
 满网	mfwpa
 大某	dsmdvv
 将含	jxhfoi
@@ -281811,7 +282186,7 @@ U盘	ydpf
 恝置	jsfkvi
 单浸	dfjboa
 屿崆	ylkyi
-温溪	wnxka
+温溪	wnxkaa
 私质	skfku
 露墟	ljxlv
 算松	stsy
@@ -282314,6 +282689,7 @@ U盘	ydpf
 你春	nkjwiv
 山甲	efjsii
 皮过	pkgla
+劈过	pkgl
 哈嘿	hshwo
 敏章	mbqp
 翠珠	cbqja
@@ -282608,7 +282984,9 @@ U盘	ydpf
 铜丸	tywfiu
 下商	xsepvo
 教巧	jcqcuv
-少批	ezpk
+少批	ezpki
+苕皮	ezpk
+少皮	ezpkia
 玛赛	msshv
 村了	cwlev
 涧谷	jmgja
@@ -282812,7 +283190,8 @@ U盘	ydpf
 该道	ghdzo
 甚紫	enzkv
 石匾	ekbmvv
-坑小	krxc
+坑小	krxcv
+看人下菜	krxc
 册来	celhu
 钳台	qmthi
 全坏	qthgi
@@ -283451,7 +283830,9 @@ U盘	ydpf
 特普	tepj
 地豆	dkddvv
 学拉	xhlsoi
-过牵	glqmv
+过牵	glqmvv
+过谦	glqmv
+过签	glqm
 赛日	shrk
 秀颖	xqygu
 汞矿	gykxvv
@@ -283493,7 +283874,6 @@ U盘	ydpf
 堂阁	tpgei
 补你	bjnko
 方玩	fpwfo
-上姚	epyzia
 称对	jrdbua
 创成	wxjr
 创成	wmjr
@@ -283984,7 +284364,7 @@ U盘	ydpf
 防杞	fpqka
 盘谁	pfebu
 热洗	rexk
-张靓	qpjgav
+抢票成功	qpjgiv
 小宪	xcxmio
 宁见	ngjmoi
 每猛	mwmru
@@ -284173,7 +284553,6 @@ U盘	ydpf
 而闹	xjnzv
 幡薄	ffbzi
 格口	gekdv
-剑崎	jmqkii
 自危	zkwwuu
 雷比	lwbkv
 片屑	pmxdu
@@ -285180,7 +285559,6 @@ U盘	ydpf
 晨输	jnejov
 么若	merl
 腻力	nklku
-老伍	lzwjui
 智斌	fkbbu
 必准	bkqwo
 街工	jdgyu
@@ -285207,7 +285585,8 @@ U盘	ydpf
 佳木	jsmji
 冻气	dyqkou
 常绑	jpbp
-扭合	nqhe
+扭合	nqhei
+牛河	nqhe
 抓冬	fqdy
 为吴	wwwjoo
 捆完	kwwf
@@ -286244,7 +286623,7 @@ U盘	ydpf
 子恢	zkhbao
 水舵	ebdla
 哪闹	nsnz
-乔什	qcenu
+鞘身	qcenv
 咋指	zsfko
 新翁	xbwr
 舍近	eejbiu
@@ -286820,7 +287199,8 @@ U盘	ydpf
 宽腿	kttbo
 死咸	skxmvv
 为宝	wwbzoo
-验点	yfdma
+验点	yfdm
+演点	yfdma
 杏丁	xgdgvv
 说哭	elkjoo
 调吧	tcbsoo
@@ -286835,7 +287215,8 @@ U盘	ydpf
 这刊	fekfov
 这刊	qekfov
 现省	xmervi
-舀侧	yzceu
+舀侧	yzceui
+腰侧	yzceu
 偏暖	pmnt
 来低	lhdkvi
 开也	khyeva
@@ -286885,6 +287266,7 @@ U盘	ydpf
 糖酐	tpgfov
 寺曹	skczv
 苗春	mcjwi
+秒降	mcjx
 秒潮	mcjzu
 普朗	pjlp
 樽盖	zwgh
@@ -287049,7 +287431,6 @@ U盘	ydpf
 阿谁	xsebao
 人呆	rndhio
 捏啊	ndxs
-湖埤	hjpka
 叶政	yeqrov
 千冬	qmdyu
 怀病	hgbg
@@ -287097,7 +287478,6 @@ U盘	ydpf
 囊雇	npgjv
 晒印	ehyb
 啖之	dffkoo
-颜屋	yfwjoa
 甚绿	enllv
 寻察	xwwsao
 特左	tezluv
@@ -287785,6 +288165,7 @@ U盘	ydpf
 卿园	qgytui
 金港	jbgpi
 媒染	mwrfa
+没燃	mwrf
 令嗣	lgskio
 哪忙	nsmpo
 多凭	dlpgui
@@ -287836,8 +288217,8 @@ U盘	ydpf
 母案	mjxfa
 小吭	xckri
 茶坝	wsbsiv
-会吵	hbwzio
-会吵	hbjzio
+会吵	hbwz
+会吵	hbjz
 坐撬	zlqci
 元女	ytnlva
 约领	yhlga
@@ -287943,7 +288324,8 @@ U盘	ydpf
 惨多	cfdlo
 华尊	hqzwio
 睡时	ebekio
-豁人	hlrno
+豁人	hlrnoi
+火人	hlrno
 约灌	yhgtaa
 等诸	drqju
 来里	lhlkvi
@@ -289052,7 +289434,7 @@ U盘	ydpf
 在企	zhqkvi
 倩盈	qmygia
 碍鳗	xhmfv
-你属	nkejia
+你属	nkeji
 欲断	yldtu
 休亲	xqqbi
 申井	enjgi
@@ -289913,7 +290295,8 @@ U盘	ydpf
 篆诀	ftjhu
 桑阴	spyba
 下咖	xsksvo
-帆远	ffyti
+非法用途	ffyti
+反远	ffytu
 诵文	sywnoo
 下兰	xslfvo
 你盗	nkdzio
@@ -289978,6 +290361,7 @@ U盘	ydpf
 听哥	tggeo
 恩之	xnfki
 南佐	nfzlu
+农夫走	nfzov
 寿康	edkp
 下侵	xsqbv
 又乖	ydggau
@@ -290052,7 +290436,7 @@ U盘	ydpf
 超滴	wzdkva
 超滴	jzdkva
 很往	hnwpuu
-纳太	nstha
+那太	nsth
 说俺	elxf
 另晚	lgwf
 天看	tmkfv
@@ -290432,6 +290816,8 @@ U盘	ydpf
 航机	hpjku
 必炫	bkxto
 再屌	zhdcva
+在钓	zhdc
+再钓	zhdc
 蓝肽	lfthiu
 鞋脚	xdjcv
 铌矿	nkkxi
@@ -291269,7 +291655,7 @@ U盘	ydpf
 的判	depfuo
 慢过	mfglo
 核聘	hepbv
-连胸	lmxyvu
+连胸	lmxyv
 传心	wtxbio
 角鲨	jcesua
 空污	kywjo
@@ -293768,7 +294154,8 @@ U盘	ydpf
 咔哇	kswsoo
 缩泉	slqta
 仁存	rncwi
-冷玥	lryho
+冷玥	lryhov
+老人与海	lryh
 员庄	ytfxoo
 员庄	ytfmo
 背村	bwcwi
@@ -293971,14 +294358,16 @@ U盘	ydpf
 疲力	pklkoa
 传后	wthdi
 素慢	sjmfv
-潘遂	pfsba
+判随	pfsbo
+皮肤色斑	pfsba
 苦回	kjhbi
 谋长	mdqpo
 随球	sbqq
 卦师	gqekv
 方肯	fpkn
 莫春	mljwiv
-要整	yzqrv
+要整	yzqr
+要争	yzqrv
 伊扎	ykfsii
 在锋	zhfrvi
 金目	jbmji
@@ -294067,7 +294456,6 @@ U盘	ydpf
 了陈	lejna
 鬼黠	gbxsui
 何短	hedti
-任伍	rnwjii
 低报	dkbzi
 天活	tmhlv
 劫好	jdhzv
@@ -294090,7 +294478,6 @@ U盘	ydpf
 真卧	qnwluv
 投哪	tdnsio
 半丝	bfsko
-峭利	qclki
 并年	bgnmo
 林盛	lbervv
 狄姓	dkxgu
@@ -294762,7 +295149,6 @@ U盘	ydpf
 料调	lcdcoo
 产更	jfgr
 平中	pgfyv
-悲翠	bwcbia
 先宁	xmngu
 卡杜	ksdj
 卡杜	qsdj
@@ -297657,7 +298043,8 @@ U盘	ydpf
 被拽	bwfg
 四曰	skyhio
 商山	epefo
-斟词	qnckv
+斟词	qnckvo
+震次	qnckv
 乒的	pgdeu
 姆沙	mjesa
 追纵	fbzyu
@@ -298726,6 +299113,8 @@ U盘	ydpf
 了拜	lebha
 漂进	pcjba
 你数	nkejio
+逆数	nkejoo
+鸟瞰视角	nkeju
 撒字	sszk
 靓景	jgjgvo
 贮粮	qjlxa
@@ -298743,7 +299132,7 @@ U盘	ydpf
 瞅空	wdkyi
 以群	ykqwaa
 很民	hnmbua
-庐刨	ljpzo
+庐刨	ljpzou
 府然	fjrfou
 光力	gxlki
 免付	mmfjui
@@ -299952,6 +300341,8 @@ U盘	ydpf
 含苯	hfbni
 上彻	epweiu
 上彻	epjeiu
+赏车	epjeiv
+伤车	epjei
 村案	cwxf
 贵今	gbjb
 度分	djfno
@@ -300504,7 +300895,11 @@ U盘	ydpf
 豚脂	twfk
 而痛	xjtyvo
 戴晨	dhjnu
-勒冲	lwwy
+勒冲	lwwyvo
+累充	lwwy
+累冲	lwwyi
+轮充	lwwyv
+轮重	lwwyvu
 白坏	bhhgu
 鹬蚌	ylbpa
 咬磨	yzmlo
@@ -300586,6 +300981,7 @@ U盘	ydpf
 肚耽	djdfuv
 毒丹	djdfvu
 瓦恰	wsqsv
+娃圈	wsqta
 随变	sbbma
 过阿	glxsv
 计配	jkpwo
@@ -300682,7 +301078,8 @@ U盘	ydpf
 下睡	xsebvi
 准升	qwero
 七拐	qkggvi
-均烦	jwffv
+均烦	jwffvo
+境外支付	jwffv
 你痴	nkwkio
 闻泪	wnlwoa
 中堡	fybzii
@@ -301116,7 +301513,9 @@ U盘	ydpf
 一钻	ykzt
 滋县	zkxmai
 三庄	sffxvo
-三庄	sffmv
+散状	sffxv
+三庄	sffmvo
+散状	sffmv
 体候	tkhdi
 啦儿	lsxjo
 紧那	jbnsia
@@ -302089,9 +302488,9 @@ U盘	ydpf
 临存	lbcwiv
 年说	nmelu
 余耀	ylyzi
-官号	gthzoo
-关好	gthzo
-关浩	gthzoa
+官号	gthzo
+管号	gthzuo
+关好	gthz
 冠豪	gthzoo
 恨风	hnfro
 妇翁	fjwra
@@ -303109,7 +303508,7 @@ U盘	ydpf
 路桑	ljsp
 舒卡	ejksi
 舒卡	ejqs
-建投	jmtdai
+建投	jmtda
 举联	jllmo
 乔斯	qcsku
 庸涩	yyseo
@@ -303507,7 +303906,6 @@ U盘	ydpf
 呆伸	dheno
 心很	xbhnou
 臧棣	zpdkv
-绪英	xlygai
 马怂	mssyai
 梵典	ffdmv
 常培	jppwi
@@ -304371,7 +304769,8 @@ U盘	ydpf
 群所	qwsla
 超冲	wzwyvo
 超冲	jzwyvo
-伦笑	lwxci
+伦笑	lwxciu
+累消	lwxci
 搓多	cldli
 已现	ykxmav
 挺绵	tgmm
@@ -304743,7 +305142,7 @@ U盘	ydpf
 叫双	jcexo
 叫双	jcemo
 怪慢	ggmf
-片嫩	pmnn
+片嫩	pmnnu
 面全	mmqtvi
 焦原	jcytiv
 谜人	mkrno
@@ -304891,7 +305290,9 @@ U盘	ydpf
 和姐	hejdu
 敬田	jgtmii
 嘉峰	jsfrvi
-蜡圆	lsyt
+蜡圆	lsytii
+拉远	lsyt
+拉圆	lsyti
 借遍	jdbmi
 满便	mfbma
 白哦	bhxluo
@@ -304942,7 +305343,7 @@ U盘	ydpf
 走袄	zdxzv
 勿大	wjdsuv
 扔热	rrrei
-镇乡	qnxxia
+镇乡	qnxxi
 振藩	qnffi
 欣蔚	xbwwu
 我终	wlfyua
@@ -305359,6 +305760,7 @@ U盘	ydpf
 真贴	qntdua
 推墙	tbqxi
 佛相	flxxiv
+着相	flxxo
 侧或	cehl
 康桢	kpqnov
 掉还	dchh
@@ -305390,7 +305792,7 @@ U盘	ydpf
 求请	qqqgvo
 田宏	tmhyi
 雅屏	yspgva
-上铭	epmgi
+上铭	epmgii
 美莲	mwlmo
 怀蕾	hglw
 逮遍	dhbma
@@ -305606,7 +306008,9 @@ U盘	ydpf
 庄参	fxcf
 庄参	fmcf
 曹后	czhdv
-连吞	lmtw
+连吞	lmtwv
+练臀	lmtw
+流媒体网	lmtwa
 廉的	lmdeou
 防哪	fpnsa
 学两	xhlxov
@@ -306043,7 +306447,9 @@ U盘	ydpf
 右滩	ydtfva
 闸岗	fsgpoi
 挖塘	wstpiv
-约躺	yhtp
+约躺	yhtpa
+越躺	yhtpv
+越烫	yhtp
 较西	jcxkvv
 侧各	cegei
 牵魂	qmhw
@@ -307092,7 +307498,7 @@ U盘	ydpf
 本政	bnqrv
 秦青	qbqgvv
 久米	jqmkuo
-茂生	mzeri
+猫生	mzeru
 声甜	ertmvu
 陈洋	jnyp
 天忍	tmrnva
@@ -307106,7 +307512,6 @@ U盘	ydpf
 定写	dgxdoo
 生怀	erhguo
 茄通	jstyi
-号郑	hzqro
 昨瞑	zlmgo
 已慢	ykmfao
 之帖	fktdoi
@@ -308511,6 +308916,8 @@ U盘	ydpf
 传薪	wtxbii
 章戳	qpwlo
 固当	gjdpi
+高角度俯拍	gjdpou
+故当	gjdpu
 向蒙	xxmrui
 垫软	dmrti
 短买	dtmhua
@@ -308962,6 +309369,7 @@ U盘	ydpf
 病来	bglho
 污腻	wjnkau
 待些	dhxdu
+待写	dhxduo
 李皓	lkhzvu
 乔其	qcqkuv
 派场	phjpa
@@ -309202,7 +309610,6 @@ U盘	ydpf
 锁断	sldti
 过噶	glgs
 水揉	ebrd
-拓颖	tlygiu
 春他	jwtsv
 汤坪	tppgav
 鸦鹃	ysjtvo
@@ -309524,8 +309931,8 @@ U盘	ydpf
 绝都	jhdda
 关亲	gtqb
 辱抹	rjmlvi
-军杨	jwypo
 勾到	gddz
+苟道	gddzio
 彭顺	prew
 涧井	jmjga
 踩车	chweo
@@ -309638,7 +310045,7 @@ U盘	ydpf
 书帖	ejtda
 奎达	kbdsv
 才三	chsfv
-拉沃	lswli
+拉沃	lswlia
 硬喷	ygpn
 应盆	ygpnou
 多护	dlhju
@@ -310165,7 +310572,8 @@ U盘	ydpf
 用菜	yychui
 乃使	nheka
 井头	jgtdvo
-搞福	gzfji
+搞福	gzfjio
+搞服	gzfji
 货问	hlwni
 较完	jcwfvo
 踏后	tshdou
@@ -310215,7 +310623,8 @@ U盘	ydpf
 竞牛	jgnqou
 下群	xsqwva
 换函	hthfi
-涉法	eefsa
+涉法	eefsaa
+涉诈	eefsa
 汤婧	tpjgaa
 首间	edjmo
 解以	jdykua
@@ -310887,7 +311296,8 @@ U盘	ydpf
 关发	gtfsoa
 簪菊	zfjlu
 立仆	lkpjo
-气嘛	qkmsu
+气嘛	qkmsuo
+气麻	qkmsu
 抹错	mlcli
 晕似	ywekoi
 以土	yktjav
@@ -311235,7 +311645,7 @@ U盘	ydpf
 生滴	erdkua
 免美	mmmwu
 将放	jxfpoo
-随雪	sbxha
+随雪	sbxhav
 不妇	bjfjva
 上紫	epzki
 次阿	ckxsoa
@@ -311591,7 +312001,6 @@ U盘	ydpf
 黑江	hwjxia
 淄角	zkjcau
 水紧	ebjbai
-屠立	tjlkao
 个总	gezyi
 寻露	xwljav
 可尝	kejpv
@@ -312541,7 +312950,6 @@ U盘	ydpf
 隔油	geyda
 甸尾	dmwwu
 压帐	ysqpvi
-镬气	hlqki
 馔赓	ftgru
 圈完	qtwfio
 次欧	ckxdov
@@ -312963,7 +313371,8 @@ U盘	ydpf
 斯两	sklxvv
 佳诚	jsjrio
 一币	ykbkvu
-真刺	qncku
+真刺	qnckuv
+真辞	qncku
 贤扑	xmpji
 别保	bdbzoi
 磁钟	ckfyv
@@ -313167,7 +313576,6 @@ U盘	ydpf
 揉出	rdjji
 义渡	ykdjoa
 推喔	tbxlio
-吴熙	wjxkov
 银建	ybjmia
 约审	yhenao
 土那	tjnsva
@@ -313334,6 +313742,7 @@ U盘	ydpf
 芸辑	ywjki
 水桃	ebtza
 俩我	lswliu
+累死我了	lswli
 郭台	glthoa
 苇根	wwgni
 应歪	ygwho
@@ -313854,12 +314263,15 @@ U盘	ydpf
 哥还	gehhv
 哥还	gehtv
 兵强	bgqxu
-准养	qwypo
+准养	qwyp
+轻微仰拍	qwypv
 证网	qrwpoi
 红岑	hycn
 李虎	lkhjvi
 走作	zdzlvi
-苦这	kjfei
+苦这	kjfeio
+快捷方式	kjfeo
+苦着	kjfei
 苦这	kjqei
 蔫红	nmhyi
 雌醇	ckjw
@@ -313892,8 +314304,10 @@ U盘	ydpf
 纳哪	nsnsao
 倩宜	qmykio
 补暗	bjxfo
+补偿性给付	bjxfoi
 挢虔	jcqmi
-刀性	dzxga
+刀性	dzxgao
+刀型	dzxga
 皆赶	jdgfvv
 扎日	fsrki
 提说	tkeli
@@ -314528,6 +314942,8 @@ U盘	ydpf
 官坊	gtfpov
 大猛	dsmrvu
 办抓	bffqa
+半爪	bffqou
+百分之一千	bffqv
 建西	jmxkav
 薄窃	bzqdio
 补髓	bjsbo
@@ -314579,7 +314995,8 @@ U盘	ydpf
 怎穷	znqy
 扁蓄	bmxloi
 惶卣	hxydoi
-我掏	wltzu
+我掏	wltz
+我套	wltzu
 择其	zeqki
 罪而	zbxji
 林恒	lbhr
@@ -316507,7 +316924,6 @@ U盘	ydpf
 善德	efdeo
 才还	chhhv
 才还	chhtv
-人毋	rnwjia
 水翎	eblgai
 叫没	jcmwo
 炙坑	fkkruv
@@ -316524,6 +316940,8 @@ U盘	ydpf
 打奔	dsbniv
 抹慢	mlmfi
 被万	bwwfo
+备完	bwwfu
+备碗	bwwfuv
 心丧	xbsp
 盏碎	qfsb
 握雾	wlwji
@@ -316685,7 +317103,7 @@ U盘	ydpf
 运掉	ywdcvi
 风促	frcju
 审合	enheoi
-互改	hjghv
+互改	hjgh
 后牛	hdnq
 帅着	egfei
 帅着	egqei
@@ -316857,6 +317275,7 @@ U盘	ydpf
 欲领	yllgui
 聘得	pbdev
 屯都	twdd
+臀抖	twddai
 问祖	wnzjo
 神戒	enjdov
 乖又	ggydu
@@ -317135,7 +317554,7 @@ U盘	ydpf
 法茜	fsqmai
 难整	nfqra
 而衰	xjeg
-刁诈	dcfsa
+刁诈	dcfsao
 稍右	ezyduv
 浸个	jbgea
 特布	tebjuv
@@ -318773,7 +319192,7 @@ U盘	ydpf
 白者	bhqeuu
 陈却	jnqha
 醋与	cjyl
-原派	ytph
+原派	ytphva
 未活	wwhlva
 厉身	lkenvu
 如胖	rjpp
@@ -318818,7 +319237,7 @@ U盘	ydpf
 回聘	hbpbi
 很力	hnlku
 凭坚	pgjmii
-场经	jpjgv
+场经	jpjgva
 了从	lecy
 陵钓	lgdca
 友评	ydpgvo
@@ -318829,7 +319248,6 @@ U盘	ydpf
 巴格	bsgea
 牙胶	ysjcvu
 妙有	mcyda
-章靓	qpjgov
 来湘	lhxxva
 多劫	dljduv
 应二	ygxjov
@@ -318859,6 +319277,7 @@ U盘	ydpf
 窗红	wxhy
 窗红	wmhyo
 硬这	ygfevo
+盈泛	ygffa
 硬这	ygqev
 张李	qplkav
 为悦	wwyhoo
@@ -319472,7 +319891,7 @@ U盘	ydpf
 苏娟	sjjtia
 光率	gxllio
 详改	xxgho
-连减	lmjmvo
+连减	lmjmv
 嫌母	xmmjaa
 多姻	dlybua
 成抓	jrfq
@@ -319904,7 +320323,9 @@ U盘	ydpf
 此仍	ckrr
 胜兵	erbgu
 勿清	wjqgua
-严店	yfdmv
+严店	yfdmvo
+严点	yfdmv
+盐点	yfdmvi
 时两	eklxo
 义纵	ykzyo
 首罪	edzbo
@@ -320090,7 +320511,6 @@ U盘	ydpf
 酥团	sjtt
 呷力	gslkoa
 劝饮	qtyba
-张炀	qpypa
 乃遣	nhqma
 您足	nbzj
 欣苑	xbytu
@@ -322054,6 +322474,7 @@ U盘	ydpf
 侯岭	hdlgi
 很更	hngru
 或薄	hlbzv
+黄连参	hlc
 旁频	pppb
 唐鹏	tppr
 姐了	jdleaa
@@ -323128,7 +323549,8 @@ U盘	ydpf
 行开	xgkhu
 破又	plydva
 汤沛	tppwa
-需营	xlygv
+需营	xlygvi
+需硬	xlygv
 碧坑	bkkrv
 逃点	tzdmu
 恒影	hryg
@@ -323149,7 +323571,8 @@ U盘	ydpf
 起尸	qkekva
 文太	wntho
 润三	rwsf
-玉篇	ylpmv
+玉篇	ylpmvu
+玉片	ylpmv
 来厚	lhhdv
 动掉	dydc
 村派	cwph
@@ -323515,7 +323938,8 @@ U盘	ydpf
 千册	qmceuu
 抿刷	mbeq
 民到	mbdza
-涂以	tjyk
+涂以	tjyka
+涂乙	tjykaa
 签认	qmrnuo
 小涩	xcseia
 来东	lhdyvv
@@ -323634,6 +324058,7 @@ U盘	ydpf
 给段	gwdta
 天学	tmxhv
 恶衣	xeykvo
+恶役	xeykvu
 危稹	wwqnuu
 赐紫	ckzkai
 里煮	lkqjiu
@@ -323830,7 +324255,7 @@ U盘	ydpf
 成某	jrmd
 河庄	hefxa
 河庄	hefma
-梁志	lxfkav
+略显浮夸	lxfki
 问不	wnbjov
 蔑杀	mdesi
 赎断	ejdtao
@@ -324511,6 +324936,7 @@ U盘	ydpf
 串村	wtcwi
 僧戒	srjd
 泰美	thmwvo
+特化模型	thmx
 陈存	jncwa
 披袒	pktfi
 须决	xljhuo
@@ -324948,7 +325374,7 @@ U盘	ydpf
 持我	wkwli
 到甘	dzgfv
 乌宅	wjqhu
-乌宅	wjfhu
+乌宅	wjfhuo
 炜衡	wwhrou
 油绳	yderaa
 固因	gjybii
@@ -325087,7 +325513,10 @@ U盘	ydpf
 凿齿	zzwki
 摇响	yzxxio
 缺场	qhjpu
-关黄	gthx
+关黄	gthxo
+管簧	gthx
+光天化日之下	gthxi
+固态化学	gthxiv
 传论	wtlwi
 管分	gtfn
 玛候	mshdv
@@ -325195,7 +325624,8 @@ U盘	ydpf
 问卡	wnks
 问卡	wnqs
 儿家	xjjsuo
-餐总	cfzy
+餐总	cfzyi
+财富自由	cfzy
 哈小	hsxco
 我丈	wlqpuv
 镶补	xxbjio
@@ -325935,7 +326365,7 @@ U盘	ydpf
 另套	lgtzov
 无悲	wjbwvi
 林宏	lbhyvo
-儆畏	jgwwii
+镜位	jgwwii
 或省	hlervi
 汤聘	tppba
 收常	edjpai
@@ -326022,6 +326452,7 @@ U盘	ydpf
 摔跟	eggn
 甩挂	eggq
 厂狱	jpylvu
+成片预览	jpylv
 也定	yedga
 县将	xmjxio
 头品	tdpb
@@ -327317,7 +327748,6 @@ U盘	ydpf
 郝俊	hzjwvi
 届二	jdxjav
 醉醒	zbxgv
-郎和	lpheou
 浪吗	lpmsa
 渎犯	djffa
 挺淫	tgybia
@@ -327404,6 +327834,7 @@ U盘	ydpf
 引果	ybglai
 揪著	jqqjii
 赌档	djdpa
+低角度仰拍	djdpi
 苏焕	sjhti
 汤给	tpgwa
 叹悔	tfhbo
@@ -328747,7 +329178,7 @@ U盘	ydpf
 郝丹	hzdfv
 啼呼	tkhjo
 们很	mnhn
-联屯	lmtwv
+联屯	lmtwvv
 榨些	fsxdv
 瘟雅	wnysov
 料看	lckf
@@ -329210,7 +329641,7 @@ U盘	ydpf
 滨镇	bbqn
 和略	helhui
 哪漂	nspcoa
-扫扫	szszii
+扫扫	szsz
 没渴	mwkeaa
 该个	ghgeoi
 温鲸	wnjga
@@ -330042,7 +330473,7 @@ U盘	ydpf
 来紫	lhzkvi
 有怨	ydytvu
 越等越疼	ydytvu
-奁剑	lmjmvi
+连剑	lmjmvi
 得灌	degtua
 岗路	gplji
 序奏	xlzdo
@@ -330900,7 +331331,6 @@ U盘	ydpf
 改击	ghjka
 户所	hjslo
 了产	lejf
-敬卫	jgwwia
 低钠	dknsii
 被葬	bwzp
 湘泉	xxqta
@@ -331126,7 +331556,7 @@ U盘	ydpf
 极泉	jkqtvu
 到九	dzjqvu
 漏跳	ldtcao
-偏嫩	pmnni
+偏嫩	pmnn
 热后	rehd
 市屠	ektjoa
 一楞	yklrvv
@@ -332273,8 +332703,7 @@ U盘	ydpf
 它干	tsgfo
 福旺	fjwpoo
 荀绲	xwgw
-补壮	bjfxoo
-补壮	bjfmo
+补壮	bjfmoo
 较平	jcpgvv
 重赀	wyzkui
 重赀	fyzkui
@@ -332425,7 +332854,6 @@ U盘	ydpf
 脏呢	zpne
 去品	qlpb
 吴添	wjtmoa
-荒暴	hxbzi
 他桌	tsfl
 点力	dmlkia
 悦达	yhdso
@@ -333085,7 +333513,7 @@ U盘	ydpf
 啦那	lsnso
 珀金	pljbv
 递承	dkjro
-皖中	wffyu
+垂直遮阳	wffyu
 冷怕	lrps
 须拉	xllsui
 核薪	hexbv
@@ -333280,7 +333708,7 @@ U盘	ydpf
 颈瓶	jgpgao
 在曼	zhmfvo
 油掉	yddcai
-莲见	lmjmi
+链间	lmjmi
 在淘	zhtzva
 卡汉	kshf
 卡汉	qshf
@@ -333675,7 +334103,7 @@ U盘	ydpf
 兵说	bgelu
 了缪	lemdaa
 派过	phgla
-苛役	keykiu
+苛役	keyki
 寻南	xwnfa
 地搂	dkldvi
 宝惜	bzxkoo
@@ -333694,7 +334122,8 @@ U盘	ydpf
 心既	xbjkoa
 瓦上	wsepv
 眼却	yfqhiv
-英凡	ygffi
+英凡	ygffiu
+营贩	ygffi
 心滚	xbgwoa
 锚孩	mzhhi
 带釉	dhydvu
@@ -334894,7 +335323,6 @@ U盘	ydpf
 搜都	sdddi
 绿柏	llbhav
 均真	jwqnvu
-军扬	jwypoi
 爬痒	psypu
 每缸	mwgpu
 王岗	wpgpvi
@@ -335157,6 +335585,8 @@ U盘	ydpf
 本内	bnnw
 腻苔	nkthu
 度玩	djwfo
+大局为重	djwfv
+杜绾	djwfva
 扈锋	hjfroi
 侧分	cefn
 弄钝	nydw
@@ -335676,6 +336106,7 @@ U盘	ydpf
 怪勒	gglwov
 名穷	mgqy
 出近	jjjba
+出劲	jjjbaa
 普两	pjlxo
 厂用	jpyyv
 后残	hdcfuv
@@ -335769,7 +336200,7 @@ U盘	ydpf
 伞脑	sfnz
 鲜耻	xmwku
 抓内	fqnw
-业吗	yemsi
+业吗	yemsio
 段在	dtzhuv
 护嫂	hjszi
 远还	ythhv
@@ -335969,7 +336400,6 @@ U盘	ydpf
 缓灸	htjqa
 寰县	htxmo
 峻彪	jwbci
-邵薇	ezwwai
 通眼	tyyfai
 挺渴	tgkeia
 碰幢	prwxv
@@ -336108,6 +336538,7 @@ U盘	ydpf
 沙绘	eshba
 家短	jsdto
 雨筠	ylywv
+越来越下	ylyxvv
 然亦	rfykuo
 呢到	nedz
 群跟	qwgna
@@ -336135,6 +336566,8 @@ U盘	ydpf
 得忍	dernua
 砸吧	zsbsv
 吞枪	twqx
+囤枪	twqxi
+屯枪	twqxv
 应校	ygxcov
 须贴	xltdua
 下贵	xsgbvi
@@ -336556,7 +336989,8 @@ U盘	ydpf
 洽得	qsdea
 挂掌	gqqpii
 崧厦	syesi
-梁馨	lxxbav
+凉心	lxxbo
+亮新	lxxboo
 幂揿	mkqbo
 获男	hlnfi
 轮才	lwchv
@@ -336839,7 +337273,7 @@ U盘	ydpf
 蒙泰	mrthi
 僧团	srtt
 射口	eekdu
-有躺	ydtpvu
+有躺	ydtpv
 滴地	dkdkav
 王高	wpgzv
 孔安	kyxfa
@@ -336988,7 +337422,8 @@ U盘	ydpf
 否不	fdbjv
 旗面	qkmmov
 适需	ekxlu
-战铠	qfkhii
+战铠	qfkhi
+站开	qfkho
 附餐	fjcfa
 来抹	lhmlvi
 木螨	mjmf
@@ -337048,6 +337483,7 @@ U盘	ydpf
 质中	fkfyui
 小徊	xchgiu
 扛举	kpjli
+抗剧	kpjlia
 怕再	pszho
 走壁	zdbkv
 男汤	nftpi
@@ -337718,6 +338154,9 @@ U盘	ydpf
 里干	lkgfi
 钱类	qmlwio
 院派	ytpha
+原拍	ytphv
+愿派	ytphva
+远拍	ytph
 的痴	dewkuo
 逮走	dhzda
 到吕	dzllvo
@@ -338958,7 +339397,6 @@ U盘	ydpf
 那肯	nskna
 椎冰	wbbgv
 未学	wwxhvo
-静薇	jgwwvi
 坑壁	krbk
 全韵	qtywi
 卿和	qgheu
@@ -339000,6 +339438,10 @@ U盘	ydpf
 贸总	mzzyu
 宫绫	gylgo
 货财	hlchia
+会理财	hlciv
+葫芦草	hlci
+葫芦村	hlcii
+回龙草	hlcivi
 有告	ydgzvu
 而乱	xjlt
 母氏	mjekau
@@ -340520,7 +340962,6 @@ U盘	ydpf
 易喘	ykwto
 贼记	zwjka
 妙丹	mcdfa
-黄彦	hxyfvo
 都化	ddhqui
 这约	feyhoa
 这约	qeyhoa
@@ -340602,7 +341043,7 @@ U盘	ydpf
 根素	gnsj
 蚌谷	bpgji
 泽宇	zeylao
-尼达	nkdsav
+尼达	nkdsa
 尘目	jnmjii
 假啦	jslsi
 名厦	mgesuv
@@ -340968,7 +341409,6 @@ U盘	ydpf
 须占	xlqfui
 口农	kdny
 宋瑛	syygov
-忍唔	rnwjao
 被掠	bwlho
 须删	xlefuu
 威根	wwgnvv
@@ -341061,7 +341501,9 @@ U盘	ydpf
 希亮	xklxuo
 入塘	rjtpuv
 烟税	yfebo
-真凭	qnpgu
+真凭	qnpgui
+真平	qnpgu
+震屏	qnpg
 青学	qgxhvo
 忒儿	texjvu
 上烧	epezio
@@ -342191,7 +342633,6 @@ U盘	ydpf
 怀话	hghqoo
 受淹	edyfu
 若当	rldp
-晓蝶	xcddo
 谁所	ebslo
 卡镇	ksqnii
 卡镇	qsqni
@@ -343552,7 +343993,7 @@ U盘	ydpf
 需纯	xljwv
 黄墩	hxdwv
 勿窄	wjqhuo
-勿窄	wjfhuo
+勿窄	wjfhu
 达则	dszeva
 电烤	dmkzi
 次我	ckwlou
@@ -343597,7 +344038,7 @@ U盘	ydpf
 悠哒	yddsio
 须它	xltsuo
 痛些	tyxdoi
-约烫	yhtpa
+约烫	yhtpaa
 够要	gdyzuv
 姬兕	jkskai
 唤猫	htmzo
@@ -344471,6 +344912,7 @@ U盘	ydpf
 朱梅	qjmwuv
 四杠	skgpiv
 胺种	xffyu
+二分之一	xffyv
 方苏	fpsjoi
 赤式	wkekvv
 马坤	mskw
@@ -345039,7 +345481,10 @@ U盘	ydpf
 舍儿	eexjiu
 立均	lkjwov
 乃凭	nhpga
-少尾	ezwwi
+少尾	ezwwia
+哨位	ezwwo
+烧味	ezwwoo
+少尉	ezwwi
 廉乐	lmyho
 黄松	hxsyvv
 惩奸	jrjmua
@@ -345559,6 +346004,7 @@ U盘	ydpf
 冗懦	rynl
 愁日	wdrku
 政官	qrgtv
+千人岗	qrgu
 荫屋	ybwjia
 希怡	xkykuo
 催绽	cbqfi
@@ -346268,7 +346714,7 @@ U盘	ydpf
 门古	mngj
 帮倒	bpdzvi
 扰案	rzxf
-路炮	ljpzoo
+路炮	ljpzo
 钓出	dcjji
 受个	edgeu
 片脑	pmnzu
@@ -346780,7 +347226,7 @@ U盘	ydpf
 黄琳	hxlbv
 墓产	mjjfi
 又略	ydlha
-闽国	mbglo
+闽国	mbgloi
 大胎	dsthvu
 柏岩	bhyfvi
 对鸣	dbmgao
@@ -346907,7 +347353,6 @@ U盘	ydpf
 鹤前	heqmoo
 顿降	dwjxv
 平说	pgelv
-高复	gzfjou
 缺东	qhdyu
 吴诚	wjjroo
 下纷	xsfnva
@@ -346962,6 +347407,7 @@ U盘	ydpf
 日款	rkkt
 曹璜	czhxv
 岭镇	lgqnii
+令针	lgqnii
 乱你	ltnku
 棉蕾	mmlwvi
 钚再	bjzhiv
@@ -347364,7 +347810,6 @@ U盘	ydpf
 到亮	dzlxv
 牛丽	nqlkuv
 下昏	xshwvu
-乔荔	qclkui
 任嚣	rnxcio
 元名	ytmgvu
 毛俊	mzjwui
@@ -347668,7 +348113,6 @@ U盘	ydpf
 己所	jksla
 僻隐	pkybi
 射力	eelkua
-汶希	wnxkau
 蹢躅	dkqjoo
 抽吗	wdmsi
 到用	dzyyvu
@@ -347945,7 +348389,8 @@ U盘	ydpf
 会帅	hbegi
 新滴	xbdkoa
 出糖	jjtpao
-先泰	xmthu
+先泰	xmthuv
+先抬	xmthu
 冒著	mzqjii
 高缓	gzhtoa
 罗冶	llyeio
@@ -348606,6 +349051,7 @@ U盘	ydpf
 您骂	nbmsi
 粽缲	zyqco
 渣包	fsbzau
+炸包	fsbzou
 上待	epdhiu
 日自	rkzkou
 轮赌	lwdjv
@@ -348686,6 +349132,7 @@ U盘	ydpf
 供斋	gyfhi
 卫广	wwgxa
 切咯	qdgevo
+切哥	qdgevv
 弱慢	rlmf
 商之	epfkoo
 熵之	epfkoo
@@ -348762,7 +349209,6 @@ U盘	ydpf
 古行	gjxguu
 迎梦	ygmru
 册本	cebn
-章京	qpjgoo
 包呀	bzysu
 染缘	rfyta
 好送	hzsyao
@@ -348952,7 +349398,6 @@ U盘	ydpf
 准如	qwrjo
 目药	mjyzii
 黄乐	hxyhvu
-黄乐	hxlev
 仰后	yphdi
 廖卫	lcwwoa
 平这	pgfevo
@@ -350497,7 +350942,8 @@ U盘	ydpf
 攀员	pfytv
 黄侃	hxkfvi
 上秒	epmciu
-入你	rjnk
+入你	rjnku
+如你	rjnk
 炳颖	bgygou
 仓岛	cpdziu
 观泉	gtqta
@@ -350547,7 +350993,8 @@ U盘	ydpf
 枫边	frbmv
 亚爷	ysyevu
 虽遭	sbzzov
-哪抬	nstho
+哪抬	nsthoi
+哪太	nsthov
 几来	jklhu
 了它	letsao
 青纯	qgjwva
@@ -350889,6 +351336,7 @@ U盘	ydpf
 冬生	dyeru
 也淫	yeybaa
 应切	ygqdov
+硬切	ygqd
 扫慢	szmf
 思松	sksyiv
 拘忌	jljkia
@@ -351012,7 +351460,8 @@ U盘	ydpf
 岁为	sbwwi
 它错	tsclo
 杜佳	djjsvi
-消都	xcdda
+消都	xcddau
+消痘	xcdda
 对亚	dbysav
 汪川	wpwta
 崔钰	cbylii
@@ -351079,7 +351528,6 @@ U盘	ydpf
 早当	zzdp
 骄逞	jcjrao
 绵体	mmtka
-侦祥	qnxxio
 哇鬼	wsgb
 虹栋	hydyi
 迁日	qmrkuo
@@ -352783,8 +353231,8 @@ U盘	ydpf
 六号	lqhz
 七号	qkhz
 八号	bshz
-九号	jqhz
-韭号	jqhz
+九号	jqhzu
+韭号	jqhzi
 一寸	ykcw
 一吋	ykcw
 二寸	xjcw
@@ -353045,7 +353493,7 @@ U盘	ydpf
 还以为是	hywev
 及时止损	jefsu
 京东京造	jdjzo
-超常发挥	wjfh
+超常发挥	wjfhv
 我越来越	wyly
 越办越大	ybydv
 越背越重	ybywv
@@ -353942,7 +354390,6 @@ U盘	ydpf
 姬娜苹果	jnpgaa
 加力果	jlga
 佳沛	jspwi
-佳沛金果	jpjgia
 佳沛绿果	jplgia
 佳沃蓝莓	jwlmia
 佳沃榴莲	jwllia
@@ -354420,7 +354867,10 @@ LGBT	lgbt
 低配置	dpfi
 类接口	ljko
 配接器	pjqvi
-构造体	gztv
+构造体	gztvu
+工作台	gztv
+工作图	gztvi
+构造图	gztvui
 伪变量	wblio
 抽象体	wxti
 多功能条	dgnt
@@ -354548,7 +354998,7 @@ LGBT	lgbt
 寄情水	jqeo
 肌水	jkebua
 肌研极润	jyjr
-嘉娜宝	jnbv
+聚能泵	jnbv
 甲皮	jspki
 假外双	jweiu
 甲缘	jsytia
@@ -354726,7 +355176,7 @@ LGBT	lgbt
 外切口	wqku
 万寿菊	wejvvi
 晚樱草	wyco
-维肌泉	wjqa
+维肌泉	wjqau
 维健美	wjmai
 威露士	wlevv
 维特汀尼	wttn
@@ -354808,7 +355258,8 @@ LGBT	lgbt
 针清	qnqgi
 臻水	qnebva
 蒸脸器	qlqiuo
-指甲挫	fjcii
+指甲挫	fjci
+佛甲草	fjcii
 芝曼蒙黛	fmmdi
 指托	fktli
 中香	fyxxiu
@@ -354846,9 +355297,9 @@ LGBT	lgbt
 菲璐泽	flzi
 粉蜜桃色	fmtsoo
 馥姿	fjzkuo
-高丽安	glxov
+高丽安	glxovo
 高利息	glxo
-关联性	glxovo
+关联性	glx
 广良源	glyo
 光透白色	gtbsi
 瑰泊翠	gpcv
@@ -354942,6 +355393,7 @@ LGBT	lgbt
 悦仙子	yxzoi
 臻白无瑕	qbwx
 榛果色	qgsv
+情孙	qgswoa
 脂吸法	fxfuo
 自尊冰薄	zzbb
 #endregion
@@ -355364,7 +355816,7 @@ LGBT	lgbt
 小转盘	xfpi
 天下凰权	txhq
 不好搬	bhbv
-怀而不在	hxbzo
+皇堡	hxbzu
 抵万金	dwjiv
 豫教思语	yjsy
 卤肉包	lrbi
@@ -355500,7 +355952,7 @@ LGBT	lgbt
 人团圆	rtyi
 大锦鲤	djlvi
 食玩卡	ewkiv
-食玩卡	ewqi
+食玩卡	ewqiv
 琉璃渠	llqv
 最悲伤	zbeoii
 到手后	dehvi
@@ -355921,6 +356373,7 @@ LGBT	lgbt
 民水	mbeb
 河道里	hdlao
 积分王	jfwuu
+夹肢窝	gfw
 买这件	mfja
 买这件	mqja
 套路多	tldv
@@ -356394,6 +356847,7 @@ LGBT	lgbt
 蒙格	mrgei
 跨火盆	khpo
 打小孩	dxhii
+斗雪红	dxhov
 雷霆杯	ltb
 黄蒙蒙	hmmvi
 慕沙	mjes
@@ -356602,6 +357056,7 @@ LGBT	lgbt
 素之然	sfrv
 领月饼	lybiu
 周五走	fwzu
+转文字	fwz
 阅档中	ydfov
 甲府	jsfji
 磐键	pfjmui
@@ -356679,6 +357134,7 @@ LGBT	lgbt
 双彩虹	echau
 捂捂手	wwei
 未明子	wmzv
+未满足	wmz
 送你的	sndo
 雷岁	lwsb
 配音圈	pyqv
@@ -357277,7 +357733,6 @@ LGBT	lgbt
 新典范	xdfo
 东茨村	dccv
 全锦赛	qjsi
-嘉名	jsmgv
 有满减	ymjva
 米棒	mkbpo
 下好大	xhdv
@@ -357983,7 +358438,7 @@ LGBT	lgbt
 噬渊	ekytoa
 没答题	mdta
 秽土斑	htbu
-抓虫子	fwzi
+抓虫子	fwzii
 新女团	xnt
 帝国币	dgbo
 首更	edgro
@@ -358509,7 +358964,7 @@ LGBT	lgbt
 小情调	xqti
 瞎折腾	xqtiiu
 小情调	xqdi
-派号	phhza
+派号	phhzao
 烧包袱	ebfou
 软胎	rtth
 出道日	jdra
@@ -358936,7 +359391,7 @@ LGBT	lgbt
 你稳了	nwliu
 文轩网	wxwo
 裂头蚴	ltyvo
-先录取	xlqu
+先录取	xlqua
 当翻译	dfyiu
 单一	dfyk
 优化完	yhwi
@@ -359159,7 +359614,8 @@ LGBT	lgbt
 高于铺	gypo
 杰伦日	jlrvi
 上林溪	elxi
-助个力	qgli
+助个力	qgliia
+全攻略	qgli
 埋土	mhtj
 您越	nbyh
 巫峡棺山	wxgev
@@ -359763,7 +360219,8 @@ LGBT	lgbt
 噗噗叽叽	ppjjo
 凤河营	fhyu
 周黑鸭	fhy
-老闪退	letu
+老闪退	letuo
+留神听	letuoo
 未曝光	wpgv
 没复合	mfha
 拜财神	bcei
@@ -359996,7 +360453,8 @@ LGBT	lgbt
 直红	fkhyua
 分蛋	fndfu
 抢油	qxydi
-不让过	brgv
+不让过	brgvo
+百人岗	brgvi
 上大专	edfiv
 调专业	tfyo
 调专业	dfyo
@@ -361461,7 +361919,8 @@ LGBT	lgbt
 都晃了	dhluo
 逸侠	ykxsui
 奶甜	nhtma
-收稻谷	edg
+收稻谷	edgau
+刷到过	edga
 星巢	xgwzo
 星巢	xgjzo
 陕工	efgya
@@ -361618,7 +362077,6 @@ LGBT	lgbt
 七皇	qkhxv
 苍盐海	cyhi
 导不导	dbdav
-玉鼎真人	ydqrv
 祝叔叔	qeeoi
 小丘郡	xqjiua
 慕拉得	mldii
@@ -361831,6 +362289,7 @@ LGBT	lgbt
 会课	hbkeio
 印象曲	yxqu
 看后续	khxi
+凯尔	khxji
 九里湖	jlhui
 蓝焰突击	lytji
 哪种花	nfho
@@ -361981,7 +362440,6 @@ LGBT	lgbt
 我能考	wnk
 还拉丝	hlsvi
 银格	ybgei
-刚放完假	gfwji
 好运卡	hyka
 好运卡	hyqavi
 抢椅子	qyzi
@@ -362107,7 +362565,9 @@ LGBT	lgbt
 宇野	ylyeoi
 长安宁	qxnu
 九档	jqdpu
-深信息	exxa
+深信息	exxai
+双线性	exxa
+收信息	exxaiu
 宁风致	nffo
 新综艺	xzyoa
 冬恋	dylmu
@@ -362161,6 +362621,7 @@ LGBT	lgbt
 流珠	lqqjav
 立秋啊	lqxou
 途易	tjykio
+图一	tjyk
 善读书	edeoo
 做贺卡	zhki
 做贺卡	zhqi
@@ -362206,7 +362667,10 @@ LGBT	lgbt
 磨基山	mjeo
 别捣蛋	bddo
 整学期	qxqvo
-朝歌赋	wgfu
+朝歌赋	wgfuv
+午高峰	wgfu
+我该付	wgfuo
+外功夫	wgfuvv
 朝歌赋	jgfu
 弃王	qkwpov
 江侃	jxkfa
@@ -362501,7 +362965,7 @@ LGBT	lgbt
 文后	wnhdou
 喊人名	hrmo
 血斛	xhhju
-血斛	xdhju
+血斛	xdhjuu
 识律	ekllou
 六环外	lhwo
 广立微	glwoo
@@ -362551,7 +363015,7 @@ LGBT	lgbt
 外保温	wbwui
 我不吃	wbwuvo
 五只猫	wfmv
-外驱	whqlua
+外驱	whqlu
 戳子肉	wzraa
 大厚本	dhbvv
 露雪	ljxhvv
@@ -362985,7 +363449,9 @@ LGBT	lgbt
 芽笼	ysly
 过清明	gqmva
 阿波连	xblaav
-抓基层	fjci
+抓基层	fjciv
+中阶层	fjcia
+中建材	fjciav
 服道化	fdhuoi
 绝音	jhyba
 腌腊肉	ylru
@@ -363699,7 +364165,7 @@ LGBT	lgbt
 辽事通	letav
 包不会	bbhuvi
 有爱者	yxfvu
-有爱者	yxqvu
+有爱者	yxqvuu
 西畑大吾	xtdw
 新转来	xflov
 请带上	qdeov
@@ -364332,6 +364798,7 @@ LGBT	lgbt
 断卡	dtqso
 掉马甲	dmjia
 非蠢既坏	fjjhiv
+中近景	fjjiu
 高奢	gzeeo
 不防冻	bfdvao
 胜宽	erktu
@@ -364940,7 +365407,6 @@ LGBT	lgbt
 非移调	fydiuo
 罗梅乌	lmwi
 改旧	ghjqai
-情人过	qrgo
 烂糊面	lhmo
 非光	fwgxi
 西滘	xkjcva
@@ -365046,7 +365512,6 @@ LGBT	lgbt
 封里面	flmvi
 海源复材	hyfc
 吖嘀吖嘀	ydydoo
-良弼	lxbkoa
 没调休	mtxao
 没调休	mdxaoi
 有绳子	yezvaa
@@ -365460,7 +365925,7 @@ LGBT	lgbt
 两癌	lxxhvo
 离兰	lklfo
 黑足	hwzjio
-鲨鱼夹	eyjau
+鲨鱼夹	eyj
 排废水	pfei
 中辐院	ffyiva
 金新月	jxyio
@@ -366014,6 +366479,7 @@ LGBT	lgbt
 海魔女	hmna
 钝口螈	dkyio
 大源街	dyjva
+大仰角	dyjvi
 魔具	mljlo
 泰慕士	tmev
 续命水	xmeai
@@ -366907,6 +367373,7 @@ LGBT	lgbt
 辣台妹	ltmo
 报辅导班	bfdbi
 割痔疮	gfwo
+咯吱窝	gfwoo
 藏粮	cplxio
 月饼馅	ybxu
 打疯了	dfli
@@ -367254,6 +367721,8 @@ LGBT	lgbt
 前夜祭	qyjoo
 阿晴	xsqga
 老鼠台	letuu
+律师团	letu
+老鼠藤	letuui
 临调	lbtc
 临调	lbdc
 刃培养	rpya
@@ -367450,7 +367919,7 @@ LGBT	lgbt
 兽王园	ewyov
 百登夜行	bdyx
 交得起	jdqou
-狼盒	lpheui
+狼盒	lpheu
 蓝泡	lfpzia
 盛屯矿业	etkyv
 水神瞳	eetao
@@ -367539,7 +368008,11 @@ LGBT	lgbt
 发烂发臭	flfw
 阿兽	xseda
 上私立	esli
-已到校	ydxa
+已到校	ydxavv
+引导线	ydxa
+引导星	ydxaa
+异丁烯	ydxav
+以大小	ydxavi
 小麦岛	xmdi
 一岛	ykdzvu
 过一科	gykv
@@ -367575,7 +368048,8 @@ LGBT	lgbt
 秀神	xqenu
 民评网	mpwaoi
 共存派	gcp
-开二	khxjv
+开二	khxj
+开尔	khxjv
 付不上	fbeiv
 圣惠路	ehlavo
 第六道	dldu
@@ -367624,6 +368098,7 @@ LGBT	lgbt
 兼庄乡	jfxooa
 启动车	qdwov
 启动车	qdjov
+启动键	qdjo
 不提我	btwvi
 亲情线	qqxoo
 准考生	qkeo
@@ -367665,6 +368140,7 @@ LGBT	lgbt
 鸾鸟	ltnco
 线上票	xepai
 一彩	ykchv
+一采	ykch
 集牧	jkmjiu
 蔬果园	egyiii
 采购证	cgqu
@@ -367712,7 +368188,8 @@ LGBT	lgbt
 新中付	xffoi
 转唯	ftwwvo
 饮月月	yyyuu
-付家村	fjcio
+付家村	fjciov
+钟家村	fjcio
 蓝拐	lfggi
 甲流的	jldi
 中低价	fdjii
@@ -367795,6 +368272,7 @@ LGBT	lgbt
 莺儿	ygxji
 无相岩	wxyv
 大漏勺	dlevau
+地笼式	dlevuv
 以学铸魂	yxqh
 春浪	jwlpv
 吃苦瓜	wkgo
@@ -368128,6 +368606,8 @@ LGBT	lgbt
 打防	dsfpi
 共通线	gtxva
 砸碑	zsbw
+咋报	zsbzo
+咋包	zsbz
 讲规矩	jgjovu
 三年之期	snfq
 贵十	gbekiu
@@ -368756,6 +369236,7 @@ LGBT	lgbt
 边域	bmylav
 喵速达	msdo
 出进	jjjbav
+超级聚能泵	jjjbv
 没讲究	mjjaoo
 几号厅	jhtuo
 戴着呢	dfnu
@@ -369110,7 +369591,6 @@ LGBT	lgbt
 专卡	ftqs
 埃梅里	xmlvv
 难极	nfjkav
-高芙	gzfjo
 续章	xlqpa
 伴风	bffr
 盗宝鼬	dbyo
@@ -369542,7 +370022,8 @@ LGBT	lgbt
 看初雪	kjxi
 抗韩奇侠	khqxi
 疾旋鼬	jxyoou
-常羽	jpyli
+常羽	jpylia
+常遇	jpyli
 水形幻人	exhra
 还早八	hzbv
 破耳兔	pxtvv
@@ -370590,7 +371071,7 @@ LGBT	lgbt
 床卡	wmqso
 窗卡	wmqsoi
 福签	fjqmo
-偷卷哥	tjgi
+体积光	tjg
 人魅	rnmwi
 花傲天	hxtii
 没候补到	mhbda
@@ -370816,6 +371297,7 @@ LGBT	lgbt
 黄宥明	hymvo
 骂归骂	mgm
 史文清	ewqio
+上车站	ewqivo
 同碗福	twfiv
 仙武传	xwwiv
 察邦	wsbp
@@ -370966,7 +371448,7 @@ LGBT	lgbt
 我教资	wjzuu
 送塔了	stlo
 棉悠悠	myyv
-朴综星	pzx
+品字形	pzx
 浦机	pjjka
 祈今朝	qjwoi
 祈今朝	qjjoi
@@ -371352,7 +371834,7 @@ LGBT	lgbt
 冰蛋蛋	bddoa
 大声发	defv
 哄不完	hbwo
-航宇微	hywu
+很有味	hywu
 溺亡了	nwla
 曾联松	clso
 人吃铁	rwt
@@ -371532,7 +372014,6 @@ LGBT	lgbt
 自动调	zdduvo
 虫皇	wyhx
 木原美悠	mymy
-许鑫蓁	xxqoi
 兹维列夫	zwlfo
 暖和和	nhhou
 水卫仕	ewea
@@ -371732,7 +372213,6 @@ LGBT	lgbt
 火之车	hfjoo
 肝图	gftju
 主线卡	qxqoa
-叶德力	ydloua
 骗仔	pmzha
 神荀彧	exyo
 四锁	sksli
@@ -371755,7 +372235,7 @@ LGBT	lgbt
 华渠	hqqli
 盖波加	gbjoa
 判三缓三	pshs
-叶向真	yxqou
+意向帧	yxqo
 骑伞	qksfa
 怂哥	sygeiv
 顾时夜	geyvo
@@ -371775,7 +372255,6 @@ LGBT	lgbt
 普里戈津	plgj
 管啸天	gxtuo
 永仓新八	ycxb
-乔立	qclku
 大橘大利	djdlv
 草木知	cmf
 愈海龙	yhlia
@@ -371994,6 +372473,7 @@ LGBT	lgbt
 奥巧	xzqc
 定档啦	ddlov
 靳译肯	jykv
+禁用框	jyk
 紫神	zkeni
 马岭岗	mlgai
 崔然竣	crji
@@ -372296,7 +372776,6 @@ LGBT	lgbt
 边下雪	bxxa
 非柜面	fgmi
 沪惠保	hhba
-梁昕	lxxba
 抖钻	ddzt
 魂展	hwqfv
 稳标	wnbcu
@@ -372403,6 +372882,7 @@ LGBT	lgbt
 龙字辈	lzb
 库洛米	klmoao
 圈运	qtywiv
+气态烟雾	qtywuv
 地棚	dkpr
 鲸羽	jgylu
 育护	ylhjo
@@ -372439,7 +372919,8 @@ LGBT	lgbt
 亚托莉	ytlvi
 暴富卡	bfkooi
 暴富卡	bfqoo
-卡十	kseki
+卡十	ksekiu
+卡式	kseki
 卡十	qseki
 吉维森特	jwstva
 周天成	ftjuv
@@ -372554,6 +373035,7 @@ LGBT	lgbt
 低能量人	dnlr
 先别管	xbgu
 养成感	yjgov
+一键更新	yjgxv
 养成系	yjxov
 去班味	qbwv
 囤谷	dwgji
@@ -372591,9 +373073,12 @@ LGBT	lgbt
 爽劲	emjgv
 先用着	xyfu
 先用着	xyquu
+奥乐齐	xyquuo
 按计划来	xjhli
 难点是	ndeai
-坏处是	hjev
+坏处是	hjevu
+槲寄生	hjev
+黄脊蛇	hjevo
 离大谱	ldpo
 闹心了	nxlo
 抽空改	wkgi
@@ -372622,6 +373107,7 @@ LGBT	lgbt
 省事了	eeliv
 先留着	xlfu
 先留着	xlquu
+奥乐齐	xlqu
 先忍忍	xrru
 抽空看	wkki
 挺顺利	teliu
@@ -372717,6 +373203,7 @@ LGBT	lgbt
 北京市	bjei
 同一	tyyki
 几位	jkwwu
+几尾	jkwwua
 华中科技大学	hfkx
 诸侯	qjhd
 其一	qkykv
